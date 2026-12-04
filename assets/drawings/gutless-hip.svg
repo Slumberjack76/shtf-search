@@ -1,11 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Hind leg: knife on the bone. Do not stab into the belly.</text>
-  <path d="M36,160 C50,120 100,108 170,112 L300,120 C350,128 372,156 366,186 C350,214 300,224 230,220 L100,214 C50,208 36,190 36,160 Z" fill="#EED2A4"/><circle cx="48" cy="142" r="14" fill="#EED2A4"/>
-  <circle cx="300" cy="190" r="16" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
-  <circle cx="300" cy="190" r="5" fill="#1A1A1A" stroke="none"/>
-  <path d="M312,198 L360,236" stroke="#C4A574" stroke-width="12"/>
-  <text x="16" y="250" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Ball and socket. Cut the ligaments. Bend the leg free.</text>
-  <ellipse cx="250" cy="200" rx="16" ry="10" fill="#F5D76E" stroke="#C62828" stroke-width="2"/>
-  <text x="16" y="276" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Bladder and gut sit just inside. Knife stays on the bone.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="400" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Hind leg. Knife stays on the bone.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Ball and socket. Bladder and gut are just inside. Do not stab.</text>
+
+  <!-- muscle of the hindquarter -->
+  <path d="M150,70 C200,52 280,58 320,90 C350,116 360,160 340,200 C310,240 250,250 210,236 C170,248 150,280 160,320 L132,324 C118,270 124,220 110,180 C96,140 110,96 150,70 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1.4"/>
+  <path d="M170,100 C210,88 270,96 300,130" stroke="#8A3030" stroke-width="1.2"/>
+  <path d="M160,130 C210,112 280,124 310,160" stroke="#8A3030" stroke-width="1.1"/>
+  <path d="M150,164 C200,148 270,160 300,190" stroke="#8A3030" stroke-width="1"/>
+  <!-- natural seam on the muscle, up to the socket. Not through the bladder. -->
+  <path d="M156,214 C180,186 206,164 228,148" stroke="#1A1A1A" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M148,200 C170,190 186,176 196,164" stroke="#8A3030" stroke-width="1"/>
+  <path d="M200,220 C220,200 236,180 246,164" stroke="#8A3030" stroke-width="1"/>
+  <path d="M196,214 L188,188" stroke="#1A1A1A" stroke-width="1.1"/>
+  <rect x="164" y="214" width="72" height="30" rx="2" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="170" y="228" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">follow</text>
+  <text x="170" y="242" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">the seam</text>
+
+  <!-- pelvis bone -->
+  <path d="M168,78 C210,64 280,72 310,108 C328,132 318,160 286,168 L250,150 C230,120 200,100 168,78 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.5"/>
+  <path d="M190,96 C230,88 270,100 292,128" stroke="#5C564C" stroke-width="1.3"/>
+  <!-- socket: a cup in the bone -->
+  <circle cx="248" cy="156" r="26" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M226,142 A26,26 0 0 1 270,142" stroke="#3A342C" stroke-width="3"/>
+  <!-- ball of the femur, seated in the socket -->
+  <circle cx="248" cy="158" r="12" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.6"/>
+  <circle cx="248" cy="158" r="3" fill="#1A1A1A" stroke="none"/>
+  <!-- ligament strings across the joint, the ones you cut -->
+  <path d="M230,146 L266,150 M232,164 L264,168" stroke="#C62828" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <!-- femur shaft down the leg -->
+  <path d="M248,170 L262,250" stroke="#E7E0D4" stroke-width="10"/>
+  <path d="M248,170 L262,250" stroke="#3A342C" stroke-width="1.4"/>
+  <text x="286" y="150" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ball in</text>
+  <text x="286" y="166" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">socket</text>
+
+  <!-- knife flat on the pelvis bone, not aimed at the bladder -->
+  <path d="M200,118 L250,96 L258,108 L208,128 Z" fill="#E4DCCE" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M208,128 L186,146 L198,156 L218,138 Z" fill="#6B4428" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="168" y="64" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">knife on bone</text>
+
+  <!-- bend the leg free -->
+  <path d="M300,210 C340,200 360,240 332,268" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M332,268 L322,258 L324,272" fill="#1B6B93" stroke="#1B6B93" stroke-width="1"/>
+  <text x="300" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bend free</text>
+
+  <!-- lower leg and hock, tarsal tuft on the inside -->
+  <path d="M200,300 C220,330 236,340 250,336 C246,318 228,300 210,292 Z" fill="#2A241C" stroke="none"/>
+  <path d="M176,292 C184,286 196,288 200,298 C190,304 178,300 176,292 Z" fill="#1A1A1A" stroke="none"/>
+  <path d="M170,286 L164,276 M176,284 L172,272 M184,284 L182,272" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="16" y="286" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tarsal tuft</text>
+  <text x="16" y="302" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not touch</text>
+  <path d="M96,292 L170,292" stroke="#C62828" stroke-width="1.1"/>
+
+  <!-- just inside: gut and bladder. Head is to the left, so the belly cavity is left of the hip. -->
+  <path d="M36,108 C70,96 108,108 112,140 C116,168 80,184 48,176 C24,168 16,136 36,108 Z" fill="#E09A78" stroke="#8A4E38" stroke-width="1.2"/>
+  <path d="M36,108 C70,96 108,108 112,140 C116,168 80,184 48,176 C24,168 16,136 36,108 Z" stroke="#C62828" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M60,130 L74,144 M74,130 L60,144" stroke="#C62828" stroke-width="2.2"/>
+  <text x="48" y="128" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gut</text>
+
+  <path d="M78,168 C108,158 140,170 142,196 C144,218 112,232 86,224 C64,216 60,188 78,168 Z" fill="#E0C15A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M78,168 C108,158 140,170 142,196 C144,218 112,232 86,224 C64,216 60,188 78,168 Z" stroke="#C62828" stroke-width="2" stroke-dasharray="4 2.5"/>
+  <path d="M96,188 L110,202 M110,188 L96,202" stroke="#C62828" stroke-width="2.2"/>
+  <path d="M88,220 C80,232 70,238 58,240" stroke="#C62828" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <text x="86" y="196" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bladder</text>
+  <text x="16" y="248" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">just inside</text>
+  <text x="16" y="264" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not stab</text>
+
+  <!-- exploded joint -->
+  <rect x="168" y="276" width="220" height="112" rx="6" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="178" y="296" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cut ligaments, then bend</text>
+  <!-- socket cup -->
+  <path d="M196,340 C196,312 230,304 248,322 C258,332 250,356 228,360 C206,364 196,354 196,340 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.4"/>
+  <text x="190" y="378" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">socket</text>
+  <!-- ball pulled out -->
+  <circle cx="300" cy="336" r="16" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M300,352 L300,372" stroke="#E7E0D4" stroke-width="8"/>
+  <path d="M300,352 L300,372" stroke="#3A342C" stroke-width="1.2"/>
+  <text x="322" y="340" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ball</text>
+  <!-- ligament being cut -->
+  <path d="M248,334 L284,334" stroke="#C62828" stroke-width="2" stroke-dasharray="3 2"/>
+  <path d="M262,326 L274,346 M274,326 L262,346" stroke="#C62828" stroke-width="2"/>
+  <text x="248" y="316" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cut</text>
 </svg>

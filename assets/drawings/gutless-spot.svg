@@ -1,12 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Wash only the spot the gut touched. Dry it at once.</text>
-  <rect x="40" y="60" width="200" height="120" rx="8" fill="#C45C4A"/>
-  <circle cx="110" cy="110" r="18" fill="#E7B4A8" stroke="#C62828" stroke-width="3"/>
-  <text x="96" y="114" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">spot</text>
-  <path d="M150,70 L190,110" stroke="#1B6B93" stroke-width="3"/>
-  <text x="196" y="90" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">clean water</text>
-  <text x="196" y="112" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">on that spot only</text>
-  <text x="16" y="214" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Dry it right away. Do not wash the rest of the meat.</text>
-  <text x="16" y="242" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Rinsing spreads the mess onto clean meat.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="420" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Wash only the gut spot. Dry it.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Clean water on that spot. Dry at once. Leave the rest.</text>
+
+  <!-- a quarter, grain visible, one contaminated patch -->
+  <path d="M36,86 C80,64 160,58 240,66 C310,74 360,96 372,140 C380,190 360,250 320,280 C260,316 150,320 80,290 C40,266 24,210 28,160 C30,120 28,100 36,86 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1.4"/>
+  <path d="M60,120 C120,108 200,110 280,128" stroke="#8A3030" stroke-width="1.2"/>
+  <path d="M52,150 C130,136 220,140 310,162" stroke="#8A3030" stroke-width="1.1"/>
+  <path d="M56,182 C140,168 230,174 320,196" stroke="#8A3030" stroke-width="1.1"/>
+  <path d="M70,214 C150,200 240,206 300,224" stroke="#8A3030" stroke-width="1"/>
+  <path d="M90,246 C160,234 230,238 280,252" stroke="#8A3030" stroke-width="1"/>
+  <path d="M64,136 C140,122 220,126 300,146" stroke="#8A3030" stroke-width="1"/>
+  <path d="M60,166 C150,152 230,158 316,180" stroke="#8A3030" stroke-width="1"/>
+  <path d="M64,198 C150,184 240,190 308,210" stroke="#8A3030" stroke-width="1"/>
+  <path d="M80,230 C160,216 230,222 290,238" stroke="#8A3030" stroke-width="1"/>
+  <path d="M120,110 C150,150 140,210 160,260" stroke="#E7B2A4" stroke-width="2"/>
+  <path d="M200,100 C210,160 200,220 220,280" stroke="#E7B2A4" stroke-width="1.6"/>
+  <path d="M250,112 C258,160 250,210 262,250" stroke="#E7B2A4" stroke-width="1.3"/>
+  <path d="M300,140 C320,180 310,220 300,250" stroke="#E8C8BE" stroke-width="2"/>
+
+  <!-- the only dirty spot -->
+  <path d="M188,132 C210,122 242,128 252,150 C260,172 240,190 214,188 C190,184 172,160 188,132 Z" fill="#8A6A2A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M200,146 C214,140 230,148 228,160" stroke="#5C4A20" stroke-width="1.2"/>
+  <path d="M188,132 C210,122 242,128 252,150 C260,172 240,190 214,188 C190,184 172,160 188,132 Z" stroke="#C62828" stroke-width="2" stroke-dasharray="4 2.5"/>
+  <rect x="262" y="118" width="78" height="18" rx="2" fill="#F4F1EA" stroke="#C62828" stroke-width="1.2"/>
+  <text x="268" y="132" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gut spot</text>
+  <path d="M262,128 L254,146" stroke="#C62828" stroke-width="1.1"/>
+
+  <!-- canteen: water only on that spot -->
+  <path d="M132,86 C132,70 170,70 170,86 L166,108 L136,108 Z" fill="#1B6B93" stroke="#1A1A1A" stroke-width="1.2"/>
+  <rect x="144" y="60" width="14" height="14" rx="2" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M140,92 C154,84 164,92 160,102" stroke="#F4F1EA" stroke-width="1.4"/>
+  <circle cx="200" cy="118" r="3.2" fill="#1B6B93" stroke="none"/>
+  <circle cx="214" cy="124" r="2.6" fill="#1B6B93" stroke="none"/>
+  <circle cx="226" cy="116" r="2.8" fill="#1B6B93" stroke="none"/>
+  <path d="M158,100 L198,122" stroke="#1B6B93" stroke-width="1.4"/>
+  <rect x="36" y="64" width="90" height="32" rx="2" fill="#F4F1EA" stroke="none"/>
+  <text x="42" y="78" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">clean water</text>
+  <text x="42" y="92" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">on this spot</text>
+
+  <!-- dry at once, cloth on the same spot -->
+  <path d="M250,168 C290,156 330,170 324,196 C318,214 280,220 256,206 Z" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M270,176 L310,188 M266,188 L306,200 M274,198 L308,208" stroke="#C4B49A" stroke-width="1.2"/>
+  <path d="M324,164 C344,156 354,176 344,194 C332,186 322,176 324,164 Z" fill="#E4C8A8" stroke="#1A1A1A" stroke-width="1.1"/>
+  <rect x="250" y="228" width="92" height="18" rx="2" fill="#F4F1EA" stroke="none"/>
+  <text x="256" y="242" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">dry at once</text>
+  <path d="M300,206 L296,228" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <!-- the rest of the meat stays dry. Leader stays on the meat. -->
+  <rect x="44" y="228" width="108" height="18" rx="2" fill="#F4F1EA" stroke="none"/>
+  <text x="50" y="242" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">rest stays dry</text>
+  <path d="M100,228 L86,200" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- do not wash the whole piece -->
+  <rect x="16" y="300" width="368" height="108" rx="6" fill="#F7F3EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="28" y="322" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not wash the rest</text>
+  <path d="M40,348 L120,340 L128,390 L48,398 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1.1"/>
+  <path d="M70,332 C90,326 110,332 108,344 L96,360 C78,362 64,352 66,340 Z" fill="#1B6B93" stroke="#1A1A1A" stroke-width="1.1"/>
+  <circle cx="86" cy="370" r="3" fill="#1B6B93" stroke="none"/>
+  <circle cx="98" cy="378" r="2.4" fill="#1B6B93" stroke="none"/>
+  <circle cx="76" cy="380" r="2.2" fill="#1B6B93" stroke="none"/>
+  <path d="M150,348 L178,376 M178,348 L150,376" stroke="#C62828" stroke-width="2.6"/>
+  <text x="196" y="364" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Water on clean meat</text>
+  <text x="196" y="382" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">wipes off the glaze.</text>
+  <text x="196" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">That spot only. Then dry.</text>
 </svg>

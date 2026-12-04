@@ -1,12 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">On its side. Short strokes along the backbone.</text>
-  <path d="M36,160 C50,120 100,108 170,112 L300,120 C350,128 372,156 366,186 C350,214 300,224 230,220 L100,214 C50,208 36,190 36,160 Z" fill="#EED2A4"/><circle cx="48" cy="142" r="14" fill="#EED2A4"/>
-  <text x="28" y="128" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">head</text>
-  <path d="M70,128 L330,140" stroke="#1B6B93" stroke-width="3" stroke-dasharray="6 4"/>
-  <text x="90" y="100" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">skin cut along the spine</text>
-  <path d="M200,150 L230,110 L250,128 Z" fill="#D0D0D0"/>
-  <text x="248" y="168" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">blade out through the hide</text>
-  <path d="M80,214 C140,250 280,250 340,200 L300,230 L100,236 Z" fill="#8A6A42"/>
-  <text x="16" y="278" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Spread the hide hair-side down. It is the clean table.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="500" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">On its side. Short strokes on the backbone.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Tip of the blade out through the hide. Hair stays off the meat.</text>
+
+  <g transform="translate(0,26)">
+    <path d="M168,168 C176,198 170,230 176,262 C178,286 174,300 184,312 L164,316 L168,296 C164,274 158,252 152,230 C146,206 150,186 158,166 Z" fill="#B08968" stroke-width="1.4"/>
+    <path d="M300,150 C284,176 276,200 288,222 C296,236 292,258 290,286 L300,314 L280,316 L284,288 C280,258 272,236 264,216 C258,196 270,172 290,152 Z" fill="#B08968" stroke-width="1.4"/>
+    <path d="M352,108 C368,90 386,110 376,136 C370,152 356,148 350,130 Z" fill="#F7F3EA" stroke-width="1.5"/>
+    <path d="M18,108 C12,98 20,86 36,82 C56,76 78,72 98,74 C112,70 122,78 126,90 C138,76 158,64 178,66 C214,60 258,66 300,64 C336,62 362,66 376,82 C388,98 386,120 376,138 C366,154 350,164 334,162 C318,176 300,170 292,158 C278,186 246,204 210,208 C176,212 152,202 140,186 C128,168 120,144 114,122 C104,130 82,136 60,128 C40,122 26,116 18,108 Z" fill="#C4A574" stroke-width="2"/>
+    <path d="M160,66 L156,58 M200,62 L196,54 M250,60 L246,52 M300,64 L296,56 M348,76 L344,68" stroke="#6B4A2E" stroke-width="1.3"/>
+    <path d="M108,108 C98,118 84,120 74,112 C88,108 100,104 108,108 Z" fill="#F7F3EA" stroke="none"/>
+    <path d="M108,68 C98,44 108,16 132,16 C152,18 152,48 134,70 C122,80 112,76 108,68 Z" fill="#C4A574" stroke-width="1.7"/>
+    <path d="M114,64 C108,46 118,30 132,30 C144,36 142,54 126,68 Z" fill="#E8B4A8" stroke="none"/>
+    <path d="M16,104 C12,110 14,120 26,120 C34,114 30,102 20,102 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M28,116 Q42,122 54,114" stroke-width="1.3"/>
+    <ellipse cx="84" cy="96" rx="5.2" ry="4.2" fill="#1A1A1A" stroke="none"/>
+    <circle cx="82.6" cy="95" r="1.2" fill="#F4F1EA" stroke="none"/>
+    <path d="M142,164 C152,196 146,228 152,260 C154,284 150,302 160,314 L140,318 L144,296 C140,272 134,250 128,226 C122,202 126,180 136,162 Z" fill="#A67C52" stroke-width="1.7"/>
+    <path d="M324,146 C306,172 298,198 312,222 C322,238 316,262 314,290 L326,318 L304,320 L308,292 C304,262 296,238 286,216 C276,194 292,168 314,148 Z" fill="#A67C52" stroke-width="1.7"/>
+    <path d="M146,306 L164,310 L160,322 L142,320 Z" fill="#2A241C" stroke="none"/>
+    <path d="M310,310 L328,314 L322,326 L304,322 Z" fill="#2A241C" stroke="none"/>
+    <path d="M150,300 L146,292 M158,302 L164,294" stroke="#2A241C" stroke-width="1.3"/>
+    <path d="M314,304 L308,296 M324,306 L330,298" stroke="#2A241C" stroke-width="1.3"/>
+
+    <!-- skinned strip along the backbone: meat showing, hide peeled off this band -->
+    <path d="M148,96 C190,74 280,70 352,88 L346,118 C278,100 196,102 154,122 Z" fill="#E7B2A4" stroke="#8A4038" stroke-width="1.3"/>
+    <path d="M170,92 C220,76 300,74 340,88 L336,104 C292,92 220,94 174,108 Z" fill="#B5443A" stroke="#6E241C" stroke-width="1.1"/>
+    <path d="M184,90 C230,80 300,80 330,90 M180,100 C236,88 300,88 332,98" stroke="#6E241C" stroke-width="1"/>
+    <!-- tenderloin sliver, inside, just under the rear of the strap -->
+    <path d="M286,112 C310,108 334,112 338,120 L334,128 C312,122 292,122 286,118 Z" fill="#7A2E28" stroke="#4A1414" stroke-width="1"/>
+    <!-- spine nubs along the cut -->
+    <path d="M176,100 L179,82 L184,100 M204,98 L207,78 L212,98 M232,98 L235,78 L240,98 M260,98 L263,80 L268,98 M288,100 L291,82 L296,100" fill="#E7E0D4" stroke="#3A342C" stroke-width="1"/>
+
+    <!-- short separate strokes, not one long slash -->
+    <path d="M156,84 L174,78" stroke="#C62828" stroke-width="2.6"/>
+    <path d="M188,76 L206,72" stroke="#C62828" stroke-width="2.6"/>
+    <path d="M220,72 L238,70" stroke="#C62828" stroke-width="2.6"/>
+    <path d="M252,72 L270,72" stroke="#C62828" stroke-width="2.6"/>
+    <path d="M284,74 L302,78" stroke="#C62828" stroke-width="2.6"/>
+    <path d="M316,80 L334,86" stroke="#C62828" stroke-width="2.6"/>
+
+    <!-- knife at one stroke: handle, blade, tip through the hide edge -->
+    <path d="M168,48 L210,74 L202,84 L162,58 Z" fill="#E4DCCE" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M162,58 L140,70 L146,82 L168,70 Z" fill="#6B4428" stroke="#1A1A1A" stroke-width="1.2"/>
+    <path d="M144,74 L136,82 L148,80" stroke="#3A2418" stroke-width="1.2"/>
+    <path d="M202,78 L216,86" stroke="#C62828" stroke-width="2"/>
+    <path d="M216,86 L208,82 L210,92" fill="#C62828" stroke="#C62828" stroke-width="1"/>
+
+    <!-- hide peeled down, flesh side up, as the table. Curl shows the hair underneath. -->
+    <path d="M150,124 C132,156 118,190 128,226 C168,258 250,266 320,250 C348,240 346,210 332,184 C300,156 210,150 150,124 Z" fill="#E7D2B8" stroke="#5C4030" stroke-width="1.5"/>
+    <path d="M160,140 C200,156 260,160 310,150" stroke="#C4B09A" stroke-width="1"/>
+    <path d="M150,170 C200,188 270,192 320,180" stroke="#C4B09A" stroke-width="1"/>
+    <path d="M140,200 C190,220 270,224 324,206" stroke="#C4B09A" stroke-width="1"/>
+    <!-- curled edge: hair side, facing down -->
+    <path d="M128,226 C108,236 104,258 128,264 C168,272 210,260 196,242 C176,228 146,224 128,226 Z" fill="#C4A574" stroke="#5C4030" stroke-width="1.3"/>
+    <path d="M118,240 L112,252 M128,246 L122,258 M140,250 L134,262 M152,252 L148,264 M164,250 L160,262 M176,246 L174,258" stroke="#6B4A2E" stroke-width="1.2"/>
+
+    <!-- off hand, pulling the hide tight -->
+    <path d="M96,156 C94,144 106,136 116,142 L122,128 C124,122 132,122 130,130 L126,146 L136,128 C138,122 146,124 144,132 L134,150 L146,138 C150,136 154,142 148,148 L126,164 C114,172 98,168 96,156 Z" fill="#E0B07A" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M116,150 L120,146 M126,152 L130,146 M134,154 L140,148" stroke="#C48A6A" stroke-width="1"/>
+
+    <text x="178" y="50" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">short strokes</text>
+    <text x="200" y="104" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">backstrap</text>
+    <text x="176" y="188" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">flesh side up</text>
+    <text x="8" y="236" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hair side</text>
+    <text x="8" y="252" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">down</text>
+    <path d="M62,246 L118,250" stroke="#1A1A1A" stroke-width="1.1"/>
+  </g>
+
+  <!-- enlarged: blade direction. Not color-only. -->
+  <rect x="10" y="368" width="184" height="122" rx="6" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="18" y="386" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Point the tip out</text>
+  <rect x="22" y="396" width="72" height="24" rx="2" fill="#C45C4A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="100" y="412" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">meat</text>
+  <rect x="22" y="422" width="72" height="12" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="100" y="432" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hide</text>
+  <path d="M28,438 L26,448 M38,438 L36,450 M48,438 L46,450 M58,438 L56,450 M68,438 L66,448 M78,438 L80,448" stroke="#6B4A2E" stroke-width="1.3"/>
+  <text x="100" y="450" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hair</text>
+  <path d="M34,414 L78,444 L70,454 L30,424 Z" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M78,448 L98,468" stroke="#C62828" stroke-width="2.2"/>
+  <path d="M98,468 L90,462 L92,474" fill="#C62828" stroke="#C62828" stroke-width="1"/>
+  <text x="104" y="472" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">out</text>
+  <text x="18" y="484" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Shallow. Not into the meat.</text>
+
+  <!-- enlarged loin: the card caption -->
+  <rect x="204" y="368" width="186" height="122" rx="6" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="214" y="386" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cut across the loin</text>
+  <path d="M226,408 Q286,392 348,408 L344,418 Q286,404 230,418 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="286" cy="416" rx="36" ry="12" fill="#B5443A" stroke="#6E241C" stroke-width="1"/>
+  <text x="286" y="420" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">outside</text>
+  <path d="M248,424 L324,434 L320,444 L252,434 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.1"/>
+  <text x="346" y="430" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">spine</text>
+  <ellipse cx="286" cy="458" rx="30" ry="11" fill="#7A2E28" stroke="#4A1414" stroke-width="1"/>
+  <text x="286" y="462" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">inside</text>
+  <text x="214" y="482" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Tenderloin is under the spine.</text>
 </svg>

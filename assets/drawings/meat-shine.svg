@@ -1,16 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Rainbow on dry firm meat can be normal. Slime is not.</text>
-  <rect x="16" y="48" width="176" height="140" rx="8" fill="#FFFFFF" stroke="#2E6F40" stroke-width="3"/>
-  <rect x="36" y="70" width="130" height="50" rx="4" fill="#C45C4A"/>
-  <path d="M50,90 C80,80 120,100 150,88" stroke="#1B6B93" stroke-width="3"/>
-  <text x="32" y="144" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">dry, firm, no slime,</text>
-  <text x="32" y="162" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">no bad smell</text>
-  <rect x="208" y="48" width="176" height="140" rx="8" fill="#FFFFFF" stroke="#C62828" stroke-width="3"/>
-  <rect x="228" y="70" width="130" height="50" rx="4" fill="#6E8A62"/>
-  <path d="M240,96 C270,86 310,104 340,92" stroke="#3D6B4F" stroke-width="5"/>
-  <text x="224" y="144" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">shine plus slime</text>
-  <text x="224" y="162" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">or a bad smell</text>
-  <text x="16" y="220" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cooking does not make spoiled meat safe.</text>
-  <text x="16" y="248" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Rainbow alone, on dry firm meat, is not spoilage.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="640" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Rainbow alone can be normal.</text>
+  <text x="12" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Dry and firm, no slime, no bad smell. Same cut, both sides.</text>
+
+  <!-- NORMAL -->
+  <rect x="10" y="52" width="186" height="470" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="20" y="74" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">CAN BE NORMAL</text>
+  <circle cx="176" cy="70" r="10" fill="#2E6F40" stroke="none"/>
+  <path d="M171,70 L175,75 L183,64" stroke="#F4F1EA" stroke-width="2.2" fill="none"/>
+
+  <!-- steak, cut across the grain -->
+  <path d="M28,150 C24,112 48,96 90,100 C132,96 164,118 160,156 C156,196 124,220 86,216 C48,212 30,184 28,150 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.2"/>
+  <path d="M36,132 C60,114 120,112 150,132 C140,122 80,118 42,130 Z" fill="#E4C98A" stroke="#8A6830" stroke-width="0.7"/>
+  <!-- fiber ends -->
+  <g stroke="#6E2424" stroke-width="1.1">
+    <path d="M48,148 L56,156 M64,146 L72,154 M80,144 L88,152 M96,146 L104,154 M112,148 L120,156 M128,150 L136,158"/>
+    <path d="M52,166 L60,174 M68,164 L76,172 M84,162 L92,170 M100,164 L108,172 M116,166 L124,174 M132,168 L140,176"/>
+    <path d="M56,184 L64,192 M72,182 L80,190 M88,180 L96,188 M104,182 L112,190 M120,184 L128,192"/>
+  </g>
+  <!-- rainbow bands: labeled, not color alone -->
+  <path d="M50,158 C80,148 120,168 146,156" stroke="#1B6B93" stroke-width="2.2" fill="none"/>
+  <path d="M52,166 C84,156 122,176 144,164" stroke="#2E6F40" stroke-width="2" fill="none"/>
+  <path d="M54,174 C86,164 120,184 140,172" stroke="#C4A030" stroke-width="2" fill="none"/>
+  <path d="M58,182 C88,174 116,190 134,180" stroke="#8E3A6A" stroke-width="1.8" fill="none"/>
+  <rect x="46" y="112" width="78" height="18" rx="3" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="52" y="125" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">RAINBOW</text>
+
+  <!-- finger lifts clean -->
+  <path d="M132,272 C124,246 128,222 140,210 C152,198 168,204 168,222 C168,248 158,274 144,278 C134,280 134,276 132,272 Z" fill="#E0B07A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M144,212 C152,206 164,210 162,220 C154,226 144,222 144,214 Z" fill="#F3D2B0" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="20" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">finger lifts clean</text>
+  <text x="20" y="312" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">no slime strings</text>
+
+  <!-- nose, no waves -->
+  <path d="M28,340 C36,332 52,332 58,342 C52,354 36,354 28,340 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="38" cy="342" r="1.5" fill="#1A1A1A" stroke="none"/>
+  <circle cx="50" cy="342" r="1.5" fill="#1A1A1A" stroke="none"/>
+  <text x="68" y="348" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">no bad smell</text>
+
+  <text x="20" y="390" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">dry, firm cut</text>
+  <text x="20" y="410" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">sliced across the grain</text>
+  <text x="20" y="434" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Light splits on the</text>
+  <text x="20" y="452" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">cut fibers. That is</text>
+  <text x="20" y="470" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">the rainbow.</text>
+  <text x="20" y="500" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Rainbow is not spoilage.</text>
+
+  <!-- SPOILED -->
+  <rect x="204" y="52" width="186" height="470" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="2"/>
+  <text x="214" y="74" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">SPOILED</text>
+  <circle cx="370" cy="70" r="10" fill="#C62828" stroke="none"/>
+  <path d="M365,65 L375,75 M375,65 L365,75" stroke="#F4F1EA" stroke-width="2.2" fill="none"/>
+
+  <path d="M222,150 C218,112 242,96 284,100 C326,96 358,118 354,156 C350,196 318,220 280,216 C242,212 224,184 222,150 Z" fill="#8C3A32" stroke="#5C2824" stroke-width="1.2"/>
+  <path d="M230,132 C254,114 314,112 344,132 C334,122 274,118 236,130 Z" fill="#E4C98A" stroke="#8A6830" stroke-width="0.7"/>
+  <g stroke="#6E2424" stroke-width="1.1">
+    <path d="M242,148 L250,156 M258,146 L266,154 M274,144 L282,152 M290,146 L298,154 M306,148 L314,156 M322,150 L330,158"/>
+    <path d="M246,166 L254,174 M262,164 L270,172 M278,162 L286,170 M294,164 L302,172 M310,166 L318,174 M326,168 L334,176"/>
+    <path d="M250,184 L258,192 M266,182 L274,190 M282,180 L290,188 M298,182 L306,190 M314,184 L322,192"/>
+  </g>
+  <path d="M244,158 C274,148 314,168 340,156" stroke="#1B6B93" stroke-width="2.2" fill="none"/>
+  <path d="M246,166 C278,156 316,176 338,164" stroke="#2E6F40" stroke-width="2" fill="none"/>
+  <path d="M248,174 C280,164 314,184 334,172" stroke="#C4A030" stroke-width="2" fill="none"/>
+  <path d="M252,182 C282,174 310,190 328,180" stroke="#8E3A6A" stroke-width="1.8" fill="none"/>
+  <!-- slime film, a different shape, not only a color -->
+  <path d="M248,168 C270,156 320,164 340,176 C332,198 280,208 252,196 C240,186 242,174 248,168 Z" fill="#8AA060" stroke="#1A1A1A" stroke-width="1.1" opacity="0.85"/>
+  <path d="M260,176 C290,168 320,176 330,186" stroke="#F4F1EA" stroke-width="1.3" fill="none"/>
+  <rect x="230" y="112" width="132" height="18" rx="3" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="236" y="125" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">RAINBOW + SLIME</text>
+
+  <!-- finger pulling strings -->
+  <path d="M326,272 C318,246 322,222 334,210 C346,198 362,204 362,222 C362,248 352,274 338,278 C328,280 328,276 326,272 Z" fill="#E0B07A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M338,212 C346,206 358,210 356,220 C348,226 338,222 338,214 Z" fill="#F3D2B0" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M338,214 C332,200 320,192 308,188" stroke="#5C6B38" stroke-width="1.7" fill="none"/>
+  <path d="M344,218 C340,202 328,192 316,186" stroke="#3E5A32" stroke-width="1.8" fill="none"/>
+  <path d="M332,216 C324,200 310,192 298,188" stroke="#5C6B38" stroke-width="1.5" fill="none"/>
+  <text x="214" y="292" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">finger pulls strings</text>
+  <text x="214" y="312" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">sticky slime</text>
+
+  <path d="M222,340 C230,332 246,332 252,342 C246,354 230,354 222,340 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="232" cy="342" r="1.5" fill="#1A1A1A" stroke="none"/>
+  <circle cx="244" cy="342" r="1.5" fill="#1A1A1A" stroke="none"/>
+  <path d="M258,332 C268,326 278,332 272,338" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+  <path d="M260,342 C272,336 284,344 276,350" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+  <path d="M258,352 C270,348 282,356 274,362" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+  <text x="214" y="380" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">sour or rotten smell</text>
+
+  <text x="214" y="414" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Shine plus slime,</text>
+  <text x="214" y="432" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">or shine plus a</text>
+  <text x="214" y="450" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">bad smell.</text>
+  <text x="214" y="478" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not eat it.</text>
+  <text x="214" y="500" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Heat will not fix it.</text>
+
+  <text x="12" y="556" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cooking does not make spoiled meat safe.</text>
+  <text x="12" y="582" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Rainbow on dry firm meat is not spoilage.</text>
+  <text x="12" y="608" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">The word RAINBOW is on both cuts. Slime is the difference.</text>
 </svg>

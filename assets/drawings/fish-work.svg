@@ -1,14 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Fish the edge, next to cover. Not the fastest water.</text>
-  <rect x="16" y="50" width="368" height="140" fill="#D7E6EE" stroke="#1B6B93"/>
-  <path d="M220,70 L300,70" stroke="#1B6B93" stroke-width="2"/>
-  <path d="M300,70 L288,64 M300,70 L288,76" stroke="#1B6B93" stroke-width="2"/>
-  <text x="210" y="62" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">fast current — stay out</text>
-  <path d="M40,150 C80,120 120,160 160,130" stroke="#2E6F40" stroke-width="4"/>
-  <text x="40" y="176" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cover on the edge</text>
-  <path d="M80,40 L120,120" stroke="#8A6A42" stroke-width="4"/>
-  <path d="M120,120 L150,150" stroke="#1A1A1A" stroke-width="2"/>
-  <text x="16" y="220" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">A straight pole, or the line in your hand.</text>
-  <text x="16" y="246" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Set the hook with a firm pull.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="560" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Fish the edge, next to cover.</text>
+  <text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Not the fastest water. Set the hook with a firm pull.</text>
+
+  <!-- bank -->
+  <path d="M0,70 H150 C170,120 150,180 168,240 C150,300 176,360 150,430 H0 Z" fill="#C4A574" stroke="none"/>
+  <path d="M0,70 H150 C170,120 150,180 168,240 C150,300 176,360 150,430" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M20,96 C36,88 48,100 40,108 M28,140 C48,130 60,146 46,154 M24,190 C44,182 54,196 40,204" stroke="#5C7A50" stroke-width="1.4" fill="none"/>
+  <text x="12" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bank</text>
+
+  <!-- water -->
+  <path d="M150,70 H400 V430 H150 C176,360 150,300 168,240 C150,180 170,120 150,70 Z" fill="#D7E6EE" stroke="none"/>
+
+  <!-- cover: log from the bank -->
+  <path d="M120,150 L250,196 L258,184 L128,138 Z" fill="#5C3A20" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M128,144 L250,188" stroke="#3A2414" stroke-width="1" fill="none"/>
+  <circle cx="248" cy="190" r="10" fill="#5C3A20" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="266" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cover</text>
+
+  <!-- rocks -->
+  <path d="M300,250 C292,236 312,228 326,236 C338,228 354,240 346,256 C352,268 332,276 318,268 C304,274 292,264 300,250 Z" fill="#8A8175" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M318,300 C312,290 328,284 338,292 C348,286 360,298 352,310 C344,318 326,314 318,300 Z" fill="#6E6A60" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <!-- fast current: long arrows -->
+  <path d="M300,96 H372" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M372,96 L360,88 M372,96 L360,104" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M280,128 H360" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M360,128 L348,120 M360,128 L348,136" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M310,360 H378" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M378,360 L366,352 M378,360 L366,368" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M236,86 L252,102 M252,86 L236,102" stroke="#1A1A1A" stroke-width="2.2" fill="none"/>
+  <text x="266" y="86" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">fast — stay out</text>
+
+  <!-- slow edge: short curved arrows -->
+  <path d="M180,230 C200,210 230,220 220,246" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M220,246 L210,238 M220,246 L214,256" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M196,280 C214,268 236,286 220,304" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M220,304 L210,298 M220,304 L214,314" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M188,268 L196,278 L214,252" fill="none" stroke="#1A1A1A" stroke-width="2.2"/>
+  <text x="220" y="276" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">slow edge</text>
+
+  <!-- fish holding behind the log -->
+  <path d="M196,200 C192,192 206,186 220,190 C232,194 234,206 222,210 C208,214 198,206 196,200 Z" fill="#3E5344" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M222,196 L234,188 L226,200 L234,210 L222,202 Z" fill="#243628" stroke="#1A1A1A" stroke-width="0.8"/>
+
+  <!-- angler on the bank -->
+  <circle cx="48" cy="300" r="10" fill="#E0B48A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M48,310 L48,348" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M48,324 L78,300" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <path d="M48,348 L36,376 M48,348 L62,376" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <!-- pole -->
+  <path d="M70,296 L150,210" stroke="#8A5A32" stroke-width="3" fill="none"/>
+  <path d="M150,210 L210,230" stroke="#1B6B93" stroke-width="1.6" stroke-dasharray="3 2" fill="none"/>
+  <text x="12" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pole, or the line in your hand</text>
+
+  <!-- firm pull inset -->
+  <rect x="220" y="450" width="168" height="96" rx="6" fill="#EFEAE0" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="230" y="470" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">firm pull</text>
+  <path d="M250,500 C258,486 276,486 282,502 C286,514 270,522 260,514 C248,508 246,504 250,500 Z" fill="#E0B48A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M270,492 L270,478" stroke="#1B6B93" stroke-width="2" fill="none"/>
+  <path d="M270,468 L262,478 M270,468 L278,478" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M270,468 L270,456" stroke="#1A1A1A" stroke-width="1.6" fill="none"/>
+  <text x="292" y="500" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">sets it</text>
+
+  <text x="12" y="470" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Fish the slow edge,</text>
+  <text x="12" y="492" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">beside cover.</text>
+  <text x="12" y="530" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Long arrows are fast.</text>
 </svg>

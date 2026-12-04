@@ -1,11 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Front leg: no bone joint. Cut muscle in the armpit.</text>
-  <path d="M36,160 C50,120 100,108 170,112 L300,120 C350,128 372,156 366,186 C350,214 300,224 230,220 L100,214 C50,208 36,190 36,160 Z" fill="#EED2A4"/><circle cx="48" cy="142" r="14" fill="#EED2A4"/>
-  <path d="M90,150 L140,160 L132,220 L78,206 Z" fill="#C4A574" stroke="#1B6B93" stroke-width="3"/>
-  <path d="M110,168 L100,210" stroke="#C62828" stroke-width="3"/>
-  <text x="150" y="180" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">pull the leg out</text>
-  <text x="150" y="202" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">cut the armpit muscle</text>
-  <text x="16" y="260" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">There is no socket to find. Stay close to the ribs.</text>
-  <text x="16" y="284" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">The shoulder hangs on muscle only.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="420" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Front leg. No bone joint to the body.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Pull it out. Cut the armpit muscle. Stay on the ribs.</text>
+
+  <!-- rib cage, neck to the left -->
+  <path d="M118,230 C110,120 150,64 230,58 L360,72 C386,110 378,190 352,230 L220,248 C160,246 124,242 118,230 Z" fill="#E7B2A4" stroke="#8A4038" stroke-width="1.4"/>
+  <path d="M160,100 Q148,160 168,220" stroke="#8A8175" stroke-width="2"/>
+  <path d="M196,92 Q184,156 204,222" stroke="#8A8175" stroke-width="2"/>
+  <path d="M234,90 Q224,156 242,220" stroke="#8A8175" stroke-width="2.2"/>
+  <path d="M272,94 Q264,158 278,216" stroke="#8A8175" stroke-width="2"/>
+  <path d="M310,100 Q304,160 314,210" stroke="#8A8175" stroke-width="2"/>
+  <path d="M150,150 C210,136 290,140 350,160" stroke="#C48A80" stroke-width="1"/>
+  <path d="M148,190 C220,176 300,180 346,198" stroke="#C48A80" stroke-width="1"/>
+
+  <!-- spine -->
+  <path d="M150,78 L356,90 L350,112 L146,100 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.3"/>
+  <path d="M170,86 L176,62 L186,88 M210,84 L216,58 L226,86 M250,84 L256,60 L266,86 M290,86 L296,64 L306,88 M328,90 L334,70 L342,92" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.1"/>
+
+  <!-- backstrap outside, and the part that runs under the top of the blade -->
+  <path d="M210,108 C260,100 320,106 352,122 L346,140 C300,126 250,124 206,134 Z" fill="#B5443A" stroke="#6E241C" stroke-width="1.2"/>
+  <text x="248" y="128" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">backstrap</text>
+  <path d="M168,116 L206,124 L200,138 L162,130 Z" fill="#7A2E28" stroke="#3A1410" stroke-width="1"/>
+
+  <!-- scapula, flat blade, NOT touching the spine -->
+  <path d="M132,124 L198,146 L176,228 L118,196 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.5"/>
+  <path d="M150,132 L168,210" stroke="#5C564C" stroke-width="2"/>
+  <path d="M140,150 L186,164" stroke="#5C564C" stroke-width="1.2"/>
+  <text x="136" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">blade</text>
+
+  <!-- gap: no bone between blade and spine -->
+  <path d="M156,102 L156,122" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M148,102 L164,102 M148,122 L164,122" stroke="#1A1A1A" stroke-width="1.6"/>
+  <rect x="8" y="96" width="78" height="30" rx="2" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="14" y="110" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">no bone</text>
+  <text x="14" y="124" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">joint</text>
+  <path d="M86,112 L148,112" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <!-- shallow warning: backstrap passes under the top of the blade -->
+  <rect x="8" y="150" width="78" height="30" rx="2" fill="#F4F1EA" stroke="#C62828" stroke-width="1.2"/>
+  <text x="14" y="164" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">shallow</text>
+  <text x="14" y="178" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">at the top</text>
+  <path d="M86,162 L160,128" stroke="#C62828" stroke-width="1.1"/>
+
+  <!-- leg pulled away. Muscle only, no socket. -->
+  <path d="M108,206 C78,236 56,268 68,300 L108,306 C114,274 126,246 154,226 C138,220 122,212 108,206 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1.3"/>
+  <path d="M78,250 C96,272 94,292 86,304" stroke="#8A3030" stroke-width="1.1"/>
+  <path d="M92,242 C110,268 108,292 100,306" stroke="#8A3030" stroke-width="1"/>
+
+  <!-- pull arrow, in open paper left of the leg -->
+  <path d="M52,248 L18,272" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M18,272 L28,264 L22,262" fill="#1B6B93" stroke="#1B6B93" stroke-width="1"/>
+  <text x="8" y="242" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull out</text>
+
+  <!-- armpit muscle between leg and ribs, the cut -->
+  <path d="M150,214 C170,230 168,258 150,276 C132,260 132,230 150,214 Z" fill="#A33B32" stroke="#6E241C" stroke-width="1.1"/>
+  <path d="M156,200 C168,230 160,268 146,292" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+  <circle cx="168" cy="196" r="9" fill="#F4F1EA" stroke="#C62828" stroke-width="1.4"/>
+  <text x="164" y="200" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1</text>
+  <rect x="176" y="210" width="70" height="30" rx="2" fill="#F4F1EA" stroke="#C62828" stroke-width="1.2"/>
+  <text x="182" y="224" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">armpit</text>
+  <text x="182" y="238" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">muscle</text>
+
+  <!-- knife flat on a rib -->
+  <path d="M210,168 L268,188 L260,202 L202,182 Z" fill="#E4DCCE" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M202,182 L184,198 L196,210 L214,194 Z" fill="#6B4428" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="286" y="166" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">knife</text>
+  <text x="286" y="180" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">on ribs</text>
+
+  <!-- inset: muscle only, no socket -->
+  <rect x="12" y="300" width="180" height="108" rx="6" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="320" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Muscle only</text>
+  <path d="M36,360 Q48,400 70,348" stroke="#8A8175" stroke-width="3"/>
+  <path d="M70,348 Q86,404 108,356" stroke="#8A8175" stroke-width="3"/>
+  <path d="M128,348 L168,362 L150,392 L116,376 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.2"/>
+  <path d="M112,368 L128,360" stroke="#1A1A1A" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text x="22" y="396" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Blade floats on the ribs.</text>
+
+  <rect x="204" y="300" width="184" height="108" rx="6" fill="#F7F3EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="214" y="320" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">No socket</text>
+  <circle cx="268" cy="358" r="18" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <circle cx="268" cy="358" r="8" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M250,340 L286,376 M286,340 L250,376" stroke="#C62828" stroke-width="2.4"/>
+  <text x="214" y="396" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">That joint is the hip.</text>
 </svg>

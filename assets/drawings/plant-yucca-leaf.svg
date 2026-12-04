@@ -1,29 +1,187 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="340" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Leaf and stem. Agave is not yucca. Raw agave burns.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">YUCCA</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">AGAVE — do not eat raw</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF — thin, white threads</text>
-  <path d="M90,170 L70,78" stroke="#6E8F45" stroke-width="8"/>
-  <path d="M90,170 L40,110" stroke="#7C9A46" stroke-width="7"/>
-  <path d="M90,170 L140,100" stroke="#6E8F45" stroke-width="7"/>
-  <path d="M78,120 C70,118 66,126 74,128 M62,130 C54,128 50,136 58,138" stroke="#F4F1EA" stroke-width="1.6"/>
-  <text x="16" y="190" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Narrow sword. Sharp tip. Curling</text>
-  <text x="16" y="204" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">fibers. No big teeth on the edge.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF — thick, toothed</text>
-  <path d="M300,176 L250,96 L268,100 L246,124 L266,122 L248,148 L300,176 Z" fill="#3E6B32"/>
-  <path d="M300,176 L350,96 L332,100 L354,124 L334,122 L352,148 L300,176 Z" fill="#2F6B3A"/>
-  <path d="M300,176 L300,86" stroke="#1A1A1A" stroke-width="3"/>
-  <circle cx="300" cy="84" r="3" fill="#1A1A1A"/>
-  <text x="210" y="198" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Fleshy. Teeth along the side.</text>
-  <text x="210" y="212" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Big dark spine at the tip.</text>
-  <text x="16" y="232" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM — trunk or rosette</text>
-  <path d="M90,248 L90,300" stroke="#8A6A42" stroke-width="10"/>
-  <path d="M90,268 L70,250 M90,280 L112,262" stroke="#6E8F45" stroke-width="4"/>
-  <text x="16" y="324" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Trunk, or a ground rosette.</text>
-  <text x="210" y="240" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM — rosette. Blooms once.</text>
-  <path d="M300,268 L270,300 M300,268 L300,308 M300,268 L332,300" stroke="#3E6B32" stroke-width="6"/>
-  <text x="210" y="324" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Sap burns skin and mouth.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" aria-hidden="true">
+  <rect width="400" height="700" fill="#F4F1EA"/>
+  <text x="12" y="17" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Curling threads, no big teeth. Teeth mean agave.</text>
+  <rect x="8" y="24" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,34 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="38" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">YUCCA · LEAF NOT FOOD</text>
+  <rect x="206" y="24" width="186" height="20" fill="#C62828"/>
+  <path d="M214,30 l10,10 M224,30 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="232" y="38" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">AGAVE · DO NOT CHEW</text>
+
+  <text x="12" y="60" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">NARROW SWORD</text>
+  <text x="214" y="60" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLESHY TIP</text>
+
+  <!-- yucca blade, concavo-convex, about 4 cm wide at 6 px/cm -->
+  <path d="M86,78 C98,112 106,168 102,230 C100,258 94,274 86,278 C78,274 72,258 70,230 C66,168 74,112 86,78 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M84,96 C90,140 94,190 90,255" fill="none" stroke="#2A4A30" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M78,120 C76,160 74,210 76,255" fill="none" stroke="#243E2C" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M94,118 C98,160 100,210 96,252" fill="none" stroke="#243E2C" stroke-width="1.1" stroke-linecap="round" opacity="0.65"/>
+  <path d="M80,140 C86,150 90,148 96,138" fill="none" stroke="#8FB56A" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M86,78 L86,66" fill="none" stroke="#3A2A1A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M86,66 L83,74 L89,74 Z" fill="#2A2118"/>
+  <!-- brown horny margin, no teeth -->
+  <path d="M84,92 C74,150 70,210 74,262" fill="none" stroke="#6B4A2A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M88,92 C98,150 102,210 98,262" fill="none" stroke="#6B4A2A" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- curling threads: ink then cream so they read as white fibers -->
+  <path d="M76,108 C64,102 58,114 68,118 C76,122 60,126 70,132" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M76,108 C64,102 58,114 68,118 C76,122 60,126 70,132" fill="none" stroke="#F7F4EA" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M74,132 C60,128 56,142 68,144 C78,146 62,154 72,158" fill="none" stroke="#1A1A1A" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M74,132 C60,128 56,142 68,144 C78,146 62,154 72,158" fill="none" stroke="#F4F1EA" stroke-width="0.65" stroke-linecap="round"/>
+  <path d="M72,158 C58,154 54,168 66,172 C74,176 58,180 68,186" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M72,158 C58,154 54,168 66,172 C74,176 58,180 68,186" fill="none" stroke="#F7F4EA" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M72,186 C60,184 56,196 66,200 C74,204 62,210 70,214" fill="none" stroke="#1A1A1A" stroke-width="1.35" stroke-linecap="round"/>
+  <path d="M72,186 C60,184 56,196 66,200 C74,204 62,210 70,214" fill="none" stroke="#E7DCC4" stroke-width="0.65" stroke-linecap="round"/>
+  <path d="M74,214 C62,212 58,224 70,226 C78,228 64,234 72,238" fill="none" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M74,214 C62,212 58,224 70,226 C78,228 64,234 72,238" fill="none" stroke="#F7F4EA" stroke-width="0.65" stroke-linecap="round"/>
+  <path d="M76,238 C66,236 62,246 72,248 C80,250 70,256 76,258" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M76,238 C66,236 62,246 72,248 C80,250 70,256 76,258" fill="none" stroke="#E7DCC4" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M96,112 C110,106 116,118 106,122 C98,126 114,130 104,136" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M96,112 C110,106 116,118 106,122 C98,126 114,130 104,136" fill="none" stroke="#F7F4EA" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M100,138 C114,132 118,146 106,150 C98,154 112,160 102,166" fill="none" stroke="#1A1A1A" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M100,138 C114,132 118,146 106,150 C98,154 112,160 102,166" fill="none" stroke="#F4F1EA" stroke-width="0.65" stroke-linecap="round"/>
+  <path d="M102,166 C116,162 118,176 106,180 C98,184 112,190 104,196" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M102,166 C116,162 118,176 106,180 C98,184 112,190 104,196" fill="none" stroke="#F7F4EA" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M100,198 C112,194 116,206 106,210 C98,214 110,218 102,224" fill="none" stroke="#1A1A1A" stroke-width="1.35" stroke-linecap="round"/>
+  <path d="M100,198 C112,194 116,206 106,210 C98,214 110,218 102,224" fill="none" stroke="#E7DCC4" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M98,226 C110,224 112,234 104,238 C96,242 106,246 100,250" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M98,226 C110,224 112,234 104,238 C96,242 106,246 100,250" fill="none" stroke="#F7F4EA" stroke-width="0.6" stroke-linecap="round"/>
+  <path d="M124,88 L96,74" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="126" y="86" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">sharp tip</text>
+  <path d="M124,124 L108,120" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="126" y="122" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">threads</text>
+  <text x="126" y="148" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">no hooks</text>
+  <text x="126" y="176" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">no big teeth</text>
+  <text x="126" y="198" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">channeled</text>
+  <text x="12" y="308" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Do not eat the leaf.</text>
+
+  <!-- agave blade: fleshy, ~18 cm wide, tip of a longer leaf -->
+  <path d="M300,108 C286,124 262,154 248,196 C238,230 236,258 246,284 L300,292 L354,284 C364,258 362,230 352,196 C338,154 314,124 300,108 Z" fill="#4E6E52" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M300,120 C292,160 286,210 290,270" fill="none" stroke="#2C4634" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M286,150 C280,190 278,230 284,268" fill="none" stroke="#2C4634" stroke-width="1.3" stroke-linecap="round" opacity="0.4"/>
+  <path d="M316,148 C322,190 324,230 316,268" fill="none" stroke="#2C4634" stroke-width="1.3" stroke-linecap="round" opacity="0.4"/>
+  <path d="M268,168 C290,180 320,176 340,160" fill="none" stroke="#8FB07A" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <path d="M352,155 C368,198 370,246 356,280" fill="none" stroke="#1E3328" stroke-width="7" stroke-linecap="round"/>
+  <path d="M350,158 C364,198 366,244 354,276" fill="none" stroke="#9BB686" stroke-width="2" stroke-linecap="round"/>
+  <!-- horny margin -->
+  <path d="M296,118 C274,148 250,196 242,250 C240,266 244,278 250,284" fill="none" stroke="#C4A574" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M304,118 C326,148 350,196 358,250 C360,266 356,278 350,284" fill="none" stroke="#C4A574" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- terminal spine, about 5 cm -->
+  <path d="M300,108 L293,96 L300,70 L307,96 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M300,78 L303,98" fill="none" stroke="#6B5344" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- hooked teeth, outward -->
+  <path d="M277,132 L266,126 L270,140 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M263,156 L250,152 L256,166 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M251,180 L238,178 L246,192 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M243,210 L230,208 L238,222 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M240,233 L226,232 L236,246 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M240,254 L228,256 L238,266 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M323,132 L334,126 L330,140 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M337,156 L350,152 L344,166 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M349,180 L362,178 L354,192 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M357,210 L370,208 L362,222 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M360,233 L374,232 L364,246 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M360,254 L372,256 L362,266 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <!-- TELL on the hooked teeth -->
+  <ellipse cx="232" cy="236" rx="18" ry="16" fill="none" stroke="#C62828" stroke-width="2.2"/>
+  <text x="206" y="198" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="330" y="64" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">dark spine</text>
+  <path d="M348,68 L308,78" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="206" y="308" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hooked teeth</text>
+  <text x="286" y="308" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">fleshy, not a sword</text>
+
+  <!-- cuts, same scale -->
+  <text x="12" y="332" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">cut across</text>
+  <path d="M16,346 C28,336 52,336 64,346 C52,342 28,342 16,346 Z" fill="#5E8A4C" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M24,344 C36,340 48,340 56,344" fill="none" stroke="#2A4A30" stroke-width="1"/>
+  <text x="70" y="348" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">thin, stiff</text>
+  <path d="M206,368 C230,340 330,340 360,368 C330,356 230,356 206,368 Z" fill="#4E6E52" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M230,360 C270,350 320,350 348,360" fill="none" stroke="#2C4634" stroke-width="1.2"/>
+  <text x="206" y="386" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">thick cut, same scale</text>
+
+  <path d="M12,404 L72,404" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,399 L12,409 M72,399 L72,409" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="78" y="408" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">10 cm</text>
+  <path d="M250,404 L310,404" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M250,399 L250,409 M310,399 L310,409" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="316" y="408" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">10 cm</text>
+  <text x="12" y="424" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Leaves above: same scale. Plants below: smaller, still matched.</text>
+
+  <!-- plants, smaller than the leaves, matched to each other -->
+  <text x="12" y="448" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROSETTE OR TRUNK</text>
+  <text x="214" y="448" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TIGHT ROSETTE</text>
+
+  <!-- yucca ground rosette: stiff swords -->
+  <path d="M28,592 L18,548 L26,556 L40,592 Z" fill="#2C4E34" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M70,592 L80,546 L72,556 L56,592 Z" fill="#2C4E34" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M34,592 L24,528 L32,536 L46,592 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M64,592 L74,526 L66,536 L52,592 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M40,592 L44,512 L48,500 L52,512 L58,592 Z" fill="#5E8A4C" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M48,500 L48,492" stroke="#2A2118" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M32,540 C24,536 22,546 30,548" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M32,540 C24,536 22,546 30,548" fill="none" stroke="#F7F4EA" stroke-width="0.45"/>
+  <path d="M58,530 L70,516" stroke="#5C7A40" stroke-width="1.5"/>
+  <path d="M70,518 C66,522 66,532 72,530 C76,528 76,520 70,518 Z" fill="#F3E6C4" stroke="#1A1A1A" stroke-width="0.7"/>
+
+  <!-- short trunk with a skirt of dead leaves -->
+  <path d="M112,592 L100,548 L112,566 L122,592 Z" fill="#6B5344" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M148,592 L158,552 L146,568 L136,592 Z" fill="#6B5344" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M118,592 L116,552 C118,538 150,538 152,552 L150,592 Z" fill="#A68458" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M120,562 L148,560 M118,574 L150,572 M122,586 L148,584" stroke="#5C4030" stroke-width="1"/>
+  <path d="M124,548 L112,512 L120,520 L132,548 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M146,548 L158,510 L150,520 L136,548 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M128,548 L132,508 L136,496 L140,508 L146,548 Z" fill="#5E8A4C" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M136,496 L136,488" stroke="#2A2118" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M140,520 L152,506" stroke="#5C7A40" stroke-width="1.5"/>
+  <path d="M152,508 C148,512 148,522 154,520 C158,518 158,510 152,508 Z" fill="#F3E6C4" stroke="#1A1A1A" stroke-width="0.7"/>
+
+  <!-- agave: thick leaves, dark spines, a few teeth -->
+  <path d="M236,592 L222,560 L216,548 L228,554 L248,592 Z" fill="#3A5640" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M216,548 L210,538" stroke="#2A2118" stroke-width="2" stroke-linecap="round"/>
+  <path d="M228,556 L220,552 L226,562 Z" fill="#2A2118"/>
+  <path d="M292,592 L320,556 L328,544 L314,552 L276,592 Z" fill="#3A5640" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M328,544 L336,534" stroke="#2A2118" stroke-width="2" stroke-linecap="round"/>
+  <path d="M314,554 L322,550 L316,560 Z" fill="#2A2118"/>
+  <path d="M240,590 L224,536 L218,520 L230,528 L252,590 Z" fill="#4E6E52" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M218,520 L212,510" stroke="#2A2118" stroke-width="2" stroke-linecap="round"/>
+  <path d="M226,530 L218,526 L224,536 Z" fill="#2A2118"/>
+  <path d="M278,590 L298,528 L304,512 L290,522 L264,590 Z" fill="#4E6E52" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M304,512 L310,502" stroke="#2A2118" stroke-width="2" stroke-linecap="round"/>
+  <path d="M236,590 L242,530 L248,496 L254,484 L260,496 L266,530 L272,590 Z" fill="#5E8460" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M254,484 L250,474 L254,462 L258,474 Z" fill="#2A2118" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M246,520 L238,516 L244,526 Z" fill="#2A2118"/>
+  <path d="M262,518 L270,514 L264,526 Z" fill="#2A2118"/>
+  <!-- sap from a cut tip, on the agave only -->
+  <circle cx="214" cy="544" r="2.4" fill="#E7DCC4" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="210" cy="552" r="1.6" fill="#E7DCC4" stroke="#1A1A1A" stroke-width="0.5"/>
+  <path d="M206,528 L212,534 M212,528 L206,534" stroke="#C62828" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- top of the tall stalk, kept in the right pane -->
+  <g transform="translate(0,22)">
+  <path d="M360,560 L360,520" stroke="#5C7A40" stroke-width="3" stroke-linecap="round"/>
+  <path d="M354,528 L366,536 M354,534 L366,542" stroke="#1A1A1A" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M360,508 L360,478" stroke="#5C7A40" stroke-width="3" stroke-linecap="round"/>
+  <path d="M360,486 L346,478" stroke="#5C7A40" stroke-width="1.4"/>
+  <path d="M346,478 L342,468 C348,466 354,472 350,478 Z" fill="#E2C44A" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M346,468 L346,460" stroke="#C4A84A" stroke-width="1"/>
+  <circle cx="346" cy="459" r="1.4" fill="#8A6A20" stroke="#1A1A1A" stroke-width="0.4"/>
+  <path d="M360,478 L374,470" stroke="#5C7A40" stroke-width="1.4"/>
+  <path d="M374,470 L378,460 C372,458 366,464 370,470 Z" fill="#E2C44A" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M374,460 L376,452" stroke="#C4A84A" stroke-width="1"/>
+  <circle cx="376" cy="451" r="1.4" fill="#8A6A20" stroke="#1A1A1A" stroke-width="0.4"/>
+  </g>
+  <text x="318" y="462" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">yellow</text>
+
+  <path d="M16,604 L184,604" stroke="#8A6A42" stroke-width="3" stroke-linecap="round"/>
+  <path d="M206,604 L384,604" stroke="#8A6A42" stroke-width="3" stroke-linecap="round"/>
+  <text x="8" y="622" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">ground rosette</text>
+  <text x="108" y="622" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">short trunk</text>
+  <text x="12" y="638" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Can flower again later.</text>
+  <text x="214" y="622" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Blooms once, then dies.</text>
+  <text x="214" y="638" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Sap burns. Do not chew.</text>
+
+  <rect x="8" y="658" width="384" height="36" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <ellipse cx="36" cy="676" rx="24" ry="12" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="18" y="680" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TELL</text>
+  <text x="68" y="672" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Hooked teeth and a dark tip spine.</text>
+  <text x="68" y="686" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Yucca has threads and no big teeth.</text>
 </svg>

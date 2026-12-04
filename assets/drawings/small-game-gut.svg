@@ -1,32 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Rabbit or squirrel belly. Shallow slit, then pull the guts.</text>
-  <!-- body cavity -->
-  <path d="M40,70 L200,60 L210,200 L50,210 Z" fill="#F7F3EA" stroke="#8A6A42" stroke-width="6"/>
-  <path d="M70,80 L180,74" stroke="#1B6B93" stroke-width="3" stroke-dasharray="6 4"/>
-  <text x="70" y="100" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">slit the belly wall only</text>
-  <!-- liver -->
-  <path d="M70,120 C70,108 120,108 128,124 C132,140 100,150 78,142 Z" fill="#8C3A32"/>
-  <circle cx="96" cy="128" r="6" fill="#2E6F40" stroke="#1A1A1A"/>
-  <text x="136" y="128" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">green bile sac</text>
-  <text x="48" y="158" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">do not break it</text>
-  <!-- intestines -->
-  <path d="M80,170 C100,188 90,200 110,190 C96,206 78,198 80,180" stroke="#E7B4A8" stroke-width="8"/>
-  <text x="48" y="196" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">don't cut the gut</text>
-  <!-- bladder -->
-  <ellipse cx="168" cy="176" rx="14" ry="10" fill="#F5D76E" stroke="#C62828"/>
-  <text x="154" y="198" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">bladder</text>
-  <!-- bad liver inset -->
-  <rect x="230" y="50" width="156" height="180" rx="8" fill="#FFFFFF" stroke="#C62828" stroke-width="3"/>
-  <text x="242" y="72" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">DO NOT EAT</text>
-  <path d="M258,96 C258,84 310,84 318,100 C324,120 290,132 262,124 Z" fill="#8C3A32"/>
-  <circle cx="274" cy="108" r="3" fill="#FFFFFF" stroke="none"/>
-  <circle cx="288" cy="114" r="3" fill="#FFFFFF" stroke="none"/>
-  <circle cx="300" cy="104" r="3" fill="#FFFFFF" stroke="none"/>
-  <circle cx="282" cy="120" r="2.5" fill="#FFFFFF" stroke="none"/>
-  <text x="242" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Many white spots</text>
-  <text x="242" y="174" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">on the liver, or a</text>
-  <text x="242" y="192" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">big swollen spleen.</text>
-  <text x="242" y="214" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Wash your hands.</text>
-  <text x="16" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">A smooth dark-red liver is normal. Spots mean disease.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="700" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Slit the belly wall only. Then pull the guts.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashed red with an X: do not cut. Head is at the top.</text>
+
+  <!-- hind feet, behind the body -->
+  <path d="M128,498 C112,518 100,536 96,552 L128,556 L132,534 C136,520 142,508 154,498 Z" fill="#A67C52" stroke-width="1.4"/>
+  <path d="M92,550 L84,564 M108,556 L106,570 M122,554 L128,568" stroke="#3A2A1C" stroke-width="1.4"/>
+  <path d="M272,498 C288,518 300,536 304,552 L272,556 L268,534 C264,520 258,508 246,498 Z" fill="#A67C52" stroke-width="1.4"/>
+  <path d="M308,550 L316,564 M292,556 L294,570 M278,554 L272,568" stroke="#3A2A1C" stroke-width="1.4"/>
+
+  <!-- ears -->
+  <path d="M156,118 C146,78 154,46 176,42 C196,40 204,74 194,112 C186,128 166,130 156,118 Z" fill="#C4A574" stroke-width="1.5"/>
+  <path d="M164,110 C158,80 166,58 180,56 C190,62 192,86 184,110 Z" fill="#E8B4A8" stroke="none"/>
+  <path d="M206,118 C216,78 230,46 250,50 C268,56 262,92 244,116 C232,130 212,128 206,118 Z" fill="#C4A574" stroke-width="1.5"/>
+  <path d="M214,112 C222,84 234,66 246,68 C254,78 248,100 234,112 Z" fill="#E8B4A8" stroke="none"/>
+
+  <!-- body fur -->
+  <path d="M168,150 C140,168 124,210 122,270 C120,340 128,410 150,460 C170,492 190,508 200,512 C210,508 230,492 250,460 C272,410 280,340 278,270 C276,210 260,168 232,150 C214,142 186,142 168,150 Z" fill="#C4A574" stroke-width="1.8"/>
+  <path d="M176,168 C188,160 214,160 226,170 C214,166 190,166 176,176 Z" fill="#F7F3EA" stroke="none"/>
+
+  <!-- head -->
+  <path d="M170,132 C162,118 170,100 188,96 C210,92 228,108 226,128 C224,146 206,158 186,154 C174,150 172,140 170,132 Z" fill="#C4A574" stroke-width="1.5"/>
+  <path d="M196,100 C192,92 196,86 204,88 C210,92 208,100 202,102 Z" fill="#1A1A1A" stroke="none"/>
+  <ellipse cx="184" cy="124" rx="4" ry="3.4" fill="#1A1A1A" stroke="none"/>
+  <circle cx="183" cy="123" r="1" fill="#F4F1EA" stroke="none"/>
+  <ellipse cx="214" cy="124" rx="4" ry="3.4" fill="#1A1A1A" stroke="none"/>
+  <circle cx="213" cy="123" r="1" fill="#F4F1EA" stroke="none"/>
+  <path d="M188,108 L170,100 M190,104 L174,96 M214,104 L230,96 M212,108 L228,102" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- front legs -->
+  <path d="M150,190 C132,200 118,220 116,236 C128,232 142,216 152,202 Z" fill="#A67C52" stroke-width="1.3"/>
+  <path d="M250,190 C268,200 282,220 284,236 C272,232 258,216 248,202 Z" fill="#A67C52" stroke-width="1.3"/>
+
+  <!-- opened belly wall flaps -->
+  <path d="M156,230 C148,280 150,360 162,420 L186,400 C176,340 178,270 184,236 Z" fill="#F0E2CC" stroke="#5C4030" stroke-width="1.3"/>
+  <path d="M244,230 C252,280 250,360 238,420 L214,400 C224,340 222,270 216,236 Z" fill="#F0E2CC" stroke="#5C4030" stroke-width="1.3"/>
+  <!-- dashed cut edges: belly wall only -->
+  <path d="M178,228 C170,300 174,370 186,418" stroke="#C62828" stroke-width="2.2" stroke-dasharray="5 3.5"/>
+  <path d="M222,228 C230,300 226,370 214,418" stroke="#C62828" stroke-width="2.2" stroke-dasharray="5 3.5"/>
+
+  <!-- cavity -->
+  <path d="M184,228 C176,250 174,400 190,424 L210,424 C226,400 226,250 216,228 Z" fill="#F6EFE2" stroke="#5C4030" stroke-width="1.4"/>
+
+  <!-- ribs -->
+  <path d="M190,236 Q184,252 192,262 M198,234 Q192,252 200,264 M206,234 Q200,252 208,264 M214,236 Q208,252 214,262" stroke="#8A8175" stroke-width="1.3"/>
+  <path d="M188,258 L214,258" stroke="#E7E0D4" stroke-width="3"/>
+
+  <!-- lungs and heart -->
+  <path d="M190,242 C198,236 208,238 210,248 C208,256 196,258 190,250 Z" fill="#F0C2BC" stroke="#A86862" stroke-width="1"/>
+  <path d="M206,246 C216,240 224,246 222,256 C214,262 204,258 204,250 Z" fill="#E7B3AC" stroke="#A86862" stroke-width="1"/>
+  <path d="M198,250 C194,244 198,236 206,238 C214,242 212,254 204,258 C196,260 196,254 198,250 Z" fill="#7A1E1E" stroke="#4A1010" stroke-width="1"/>
+
+  <!-- diaphragm -->
+  <path d="M186,268 C198,258 214,258 220,270" stroke="#7A4038" stroke-width="2"/>
+
+  <!-- liver, multi-lobe, cranial abdomen -->
+  <path d="M182,274 C176,292 184,328 206,332 C228,336 236,308 232,286 C226,270 206,264 192,268 C186,270 182,272 182,274 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.1"/>
+  <path d="M196,278 C200,300 198,322 206,328" stroke="#5A241E" stroke-width="1.2"/>
+  <path d="M214,276 C220,296 218,318 210,326" stroke="#5A241E" stroke-width="1"/>
+  <ellipse cx="200" cy="292" rx="14" ry="6" fill="#FFFFFF" opacity="0.18" stroke="none"/>
+
+  <!-- green bile sac on the underside of the right lobe. Normal. Do not break. -->
+  <path d="M188,300 C184,308 186,322 196,324 C206,322 208,308 202,300 C198,294 192,294 188,300 Z" fill="#2E6F40" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="196" cy="308" rx="4" ry="6" fill="#3E8F52" stroke="none"/>
+  <circle cx="196" cy="310" r="18" fill="none" stroke="#C62828" stroke-width="1.7"/>
+
+  <!-- stomach, animal's left -->
+  <path d="M214,300 C224,292 234,300 232,316 C228,328 214,326 210,314 C208,306 210,302 214,300 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1"/>
+
+  <!-- cecum, the big thin sac. Spiral pouches. Do not cut. -->
+  <path d="M178,338 C170,358 176,400 204,408 C232,414 242,384 236,358 C228,338 200,328 178,338 Z" fill="#C6A44A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M178,338 C170,358 176,400 204,408 C232,414 242,384 236,358 C228,338 200,328 178,338 Z" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M184,352 C200,346 220,352 230,364 M186,370 C204,362 222,370 232,382 M190,388 C206,380 220,390 226,400" stroke="#8C7330" stroke-width="1.2"/>
+
+  <!-- intestine coils -->
+  <path d="M210,360 C220,352 232,360 226,372 C218,382 206,374 210,360 Z" fill="none" stroke="#C47A6A" stroke-width="4"/>
+  <path d="M206,378 C216,372 228,382 220,392 C210,400 198,390 206,378 Z" fill="none" stroke="#C47A6A" stroke-width="3.5"/>
+  <path d="M214,348 C222,344 230,350 226,358" fill="none" stroke="#C62828" stroke-width="1.6" stroke-dasharray="3 2"/>
+
+  <!-- bladder in the pelvis, may bulge forward. Do not cut. -->
+  <path d="M186,430 C180,448 186,478 204,482 C222,478 228,450 220,432 C214,422 196,420 186,430 Z" fill="#E1C35A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M186,430 C180,448 186,478 204,482 C222,478 228,450 220,432 C214,422 196,420 186,430 Z" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M200,424 L200,448" stroke="#C4A574" stroke-width="2"/>
+  <!-- pinch -->
+  <path d="M190,424 C194,418 206,418 210,424" stroke="#E8C4A8" stroke-width="4"/>
+  <path d="M190,424 C194,418 206,418 210,424" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- cotton tail -->
+  <circle cx="200" cy="508" r="10" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- X marks -->
+  <path d="M224,360 L236,372 M236,360 L224,372" stroke="#C62828" stroke-width="2"/>
+  <path d="M194,450 L208,464 M208,450 L194,464" stroke="#C62828" stroke-width="2"/>
+
+  <!-- labels -->
+  <text x="12" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">heart and lungs</text>
+  <text x="12" y="264" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull these too</text>
+  <path d="M108,252 L186,250" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <text x="12" y="300" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">liver</text>
+  <path d="M48,294 L176,300" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <text x="12" y="340" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bile sac</text>
+  <text x="12" y="356" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not break</text>
+  <path d="M78,346 L178,314" stroke="#C62828" stroke-width="1.1"/>
+
+  <text x="268" y="236" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">belly wall only</text>
+  <path d="M262,240 L226,250" stroke="#C62828" stroke-width="1.1"/>
+
+  <text x="268" y="360" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">big cecum</text>
+  <text x="268" y="376" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">X do not cut</text>
+  <path d="M262,364 L236,370" stroke="#C62828" stroke-width="1.1"/>
+
+  <text x="268" y="408" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">intestines</text>
+  <path d="M262,404 L232,386" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <text x="250" y="470" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bladder</text>
+  <text x="250" y="486" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">X do not cut</text>
+  <path d="M248,466 L220,456" stroke="#C62828" stroke-width="1.1"/>
+
+  <text x="12" y="608" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Slit stops before the bladder. Pinch the neck if it is full.</text>
+  <text x="12" y="630" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Green sac is on the underside of the liver. It is normal.</text>
+  <text x="12" y="652" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Squirrel: same slit and same sac. Its cecum is smaller.</text>
+  <text x="12" y="674" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">The big tan sac is the cecum. A nick spoils the meat.</text>
 </svg>

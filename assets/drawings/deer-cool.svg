@@ -1,27 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <!-- shade -->
-  <path d="M20,40 L120,18 L210,40 L210,70 L20,70 Z" fill="#D6D0C4" stroke="none"/>
-  <text x="36" y="58" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">SHADE</text>
-  <!-- ground hot -->
-  <rect x="16" y="248" width="368" height="36" fill="#E7C4A0" stroke="none"/>
-  <text x="24" y="270" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">hot ground — keep meat off it</text>
-  <!-- carcass propped -->
-  <path d="M70,200 L250,188 L268,150 L90,160 Z" fill="#C4A574"/>
-  <path d="M110,168 L200,162 L196,196 L116,200 Z" fill="#F7F3EA"/>
-  <path d="M150,162 L150,200" stroke="#2E6F40" stroke-width="4"/>
-  <text x="156" y="186" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stick props cavity</text>
-  <!-- air arrows -->
-  <path d="M40,120 L70,150" stroke="#1B6B93" stroke-width="3"/>
-  <path d="M70,150 L58,146 M70,150 L62,138" stroke="#1B6B93" stroke-width="3"/>
-  <text x="24" y="112" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">air</text>
-  <!-- hide off to the side -->
-  <path d="M268,160 C300,150 340,170 348,200 C320,210 280,200 268,180" fill="#8A6A42"/>
-  <text x="286" y="146" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">hide off in heat</text>
-  <!-- hock gland -->
-  <path d="M96,200 L88,236" stroke="#C4A574" stroke-width="8"/>
-  <circle cx="86" cy="228" r="7" fill="#1A1A1A" stroke="none"/>
-  <text x="104" y="214" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tarsal gland, inside the hock</text>
-  <text x="104" y="230" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not touch it, then the meat</text>
-  <text x="150" y="100" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Wipe. Do not rinse in a creek.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="530" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Cool it. Hide off. Meat off the ground.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Warm air. Shade. Do not touch the hock tufts.</text>
+
+  <!-- shade over the carcass only. Sun stays in the open. -->
+  <path d="M4,86 C36,58 90,66 130,52 C170,38 210,58 248,50 L248,96 L4,100 Z" fill="#2E6F40" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M40,78 C64,66 84,74 96,62 M140,74 C164,60 190,70 204,58" stroke="#1A3A24" stroke-width="1.2"/>
+  <text x="12" y="118" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">shade</text>
+
+  <circle cx="348" cy="70" r="12" fill="none" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M348,52 L348,46 M348,94 L348,88 M330,70 L324,70 M372,70 L366,70 M336,58 L332,54 M364,86 L368,90 M336,82 L332,86 M364,54 L368,50" stroke="#C62828" stroke-width="1.4"/>
+  <text x="328" y="118" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">sun</text>
+
+  <!-- poles first, then the skinned deer on them -->
+  <path d="M28,228 L300,214" stroke="#8B5E3C" stroke-width="7"/>
+  <path d="M36,246 L310,232" stroke="#6B4428" stroke-width="6"/>
+
+  <!-- skinned carcass, head left -->
+  <path d="M46,186 C40,166 56,148 82,146 C98,134 112,144 118,158 C138,146 176,140 210,142 C248,138 268,152 274,170 C278,188 270,206 250,212 C210,222 150,220 110,210 C78,202 52,196 46,186 Z" fill="#C47A6A" stroke="#5C3030" stroke-width="1.5"/>
+  <path d="M82,150 C64,140 46,150 42,166 C40,180 54,188 68,182 C76,176 84,164 86,156 Z" fill="#C47A6A" stroke-width="1.2"/>
+  <ellipse cx="58" cy="164" rx="3.4" ry="2.8" fill="#1A1A1A" stroke="none"/>
+  <path d="M44,176 L60,174" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M100,166 Q140,158 180,164 M200,160 Q230,166 258,176" stroke="#E6D3A1" stroke-width="1.2"/>
+  <!-- open cavity, propped -->
+  <path d="M120,176 C150,166 196,164 230,174 C244,186 238,204 210,210 C172,218 140,212 128,198 C116,186 116,180 120,176 Z" fill="#8E4038" stroke="#3E1814" stroke-width="1.2"/>
+  <path d="M138,184 Q134,196 142,206 M158,180 Q154,196 162,206 M178,180 Q176,196 182,206 M198,182 Q198,196 202,204" stroke="#E7E0D4" stroke-width="1.6"/>
+  <path d="M116,196 L236,178" stroke="#8B5E3C" stroke-width="4"/>
+  <text x="150" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hide off</text>
+
+  <!-- hide, separate, fur side out -->
+  <path d="M318,156 C344,140 382,150 384,178 C386,206 360,222 334,214 C312,206 300,180 318,156 Z" fill="#C4A574" stroke-width="1.4"/>
+  <path d="M332,164 L328,154 M348,158 L344,148 M362,166 L358,156 M350,186 L346,176" stroke="#6B4A2E" stroke-width="1.1"/>
+  <text x="316" y="146" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hide</text>
+  <text x="316" y="240" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">holds heat</text>
+
+  <!-- hot ground under the poles -->
+  <path d="M12,262 C90,272 170,258 250,268 C320,278 360,264 392,270 L392,296 L12,296 Z" fill="#C4A06A" stroke="#8A6A42" stroke-width="1"/>
+  <text x="20" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hot ground</text>
+  <path d="M118,274 L130,286 M130,274 L118,286" stroke="#C62828" stroke-width="2"/>
+  <text x="300" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">on poles</text>
+
+  <!-- hock -->
+  <rect x="12" y="308" width="376" height="210" rx="8" fill="#FBF8F2" stroke-width="1.3"/>
+  <text x="24" y="330" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Inside of the hock</text>
+  <text x="24" y="348" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Dark tuft on this face. Not the outer leg.</text>
+
+  <!-- thigh -->
+  <path d="M40,400 C52,368 108,360 132,382 C142,396 130,416 108,418 C78,422 46,414 40,400 Z" fill="#C4A574" stroke-width="1.3"/>
+  <!-- cannon and hoof, bent at the hock -->
+  <path d="M108,412 C132,404 156,418 156,440 L150,492 L122,494 L126,444 C120,424 100,418 108,412 Z" fill="#A67C52" stroke-width="1.3"/>
+  <path d="M122,492 L150,494 L154,508 L126,506 Z" fill="#2A241C"/>
+  <path d="M126,500 L132,508 M144,500 L148,508" stroke="#1A1A1A" stroke-width="1.1"/>
+  <!-- bone of the joint -->
+  <path d="M64,392 C96,382 124,392 146,412" stroke="#E7E0D4" stroke-width="3.5"/>
+  <path d="M64,392 C96,382 124,392 146,412" stroke="#5C564C" stroke-width="1"/>
+  <!-- tarsal tuft on the inside of the bend -->
+  <path d="M126,406 C116,394 122,378 140,378 C156,378 160,396 148,408 C138,418 128,414 126,406 Z" fill="#2A241C" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M128,386 L122,376 M138,382 L136,370 M150,390 L156,380" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <circle cx="176" cy="392" r="11" fill="#C62828" stroke-width="1"/>
+  <path d="M170,386 L182,398 M182,386 L170,398" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="192" y="386" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TARSAL</text>
+  <text x="192" y="404" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not touch</text>
+  <text x="192" y="426" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Then do not touch the meat.</text>
+  <text x="192" y="444" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Do not cut the tuft out.</text>
+
+  <!-- dirty hand, then meat -->
+  <path d="M36,470 C30,456 42,444 56,446 C66,434 82,438 80,452 C90,448 100,458 94,470 C90,482 64,486 48,478 Z" fill="#E0B07A" stroke-width="1.1"/>
+  <path d="M74,442 L84,432 M84,442 L74,432" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M108,468 L140,468" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M140,468 L132,462 M140,468 L132,474" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M156,456 C176,448 200,458 196,476 C178,486 154,478 156,456 Z" fill="#C47A6A" stroke-width="1.2"/>
+  <text x="206" y="472" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">then the meat</text>
 </svg>

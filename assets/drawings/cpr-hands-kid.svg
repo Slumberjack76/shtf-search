@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Child hand placement, close-up from above: heel of one hand on the lower half of the breastbone. AHA: one or two hands on the chest, not one hand on the forehead. -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="480" fill="#F4F1EA" stroke="none"/>
 
   <!-- CHILD on the back, head to the left (about 7 years old) -->
   <!-- torso and t-shirt, shorts at the waist -->
@@ -37,4 +37,38 @@
   <path d="M174,186 L174,206 C174,212 184,212 184,206 L186,190 Z M188,190 L188,214 C188,220 199,220 199,214 L200,190 Z M202,190 L202,218 C202,224 213,224 213,218 L214,190 Z M216,190 L216,214 C216,220 227,220 227,214 L228,188 Z" fill="#EED2A4"/>
   <path d="M186,168 L187,184 M200,168 L200,186 M213,168 L213,186" fill="none" stroke="#E2BB82" stroke-width="2"/>
   <path d="M222,144 C234,150 238,166 234,176 C230,182 224,178 224,170 Z" fill="#EED2A4"/>
+
+  <rect x="8" y="8" width="150" height="36" rx="3" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="16" y="23" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Center of the chest</text>
+  <text x="16" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Lower half of the bone</text>
+  <path d="M158,28 L170,145" fill="none" stroke="#1B6B93" stroke-width="1.3"/>
+
+  <rect x="248" y="28" width="144" height="36" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="256" y="43" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">One hand, or two</text>
+  <text x="256" y="58" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Firm floor. On the back.</text>
+  <path d="M248,46 L226,140" fill="none" stroke="#1A1A1A" stroke-width="1.3"/>
+
+  <path d="M12,292 H388" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="12" y="314" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Child: about 1/3 of the chest</text>
+
+  <!-- depth bar: full chest vs 1/3 -->
+  <path d="M28,340 L28,430" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M20,340 H36 M20,430 H36" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M28,340 L28,370" fill="none" stroke="#C62828" stroke-width="4"/>
+  <path d="M22,370 H34" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="44" y="358" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">about 1/3</text>
+  <text x="44" y="378" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">about 2 in (5 cm)</text>
+  <text x="44" y="420" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">full chest depth</text>
+
+  <!-- two-hand option -->
+  <rect x="230" y="332" width="156" height="100" rx="5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="238" y="350" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Or two hands</text>
+  <path d="M268,364 L268,400" fill="none" stroke="#1A1A1A" stroke-width="10"/>
+  <path d="M268,364 L268,400" fill="none" stroke="#EED2A4" stroke-width="6"/>
+  <ellipse cx="268" cy="404" rx="22" ry="12" fill="#E2BB82"/>
+  <ellipse cx="268" cy="392" rx="20" ry="10" fill="#EED2A4"/>
+  <text x="296" y="390" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">heel on the</text>
+  <text x="296" y="406" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">same spot</text>
+
+  <text x="12" y="456" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">100 to 120 a minute. Let the chest come all the way up.</text>
 </svg>

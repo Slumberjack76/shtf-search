@@ -1,13 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="260" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Bait stick: hook, then square notch, then the point.</text>
-  <path d="M30,120 L300,120 L330,108 L300,132 L30,132 Z" fill="#E7D3A8"/>
-  <path d="M46,120 L78,104 L90,120 Z" fill="#F4F1EA"/>
-  <text x="40" y="96" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">hook</text>
-  <path d="M160,132 L160,120 L186,120 L186,132 Z" fill="#F4F1EA"/>
-  <text x="148" y="156" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">square notch</text>
-  <text x="300" y="108" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">point</text>
-  <text x="16" y="196" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">The hook holds the long end of the release.</text>
-  <text x="16" y="220" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">The square notch locks into the upright.</text>
-  <text x="16" y="244" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">The point sticks out under the log, with the bait.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1070" aria-hidden="true">
+<rect width="400" height="1070" fill="#F4F1EA" stroke="none"/>
+<text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Bait stick. Hook, notch, then the point.</text>
+<text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">The hook holds the release. The notch locks the upright.</text>
+<text x="12" y="72" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">FRONT</text>
+<path d="M20,96 L300,96 L372,118 L300,140 L20,140 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="2"/>
+<path d="M20,96 L300,96 L294,108 L20,108 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M20,96 L300,96 L372,118 L300,140 L20,140 Z" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<path d="M36,118 Q150,112 280,122" fill="none" stroke="#6B4423" stroke-width="1.1"/>
+<path d="M52,96 L52,122 L108,96 Z" fill="#F4F1EA" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M20,96 L52,96 L52,108 L20,108 Z" fill="#7A4E2D" stroke="#1A1A1A" stroke-width="1"/>
+<path d="M108,96 L300,96 L294,108 L112,108 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M108,96 L300,96" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<path d="M300,104 L358,118 L300,132" fill="#E7C99A" stroke="none"/>
+<path d="M300,96 L372,118 L300,140" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<ellipse cx="348" cy="112" rx="10" ry="7" fill="#8B3A3A" stroke="#1A1A1A" stroke-width="1.2"/>
+<line x1="78" y1="110" x2="78" y2="160" stroke="#1A1A1A" stroke-width="1.25"/>
+<circle cx="78" cy="110" r="2.5" fill="#1A1A1A" stroke="none"/>
+<text x="40" y="178" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">HOOK</text>
+<text x="16" y="196" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">stub, then the hook</text>
+<line x1="348" y1="112" x2="348" y2="160" stroke="#1A1A1A" stroke-width="1.25"/>
+<circle cx="348" cy="112" r="2.5" fill="#1A1A1A" stroke="none"/>
+<text x="292" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">POINT</text>
+<text x="286" y="196" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">bait goes here</text>
+<text x="12" y="230" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">TOP  — turned. The square notch is on the side.</text>
+<path d="M20,250 L300,250 L372,272 L300,294 L20,294 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="2"/>
+<path d="M20,250 L300,250 L294,262 L20,262 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M20,250 L300,250 L372,272 L300,294 L20,294 Z" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<path d="M52,250 L52,262 M108,250 L108,262" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-dasharray="2 2"/>
+<path d="M188,250 L188,272 L230,272 L230,250 Z" fill="#F4F1EA" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M300,258 L358,272 L300,286" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M40,280 Q140,274 180,282" fill="none" stroke="#6B4423" stroke-width="1"/>
+<line x1="209" y1="272" x2="209" y2="312" stroke="#1A1A1A" stroke-width="1.25"/>
+<circle cx="209" cy="272" r="2.5" fill="#1A1A1A" stroke="none"/>
+<text x="150" y="330" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">SQUARE NOTCH</text>
+<text x="108" y="348" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">closer to the point than the hook</text>
+<text x="20" y="376" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Order from the blunt end: hook, notch, point.</text>
+<line x1="12" y1="394" x2="388" y2="394" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="418" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">How the two cuts lock</text>
+<rect x="12" y="432" width="376" height="150" rx="5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="24" y="454" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HOOK</text>
+<text x="78" y="454" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">holds the long end of the release</text>
+<path d="M28,520 L250,520 L250,548 L28,548 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M70,520 L70,540 L112,520" fill="#F4F1EA" stroke="#C62828" stroke-width="1.7" stroke-dasharray="4 2"/>
+<path d="M78,470 L150,496 L142,512 L70,486 Z" fill="#E7C99A" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M96,508 L104,528" fill="none" stroke="#1A1A1A" stroke-width="1.4"/>
+<path d="M98,522 L106,532 L112,520" fill="none" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="200" y="500" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">end sits</text>
+<text x="200" y="516" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">in the hook</text>
+<text x="28" y="568" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">The lip faces the blunt end, so the end cannot slide off.</text>
+<rect x="12" y="598" width="376" height="180" rx="5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="24" y="620" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">SQUARE NOTCH</text>
+<text x="150" y="620" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">locks into the upright</text>
+<path d="M70,650 L110,650 L110,700 L92,700 L92,732 L110,732 L110,744 L70,744 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.6"/>
+<path d="M40,704 L200,704 L220,718 L200,732 L150,732 L150,720 L118,720 L118,732 L40,732 Z" fill="#E7C99A" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M200,710 L248,718 L200,726" fill="none" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="230" y="700" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">point, with the bait</text>
+<text x="40" y="770" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">The upright stops the slide toward the hook.</text>
+<text x="12" y="810" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A nudge on the point must pop this notch free.</text>
+<text x="12" y="832" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">If it will not pop, shave the notch a little shallower.</text>
+<line x1="12" y1="850" x2="388" y2="850" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="874" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Put the bait on the point, under the log.</text>
+<text x="12" y="894" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">The animal has to move the stick to take it.</text>
+<path d="M24,930 L200,908 L230,968 L70,990 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="1.3"/>
+<path d="M40,1004 L150,1004 L166,1014 L150,1024 L40,1024 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.3"/>
+<ellipse cx="158" cy="1012" rx="7" ry="5" fill="#8B3A3A" stroke="#1A1A1A" stroke-width="1"/>
+<line x1="20" y1="1036" x2="200" y2="1036" stroke="#5C4030" stroke-width="1.6"/>
+<text x="210" y="1000" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">point sticks out</text>
+<text x="210" y="1018" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">under the log</text>
+<path d="M168,980 L176,1004" fill="none" stroke="#C62828" stroke-width="1.5"/>
+<path d="M168,996 L178,1008 L164,1006" fill="none" stroke="#C62828" stroke-width="1.3"/>
+<text x="210" y="1044" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">nudge drops the log</text>
 </svg>

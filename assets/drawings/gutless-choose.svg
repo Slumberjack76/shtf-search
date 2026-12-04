@@ -1,18 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Meat off the bone now, or a whole carcass until tomorrow.</text>
-  <rect x="16" y="48" width="176" height="220" rx="8" fill="#FFFFFF" stroke="#2E6F40" stroke-width="3"/>
-  <text x="28" y="76" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">GUTLESS</text>
-  <text x="28" y="104" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">You will take the</text>
-  <text x="28" y="124" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">meat off now.</text>
-  <rect x="40" y="150" width="36" height="50" fill="#C45C4A" stroke="none"/>
-  <rect x="86" y="150" width="36" height="50" fill="#C45C4A" stroke="none"/>
-  <rect x="132" y="160" width="36" height="40" fill="#C45C4A" stroke="none"/>
-  <text x="28" y="240" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">quarters off the bone</text>
-  <rect x="208" y="48" width="176" height="220" rx="8" fill="#FFFFFF" stroke="#1B6B93" stroke-width="3"/>
-  <text x="220" y="76" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">FIELD DRESS</text>
-  <text x="220" y="104" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">The whole carcass</text>
-  <text x="220" y="124" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">sits until tomorrow.</text>
-  <path d="M230,170 C250,150 340,150 356,176 C340,200 250,200 230,176 Z" fill="#C4A574"/>
-  <text x="220" y="240" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">open it and cool it</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="430" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Meat off today, or field dress it.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Guts left in overnight spoil the meat. Even if it is cold.</text>
+
+  <rect x="10" y="52" width="184" height="366" rx="8" fill="#F7F3EA" stroke="#2E6F40" stroke-width="2"/>
+  <circle cx="36" cy="78" r="12" fill="#F4F1EA" stroke="#2E6F40" stroke-width="1.8"/>
+  <path d="M30,78 L34,83 L44,70" stroke="#2E6F40" stroke-width="2.2"/>
+  <text x="54" y="74" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">TODAY</text>
+  <text x="54" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">meat off now</text>
+  <circle cx="168" cy="74" r="8" fill="#E0C15A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M168,60 L168,64 M168,84 L168,88 M154,74 L158,74 M178,74 L182,74 M158,64 L161,67 M175,81 L178,84 M158,84 L161,81 M175,67 L178,64" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- Lateral recumbency: belly and jaw on the hide, legs folded, head left. -->
+  <path d="M16,206 C48,196 110,192 184,202 L186,224 C110,234 40,230 14,216 Z" fill="#E7D3B0" stroke="#8A6A42" stroke-width="1.3"/>
+  <path d="M36,210 L40,220 M78,202 L82,214 M122,200 L124,212 M160,206 L162,218" stroke="#6B4A2E" stroke-width="1.1"/>
+  <path d="M150,168 C162,160 172,168 168,180 C160,188 148,184 146,174 Z" fill="#A67C52" stroke-width="1.2"/>
+  <path d="M164,178 L174,204 L162,210 L152,182 Z" fill="#B08968" stroke-width="1.2"/>
+  <path d="M168,206 L178,214 L164,216 Z" fill="#2A241C" stroke="none"/>
+  <path d="M78,176 C66,188 58,202 70,210 C82,214 94,200 96,186 C90,174 84,170 78,176 Z" fill="#B08968" stroke-width="1.2"/>
+  <path d="M62,206 L72,216 L82,208 L72,198 Z" fill="#2A241C" stroke="none"/>
+  <path d="M72,156 C98,142 140,140 164,152 C172,162 170,180 158,190 C132,202 96,204 76,192 C66,184 64,168 72,156 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1.4"/>
+  <path d="M86,150 C112,142 146,146 162,156" fill="none" stroke="#6E241C" stroke-width="1.2"/>
+  <path d="M72,164 C60,158 50,162 46,172 C52,178 66,176 74,168 Z" fill="#C4A574" stroke-width="1.3"/>
+  <path d="M46,166 C34,160 22,166 18,176 C16,184 22,190 32,188 C42,186 50,178 50,170 Z" fill="#C4A574" stroke-width="1.3"/>
+  <path d="M40,156 C34,142 48,136 54,148 C50,156 44,160 40,156 Z" fill="#E8B4A8" stroke-width="1.1"/>
+  <path d="M18,174 C14,178 16,186 22,186 C26,182 24,174 20,172 Z" fill="#1A1A1A" stroke="none"/>
+  <ellipse cx="32" cy="174" rx="2.8" ry="2.2" fill="#1A1A1A" stroke="none"/>
+  <circle cx="31.2" cy="173.3" r="0.8" fill="#F4F1EA" stroke="none"/>
+  <path d="M158,158 C166,152 172,158 168,166 C162,164 158,160 158,158 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1"/>
+  <text x="22" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">on its side, on the hide</text>
+
+  <path d="M28,268 C40,260 62,262 70,276 L62,302 C46,310 28,300 24,282 Z" fill="#B5443A" stroke="#6E241C" stroke-width="1.1"/>
+  <path d="M84,264 C102,256 128,260 136,278 L128,306 C108,314 84,304 78,284 Z" fill="#7A2E28" stroke="#3A1410" stroke-width="1.1"/>
+  <path d="M148,272 C160,264 176,268 178,284 L170,306 C156,312 144,302 144,286 Z" fill="#C45C4A" stroke="#6E241C" stroke-width="1.1"/>
+  <text x="22" y="328" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">shoulder</text>
+  <text x="96" y="328" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">loin</text>
+  <text x="156" y="328" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">hip</text>
+  <text x="22" y="358" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Same day. Air between</text>
+  <text x="22" y="376" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">the pieces.</text>
+  <text x="22" y="402" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Guts stay sealed in.</text>
+
+  <rect x="206" y="52" width="184" height="366" rx="8" fill="#F7F3EA" stroke="#C62828" stroke-width="2"/>
+  <circle cx="232" cy="78" r="12" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M224,70 L240,86 M240,70 L224,86" stroke="#C62828" stroke-width="2.2"/>
+  <text x="250" y="74" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">TOMORROW</text>
+  <text x="250" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">whole carcass</text>
+  <path d="M360,66 C352,70 348,80 352,88 C344,84 340,74 346,66 C350,62 356,62 360,66 Z" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <!-- same pose, hide still on, belly on the ground -->
+  <path d="M212,220 L384,220" stroke="#8A7A62" stroke-width="1.6"/>
+  <path d="M346,168 C358,160 368,168 364,180 C356,188 344,184 342,174 Z" fill="#A67C52" stroke-width="1.2"/>
+  <path d="M360,178 L370,204 L358,210 L348,182 Z" fill="#B08968" stroke-width="1.2"/>
+  <path d="M364,206 L374,214 L360,216 Z" fill="#2A241C" stroke="none"/>
+  <path d="M274,176 C262,188 254,202 266,210 C278,214 290,200 292,186 C286,174 280,170 274,176 Z" fill="#B08968" stroke-width="1.2"/>
+  <path d="M258,206 L268,216 L278,208 L268,198 Z" fill="#2A241C" stroke="none"/>
+  <path d="M268,156 C294,142 336,140 360,152 C368,162 366,180 354,190 C328,202 292,204 272,192 C262,184 260,168 268,156 Z" fill="#C4A574" stroke-width="1.4"/>
+  <path d="M282,150 C308,142 342,146 358,156" fill="none" stroke="#6B4A2E" stroke-width="1.1"/>
+  <path d="M296,146 L294,138 M320,142 L318,134 M344,148 L342,140" stroke="#6B4A2E" stroke-width="1.15"/>
+  <path d="M268,164 C256,158 246,162 242,172 C248,178 262,176 270,168 Z" fill="#C4A574" stroke-width="1.3"/>
+  <path d="M242,166 C230,160 218,166 214,176 C212,184 218,190 228,188 C238,186 246,178 246,170 Z" fill="#C4A574" stroke-width="1.3"/>
+  <path d="M236,156 C230,142 244,136 250,148 C246,156 240,160 236,156 Z" fill="#E8B4A8" stroke-width="1.1"/>
+  <path d="M214,174 C210,178 212,186 218,186 C222,182 220,174 216,172 Z" fill="#1A1A1A" stroke="none"/>
+  <ellipse cx="228" cy="174" rx="2.8" ry="2.2" fill="#1A1A1A" stroke="none"/>
+  <circle cx="227.2" cy="173.3" r="0.8" fill="#F4F1EA" stroke="none"/>
+  <path d="M300,168 C322,160 344,166 346,182 C340,194 316,196 300,186 C292,178 292,172 300,168 Z" fill="#E0C15A" stroke-width="1.2"/>
+  <path d="M300,168 C322,160 344,166 346,182 C340,194 316,196 300,186 C292,178 292,172 300,168 Z" fill="none" stroke="#C62828" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <path d="M314,170 L328,184 M328,170 L314,184" stroke="#C62828" stroke-width="2"/>
+  <text x="222" y="268" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">guts still in</text>
+  <path d="M246,296 L246,316 M236,306 L256,306 M238,298 L254,314 M254,298 L238,314" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="264" y="308" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">even if cold</text>
+  <text x="222" y="348" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Do not leave it whole.</text>
+  <text x="222" y="368" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Field dress it instead.</text>
+  <text x="222" y="396" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Open the belly tonight.</text>
 </svg>

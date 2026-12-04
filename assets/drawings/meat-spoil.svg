@@ -1,21 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <!-- ok meat -->
-  <rect x="20" y="36" width="160" height="90" rx="8" fill="#C45C4A" stroke="#2E6F40" stroke-width="3"/>
-  <text x="36" y="78" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">firm, moist</text>
-  <text x="36" y="98" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">mild smell</text>
-  <text x="36" y="148" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">CAN BE COOKED</text>
-  <text x="20" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">if it was kept cold</text>
-  <!-- bad meat -->
-  <rect x="210" y="36" width="170" height="90" rx="8" fill="#6E8A62" stroke="#C62828" stroke-width="3"/>
-  <path d="M230,70 C250,60 280,80 300,66" stroke="#3D6B4F" stroke-width="6"/>
-  <text x="226" y="100" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">green, sticky, sour</text>
-  <text x="226" y="148" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">DO NOT EAT</text>
-  <!-- bloat and hide slip -->
-  <ellipse cx="80" cy="230" rx="50" ry="30" fill="#C4A574" stroke="#C62828" stroke-width="3"/>
-  <text x="28" y="276" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">drum-tight and foul</text>
-  <path d="M200,210 C240,200 280,210 300,230" stroke="#8A6A42" stroke-width="8"/>
-  <path d="M220,214 L250,250" stroke="#6E8A62" stroke-width="6"/>
-  <text x="200" y="270" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hide slips, skin green</text>
-  <text x="140" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Rainbow on a dry cut can be normal.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 860" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="860" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Green, sticky, or foul: do not eat it.</text>
+  <text x="12" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Smell it. Look into the meat. Look at the carcass and the hide.</text>
+
+  <!-- FRESH WEDGE -->
+  <rect x="10" y="52" width="186" height="268" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="20" y="72" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">FRESH CUT</text>
+  <circle cx="176" cy="68" r="9" fill="#2E6F40" stroke="none"/>
+  <path d="M172,68 L175,72 L182,62" stroke="#F4F1EA" stroke-width="2" fill="none"/>
+  <!-- wedge: top face and cut depth, red all the way -->
+  <path d="M28,118 C24,100 70,90 110,96 C148,102 162,118 156,132 C140,144 60,146 36,132 Z" fill="#C45C4A" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M36,132 C60,146 120,148 156,132 L150,196 C110,210 50,206 36,188 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M48,150 C80,160 120,158 142,146" stroke="#8A4038" stroke-width="1"/>
+  <path d="M46,166 C82,178 118,174 144,160" stroke="#8A4038" stroke-width="1"/>
+  <path d="M50,182 C84,192 112,188 136,176" stroke="#E7B3A8" stroke-width="1"/>
+  <ellipse cx="90" cy="114" rx="28" ry="6" fill="#FFFFFF" opacity="0.28" stroke="none"/>
+  <text x="20" y="228" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">red all the way in</text>
+  <text x="20" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">firm, not sticky</text>
+  <path d="M28,268 C36,260 50,260 56,270 C50,280 34,280 28,268 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="36" cy="270" r="1.3" fill="#1A1A1A" stroke="none"/>
+  <circle cx="48" cy="270" r="1.3" fill="#1A1A1A" stroke="none"/>
+  <text x="64" y="276" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">mild smell</text>
+
+  <!-- SPOILED WEDGE -->
+  <rect x="204" y="52" width="186" height="268" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.8"/>
+  <text x="214" y="72" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">SPOILED CUT</text>
+  <circle cx="370" cy="68" r="9" fill="#C62828" stroke="none"/>
+  <path d="M366,63 L374,73 M374,63 L366,73" stroke="#F4F1EA" stroke-width="2" fill="none"/>
+  <path d="M222,118 C218,100 264,90 304,96 C342,102 356,118 350,132 C334,144 254,146 230,132 Z" fill="#8A6A55" stroke="#5C2824" stroke-width="1.1"/>
+  <!-- depth: green rind, red only in the deep center -->
+  <path d="M230,132 C254,146 314,148 350,132 L344,196 C304,210 244,206 230,188 Z" fill="#7A8A62" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M258,156 C286,168 320,164 334,150 L328,176 C300,188 268,184 258,172 Z" fill="#A8483C" stroke="none"/>
+  <text x="236" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">GREEN</text>
+  <!-- slime strings -->
+  <path d="M250,112 C258,100 270,108 266,118" stroke="#5C6B38" stroke-width="1.6" fill="none"/>
+  <path d="M280,108 C288,96 300,104 296,116" stroke="#5C6B38" stroke-width="1.6" fill="none"/>
+  <path d="M310,112 C318,100 328,108 324,118" stroke="#5C6B38" stroke-width="1.5" fill="none"/>
+  <text x="214" y="222" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">green into the meat</text>
+  <text x="214" y="240" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">sticky slime on top</text>
+  <path d="M214,258 C222,250 236,250 242,260 C236,270 220,270 214,258 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="222" cy="260" r="1.3" fill="#1A1A1A" stroke="none"/>
+  <circle cx="234" cy="260" r="1.3" fill="#1A1A1A" stroke="none"/>
+  <path d="M248,250 C258,244 268,250 262,256" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+  <path d="M250,260 C262,254 274,262 266,268" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+  <text x="276" y="258" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">sour, rotten</text>
+  <text x="214" y="292" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ammonia or sulfur</text>
+  <text x="214" y="308" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Do not taste it to check.</text>
+
+  <!-- CARCASS -->
+  <rect x="10" y="336" width="380" height="230" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="356" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Carcass, side view. Same animal, two bellies.</text>
+
+  <!-- normal deer -->
+  <g transform="translate(16,364)">
+    <path d="M78,36 C108,28 148,40 156,62 C164,84 140,98 108,96 C70,94 40,80 36,62 C32,44 52,40 78,36 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.1"/>
+    <path d="M40,58 C28,50 16,52 14,64 C18,74 36,72 46,66" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+    <ellipse cx="16" cy="58" rx="8" ry="6" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M10,52 L6,40 L16,50" fill="#8A6844" stroke="#1A1A1A" stroke-width="0.8"/>
+    <circle cx="12" cy="56" r="1.2" fill="#1A1A1A" stroke="none"/>
+    <path d="M48,92 L44,124 M70,98 L68,128 M112,96 L116,128 M136,84 L146,122" stroke="#6B4E32" stroke-width="2.2"/>
+    <text x="36" y="148" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">belly not tight</text>
+  </g>
+  <circle cx="28" cy="378" r="8" fill="#2E6F40" stroke="none"/>
+  <path d="M25,378 L27,381 L33,374" stroke="#F4F1EA" stroke-width="1.6" fill="none"/>
+
+  <!-- drum-tight deer -->
+  <g transform="translate(200,348)">
+    <ellipse cx="100" cy="78" rx="62" ry="48" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+    <!-- stretch lines -->
+    <path d="M70,62 C90,70 110,70 130,60" stroke="#8A6844" stroke-width="1" fill="none"/>
+    <path d="M64,80 C90,90 120,90 140,76" stroke="#8A6844" stroke-width="1" fill="none"/>
+    <path d="M72,98 C96,106 118,104 136,92" stroke="#8A6844" stroke-width="1" fill="none"/>
+    <path d="M46,70 C34,60 20,62 16,74 C22,84 40,82 50,76" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+    <ellipse cx="18" cy="66" rx="8" ry="6" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M12,60 L8,48 L18,58" fill="#8A6844" stroke="#1A1A1A" stroke-width="0.8"/>
+    <circle cx="14" cy="64" r="1.2" fill="#1A1A1A" stroke="none"/>
+    <path d="M58,112 L52,148 M82,118 L78,152 M124,114 L130,150 M146,96 L158,140" stroke="#6B4E32" stroke-width="2.2"/>
+    <!-- opened slit, foul -->
+    <path d="M96,70 L96,96" stroke="#3E1814" stroke-width="2"/>
+    <path d="M108,74 C118,68 128,74 122,82" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+    <path d="M110,84 C122,78 134,86 126,94" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+    <path d="M108,94 C120,90 132,98 124,106" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+  </g>
+  <circle cx="372" cy="368" r="8" fill="#C62828" stroke="none"/>
+  <path d="M368,364 L376,372 M376,364 L368,372" stroke="#F4F1EA" stroke-width="1.6" fill="none"/>
+  <text x="214" y="524" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">DRUM-TIGHT</text>
+  <text x="214" y="542" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">foul when you open it</text>
+
+  <!-- HIDE -->
+  <rect x="10" y="578" width="186" height="210" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="20" y="598" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HIDE STICKS</text>
+  <!-- hide still on, knife in the fascia -->
+  <path d="M28,640 C28,620 160,616 164,640 L160,700 C120,712 40,710 32,692 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M28,640 C70,628 130,626 164,640 L158,658 C110,650 50,652 32,662 Z" fill="#8A6844" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M40,632 L36,622 M70,626 L68,616 M110,624 L112,614 M140,628 L144,618" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M70,668 L120,656" stroke="#F7F3EA" stroke-width="3"/>
+  <path d="M90,648 L118,678" stroke="#D5D8DC" stroke-width="3"/>
+  <path d="M90,648 L118,678" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="20" y="736" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">You have to cut it free.</text>
+  <text x="20" y="756" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Skin under it is pale.</text>
+  <text x="20" y="774" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Hair stays in the hide.</text>
+
+  <rect x="204" y="578" width="186" height="210" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.8"/>
+  <text x="214" y="598" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HIDE SLIPS</text>
+  <!-- hide peeled back, green skin -->
+  <path d="M220,660 C220,640 300,636 320,668 L316,710 C280,722 230,716 222,696 Z" fill="#6E8A62" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M236,676 C260,668 290,674 304,688" stroke="#3E5A32" stroke-width="1.2"/>
+  <path d="M230,692 C258,684 292,690 308,702" stroke="#3E5A32" stroke-width="1.2"/>
+  <!-- peeled hide sheet -->
+  <path d="M300,648 C330,630 368,640 372,670 C366,700 332,692 312,678 Z" fill="#8A6844" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M332,644 L328,632 M350,648 L352,636 M364,662 L372,654" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- loose hairs -->
+  <path d="M340,704 L336,716 M352,706 L356,718" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="214" y="748" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Hide peels. Hair falls.</text>
+  <text x="214" y="768" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Green skin underneath.</text>
+
+  <text x="12" y="816" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not eat it. Heat will not fix spoiled meat.</text>
+  <text x="12" y="840" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Green is drawn as a band into the meat, and named.</text>
 </svg>

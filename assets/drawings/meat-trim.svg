@@ -1,13 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Gut contents or urine: cut it off, plus a margin.</text>
-  <rect x="40" y="60" width="220" height="110" rx="6" fill="#C45C4A"/>
-  <ellipse cx="100" cy="110" rx="28" ry="18" fill="#E7B4A8" stroke="#C62828" stroke-width="3"/>
-  <path d="M130,90 L180,140" stroke="#1A1A1A" stroke-width="3"/>
-  <text x="250" y="100" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">clean knife</text>
-  <text x="250" y="122" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">cut the spot</text>
-  <text x="250" y="142" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">and a margin</text>
-  <text x="16" y="200" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not rinse that mess into the rest of the carcass.</text>
-  <text x="16" y="226" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">If you cannot remove all of it, do not eat the meat.</text>
-  <text x="16" y="254" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Washing spreads it. Cutting it away does not.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 720" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="720" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Gut film or urine: cut it off, plus a margin.</text>
+  <text x="12" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">A clean knife. Do not rinse the mess across the meat.</text>
+
+  <!-- main cut -->
+  <rect x="10" y="50" width="380" height="400" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="70" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cut face. Gut shot into the meat.</text>
+
+  <!-- muscle -->
+  <path d="M36,150 C28,190 36,270 78,310 C130,354 210,348 246,300 C278,254 270,170 220,128 C160,84 56,100 36,150 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.3"/>
+  <path d="M58,168 C72,140 140,124 196,146 C230,162 240,210 214,250 C180,296 100,300 70,260 C52,230 50,190 58,168 Z" fill="#C45C4A" stroke="none"/>
+  <path d="M80,180 C120,166 170,174 206,198" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M72,204 C120,188 176,198 214,224" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M70,230 C118,216 172,228 206,252" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M84,256 C124,246 164,256 190,274" stroke="#8A4038" stroke-width="1"/>
+  <path d="M100,168 C108,200 104,240 112,276" stroke="#E7B3A8" stroke-width="0.9"/>
+  <path d="M140,156 C146,196 140,240 148,278" stroke="#E7B3A8" stroke-width="0.9"/>
+  <path d="M180,164 C182,200 176,240 184,272" stroke="#E7B3A8" stroke-width="0.9"/>
+
+  <!-- stained halo, wider than the channel -->
+  <path d="M78,150 C70,170 78,214 108,228 C140,244 168,220 162,186 C156,152 112,136 78,150 Z" fill="#6B5340" stroke="none"/>
+  <!-- wound channel packed with digesta -->
+  <path d="M88,158 C84,172 96,206 118,214 C142,222 156,198 150,176 C144,156 116,146 88,158 Z" fill="#5C6B38" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M100,168 C108,164 114,172 110,178 C104,182 98,176 100,170 Z" fill="#3E5A28" stroke="none"/>
+  <path d="M122,174 C130,168 138,176 134,184 C126,188 118,180 122,174 Z" fill="#C4A060" stroke="#3E2A14" stroke-width="0.5"/>
+  <path d="M112,188 C118,184 126,190 122,196 C116,200 108,194 112,188 Z" fill="#3E5A28" stroke="none"/>
+  <path d="M136,190 C142,186 148,192 144,198 C138,202 132,196 136,190 Z" fill="#8A7040" stroke="none"/>
+  <path d="M108,176 L128,196 M120,168 L136,186" stroke="#2A4018" stroke-width="0.8"/>
+  <circle cx="118" cy="182" r="2.2" fill="#C4A060" stroke="#3E2A14" stroke-width="0.4"/>
+  <circle cx="130" cy="172" r="1.8" fill="#3E5A28" stroke="none"/>
+  <circle cx="108" cy="190" r="1.6" fill="#E6D48A" stroke="none"/>
+  <path d="M96,184 C102,180 106,186 100,190" stroke="#2A4018" stroke-width="1" fill="none"/>
+
+  <!-- urine splash, no plant bits -->
+  <path d="M168,250 C164,262 176,280 198,278 C220,276 228,260 218,248 C208,236 174,240 168,250 Z" fill="#E6C85A" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="196" cy="260" rx="8" ry="4" fill="#F7E9A0" stroke="none"/>
+
+  <!-- trim line: outside the stain and the urine, through meat that still looks red -->
+  <path d="M52,128 C40,160 48,240 86,286 C130,336 200,330 230,286 C258,244 250,160 210,120 C160,78 70,90 52,128 Z" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="6 3.5"/>
+
+  <!-- knife on the line -->
+  <path d="M200,96 L248,70 L254,78 L206,104 Z" fill="#D5D8DC" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M200,96 L248,70" stroke="#1A1A1A" stroke-width="1.3"/>
+  <rect x="244" y="62" width="26" height="9" rx="2" fill="#6B4E32" stroke="#1A1A1A" stroke-width="0.8" transform="rotate(-32 244 62)"/>
+  <text x="268" y="96" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">clean knife</text>
+
+  <!-- callouts -->
+  <path d="M150,190 L268,150" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="272" y="146" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gut contents</text>
+  <text x="272" y="162" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">bits in the hole</text>
+  <path d="M120,200 L268,186" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="272" y="190" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stain beyond hole</text>
+  <path d="M220,262 L268,230" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="272" y="222" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">urine</text>
+  <text x="272" y="238" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">yellow, no bits</text>
+  <text x="272" y="270" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">CUT HERE</text>
+  <text x="272" y="288" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">dashed line</text>
+  <text x="272" y="312" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">through meat that</text>
+  <text x="272" y="328" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">still looks clean</text>
+
+  <!-- discard chunk -->
+  <path d="M40,360 C36,348 70,342 96,350 C112,356 110,372 92,378 C68,384 42,374 40,364 Z" fill="#6B5340" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M56,358 C70,354 86,358 90,366" stroke="#5C6B38" stroke-width="2"/>
+  <text x="118" y="368" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">throw this away</text>
+  <text x="22" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Keep the meat only if the rest has none of it.</text>
+  <text x="22" y="420" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Wipe the knife before the next cut.</text>
+
+  <!-- do not rinse -->
+  <rect x="10" y="464" width="380" height="176" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M28,484 L42,498 M42,484 L28,498" stroke="#C62828" stroke-width="2.4"/>
+  <text x="50" y="496" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not rinse it into the rest</text>
+
+  <!-- small meat with water spreading the film -->
+  <path d="M28,530 C24,548 36,590 70,600 C120,612 180,600 196,572 C208,548 190,520 150,514 C90,506 36,512 28,530 Z" fill="#C45C4A" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M48,540 C70,534 100,538 112,550" stroke="#8A4038" stroke-width="1"/>
+  <!-- original film -->
+  <path d="M56,548 C64,542 80,548 76,558 C70,566 54,560 56,550 Z" fill="#5C6B38" stroke="#1A1A1A" stroke-width="0.7"/>
+  <!-- water pour -->
+  <path d="M168,478 C162,496 156,512 148,528" stroke="#1B6B93" stroke-width="3"/>
+  <path d="M148,528 L142,520 M148,528 L156,522" stroke="#1B6B93" stroke-width="1.5" fill="none"/>
+  <text x="176" y="484" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">water</text>
+  <!-- streaks carried across clean meat -->
+  <path d="M80,556 C110,552 140,560 168,568" stroke="#5C6B38" stroke-width="2.4" fill="none"/>
+  <path d="M86,568 C116,562 146,570 174,580" stroke="#6B5340" stroke-width="2" fill="none"/>
+  <path d="M168,568 L176,562 L180,572" stroke="#5C6B38" stroke-width="1.3" fill="none"/>
+  <text x="214" y="540" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">The film rides the</text>
+  <text x="214" y="558" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">water onto clean meat.</text>
+  <text x="214" y="584" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Cutting removes it.</text>
+  <text x="214" y="602" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Rinsing spreads it.</text>
+
+  <text x="12" y="668" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">If you cannot cut all of it away, do not eat it.</text>
+  <text x="12" y="692" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashed red line is the cut. The X is the rinse.</text>
 </svg>

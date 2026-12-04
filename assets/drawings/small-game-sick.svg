@@ -1,14 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Gloves on. A sick-acting rabbit or squirrel is not food.</text>
-  <ellipse cx="120" cy="120" rx="70" ry="28" fill="#C4A574"/>
-  <circle cx="52" cy="112" r="14" fill="#EED2A4"/>
-  <path d="M40,100 L28,80 M48,96 L40,76" stroke="#1A1A1A" stroke-width="2"/>
-  <text x="200" y="90" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">acted sick,</text>
-  <text x="200" y="112" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">stumbling, or</text>
-  <text x="200" y="134" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">easy to catch</text>
-  <text x="200" y="164" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">NOT FOOD</text>
-  <path d="M30,180 L70,150 L90,180" stroke="#EED2A4" stroke-width="8"/>
-  <text x="16" y="230" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Gloves if you have them. Wash your hands after.</text>
-  <text x="16" y="256" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not taste it to check.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="560" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Acted sick: not food. Wear gloves.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Same rule for a squirrel that was slow or easy to catch.</text>
+
+  <!-- ALERT cottontail, up on its toes -->
+  <text x="16" y="64" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">ALERT</text>
+  <path d="M78,52 L86,64 L104,44" fill="none" stroke="#2E6F40" stroke-width="2.4"/>
+  <path d="M96,156 C90,118 108,64 126,60 C140,72 136,124 116,158 Z" fill="#A67C52" stroke-width="1.3"/>
+  <path d="M72,158 C64,110 84,52 108,50 C132,52 130,112 112,162 Z" fill="#C4A574" stroke-width="1.5"/>
+  <path d="M82,150 C78,114 92,74 108,74 C118,90 116,130 102,150 Z" fill="#E8B4A8" stroke="none"/>
+  <path d="M156,164 C172,156 188,166 184,182 C174,194 156,188 152,174 Z" fill="#F7F3EA" stroke-width="1.2"/>
+  <path d="M36,168 C28,150 44,132 66,128 C86,124 100,140 104,156 C108,172 96,188 78,192 C58,196 40,186 36,168 Z" fill="#C4A574" stroke-width="1.5"/>
+  <path d="M100,160 C130,148 160,156 168,176 C160,196 130,206 108,198 C96,190 96,172 100,160 Z" fill="#C4A574" stroke-width="1.4"/>
+  <path d="M48,176 C70,164 90,168 96,180 C80,176 60,178 50,186 Z" fill="#E8D2B0" stroke="none"/>
+  <path d="M40,164 C34,160 34,152 42,154 C48,158 46,166 40,166 Z" fill="#1A1A1A" stroke="none"/>
+  <ellipse cx="58" cy="156" rx="4.2" ry="3.6" fill="#1A1A1A" stroke="none"/>
+  <circle cx="57" cy="155" r="1.2" fill="#F4F1EA" stroke="none"/>
+  <path d="M36,162 L18,156 M38,168 L20,172" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M70,140 L66,132 M88,144 L84,136 M120,156 L116,148 M140,168 L136,160" stroke="#6B4A2E" stroke-width="1.1"/>
+  <path d="M70,192 C64,214 52,228 40,224 C48,208 60,196 72,190 Z" fill="#A67C52" stroke-width="1.2"/>
+  <path d="M150,186 C168,200 176,224 164,236 L140,220 C146,204 146,192 150,186 Z" fill="#8A6848" stroke-width="1.3"/>
+  <path d="M160,232 L154,246 M172,234 L178,248" stroke="#3A2A1C" stroke-width="1.2"/>
+  <path d="M16,250 L186,250" stroke="#C4B49A" stroke-width="1.4"/>
+  <text x="16" y="274" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ears up, off the ground</text>
+  <text x="16" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">still wear gloves</text>
+
+  <!-- SICK cottontail, hunched, belly on the ground -->
+  <text x="214" y="64" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">NOT FOOD</text>
+  <path d="M330,48 L346,66 M346,48 L330,66" stroke="#C62828" stroke-width="2.4"/>
+  <path d="M300,150 C328,140 360,156 358,178 C354,196 328,200 308,186 C294,174 292,158 300,150 Z" fill="#A6845A" stroke-width="1.5"/>
+  <path d="M316,158 C334,152 348,164 346,178 C334,186 318,178 314,166 Z" fill="#E8B4A8" stroke="none"/>
+  <path d="M214,196 C208,176 228,160 252,162 C278,164 312,176 328,196 C340,214 332,236 308,246 C270,258 230,248 218,226 C212,214 212,202 214,196 Z" fill="#A6845A" stroke-width="1.5"/>
+  <path d="M300,200 C330,192 358,206 360,226 C350,242 316,246 300,232 C292,222 292,208 300,200 Z" fill="#A6845A" stroke-width="1.3"/>
+  <path d="M228,214 C258,204 300,210 316,226 C286,218 246,220 226,232 Z" fill="#D9C2A0" stroke="none"/>
+  <g stroke="#5C4030" stroke-width="1.4">
+    <path d="M240,168 L236,152 M260,164 L264,146 M282,170 L290,152 M304,160 L312,144 M250,186 L246,172 M330,188 L340,174"/>
+  </g>
+  <path d="M230,188 C238,184 248,190 246,198 C238,204 228,198 230,188 Z" fill="#5C564C" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M228,186 Q240,180 250,188" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M214,200 C206,206 206,216 216,216 C224,212 222,202 214,200 Z" fill="#8A6848" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M210,206 L196,210 M212,214 L198,222" stroke="#6B4A2E" stroke-width="1.2"/>
+  <path d="M248,242 C246,256 236,262 228,256 C234,246 244,240 250,240 Z" fill="#8A6848" stroke-width="1.2"/>
+  <path d="M330,236 C348,248 354,266 338,270 C324,260 320,246 328,236 Z" fill="#8A6848" stroke-width="1.2"/>
+  <path d="M346,214 C360,208 372,218 368,232 C356,240 344,230 346,218 Z" fill="#E4D3BC" stroke-width="1.1"/>
+  <path d="M214,258 L386,258" stroke="#C4B49A" stroke-width="1.4"/>
+  <text x="214" y="296" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hunched, easy to catch</text>
+  <text x="214" y="314" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">rough coat, dull eye</text>
+
+  <!-- glove -->
+  <path d="M36,360 C28,348 36,336 52,338 L92,344 L120,338 C136,336 142,350 132,360 L118,372 L56,376 C40,374 34,368 36,360 Z" fill="#E8C4A8" stroke-width="1.4"/>
+  <path d="M48,348 L50,364 M68,350 L70,366 M88,350 L86,366" stroke="#C49A80" stroke-width="1.2"/>
+  <path d="M40,360 L128,366" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="150" y="358" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gloves if you have them</text>
+  <text x="150" y="376" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Wash after. Do not taste it.</text>
+
+  <!-- bot inset -->
+  <rect x="16" y="400" width="368" height="142" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="28" y="422" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Skin bot is a different thing.</text>
+  <!-- hide with a warble -->
+  <path d="M40,470 C60,448 110,446 130,468 C120,490 60,494 40,470 Z" fill="#C4A574" stroke-width="1.3"/>
+  <path d="M70,456 C78,448 96,448 104,458 C100,470 78,472 72,462 Z" fill="#E8D2B0" stroke="#5C4030" stroke-width="1.2"/>
+  <circle cx="88" cy="460" r="4" fill="#1A1A1A" stroke="none"/>
+  <path d="M84,448 L80,438 M92,448 L98,436" stroke="#6B4A2E" stroke-width="1.1"/>
+  <text x="148" y="456" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Lump with a breathing hole.</text>
+  <text x="148" y="474" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Cut that grub out of the hide.</text>
+  <text x="148" y="496" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">If it also acted sick, do not eat it.</text>
+  <text x="28" y="524" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">A bot alone is not the spotted-liver warning.</text>
 </svg>

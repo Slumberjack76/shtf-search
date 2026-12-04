@@ -1,14 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Tenderloin: inside, on the underside of the spine.</text>
-  <path d="M40,70 L340,80 L330,200 L50,190 Z" fill="#F7F3EA" stroke="#8A6A42" stroke-width="6"/>
-  <path d="M70,96 L310,104" stroke="#1A1A1A" stroke-width="5"/>
-  <text x="80" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">spine, seen from inside</text>
-  <path d="M180,110 L300,124" stroke="#2E6F40" stroke-width="8"/>
-  <text x="80" y="140" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">tenderloin — behind the ribs</text>
-  <path d="M90,160 C130,180 120,190 150,176" stroke="#E7B4A8" stroke-width="8"/>
-  <text x="160" y="176" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">intestines — do not puncture</text>
-  <text x="16" y="236" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Shallow cut, then free it with your fingers.</text>
-  <text x="16" y="262" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">It is not under the ribcage. It is under the loin.</text>
-  <text x="16" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">Head is to the left. Last ribs are left of this muscle.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="430" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Tenderloin. Under the spine, inside.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Backstrap is off. Shallow cut. Free it with fingers.</text>
+
+  <!-- loin on its side. Neck left, hip right. Dorsal is up. -->
+  <path d="M32,250 C24,130 68,62 140,54 L268,58 C338,64 384,102 376,170 L362,252 C300,274 110,276 48,260 Z" fill="#E7B2A4" stroke="#8A4038" stroke-width="1.4"/>
+  <path d="M70,160 C140,140 240,146 320,170" stroke="#C48A80" stroke-width="1"/>
+  <path d="M60,200 C130,184 250,190 330,214" stroke="#C48A80" stroke-width="1"/>
+  <path d="M80,236 C150,224 240,228 300,244" stroke="#C48A80" stroke-width="1"/>
+
+  <!-- spinous processes, the outside ridge -->
+  <path d="M108,116 L116,74 L126,116 M142,114 L150,70 L160,114 M176,112 L184,68 L194,112 M210,112 L218,70 L228,112 M244,114 L252,72 L262,114 M278,116 L286,76 L296,116 M312,118 L318,84 L328,118" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.1"/>
+
+  <!-- empty bed where the backstrap was, outside the shelf -->
+  <path d="M118,122 C170,108 250,110 324,128 L314,146 C246,132 168,132 122,148 Z" fill="#F4F1EA" stroke="#6E241C" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="168" y="140" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">backstrap off</text>
+
+  <!-- transverse-process shelf. Tenderloin is stuck under this. -->
+  <path d="M100,152 L336,166 L328,188 L94,174 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.3"/>
+  <path d="M124,162 L300,176 M136,172 L290,184" stroke="#5C564C" stroke-width="1"/>
+  <text x="156" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bone shelf</text>
+
+  <!-- last rib, cranial end of the tenderloin -->
+  <path d="M112,158 Q98,198 122,240" stroke="#1A1A1A" stroke-width="3"/>
+  <rect x="8" y="186" width="62" height="18" rx="2" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="14" y="200" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">last rib</text>
+  <path d="M70,196 L98,198" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <!-- hip, caudal end -->
+  <path d="M318,124 L378,146 L364,214 L308,196 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.3"/>
+  <path d="M334,150 L354,186" stroke="#5C564C" stroke-width="1.3"/>
+  <text x="332" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hip</text>
+
+  <!-- tenderloin, inside, under the shelf, smaller than a backstrap -->
+  <path d="M124,184 C176,172 252,176 312,192 L300,220 C246,206 176,204 128,216 Z" fill="#7A2E28" stroke="#3A1410" stroke-width="1.2"/>
+  <path d="M146,194 C190,186 250,190 286,202" stroke="#4A1814" stroke-width="1.1"/>
+  <path d="M142,206 C190,198 246,202 280,212" stroke="#4A1814" stroke-width="1"/>
+  <text x="176" y="206" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tenderloin</text>
+
+  <!-- shallow access cut just under the bone, not a belly slit -->
+  <path d="M132,182 C186,170 252,174 304,190" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+  <circle cx="124" cy="178" r="9" fill="#F4F1EA" stroke="#C62828" stroke-width="1.4"/>
+  <text x="120" y="182" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1</text>
+
+  <!-- narrow opening under the muscle: gut is visible, belly wall below stays whole -->
+  <path d="M150,226 C196,212 268,216 304,236 C274,258 200,256 152,238 Z" fill="#3A241C" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M176,232 C196,224 214,234 204,246 C186,250 166,240 176,232 Z" fill="#E09A78" stroke="#8A4E38" stroke-width="1"/>
+  <path d="M214,234 C236,226 254,238 244,250 C224,254 202,244 214,234 Z" fill="#C47A62" stroke="#8A4E38" stroke-width="1"/>
+  <path d="M188,244 C208,238 226,248 216,258 C196,260 176,252 188,244 Z" fill="#E09A78" stroke="#8A4E38" stroke-width="1"/>
+  <path d="M168,226 C196,212 268,216 304,236 C274,258 200,256 152,238 Z" stroke="#C62828" stroke-width="1.8" stroke-dasharray="4 2.5"/>
+  <path d="M214,230 L230,246 M230,230 L214,246" stroke="#C62828" stroke-width="2.2"/>
+  <rect x="214" y="262" width="118" height="30" rx="2" fill="#F4F1EA" stroke="#C62828" stroke-width="1.2"/>
+  <text x="222" y="276" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">intestines</text>
+  <text x="222" y="290" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not puncture</text>
+  <path d="M236,262 L222,246" stroke="#C62828" stroke-width="1.1"/>
+
+  <!-- intact belly wall under the slit -->
+  <path d="M70,268 C140,258 240,262 300,276" stroke="#8A4038" stroke-width="1.2"/>
+  <text x="78" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">belly wall stays shut</text>
+
+  <!-- fingers -->
+  <rect x="12" y="308" width="180" height="110" rx="6" fill="#F7F3EA" stroke="#2E6F40" stroke-width="1.6"/>
+  <text x="22" y="328" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Fingers free it</text>
+  <path d="M28,360 L168,352 L166,366 L28,372 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.2"/>
+  <path d="M36,374 L160,366 L150,398 L40,402 Z" fill="#7A2E28" stroke="#3A1410" stroke-width="1.1"/>
+  <path d="M48,384 C90,378 130,380 150,388" stroke="#4A1814" stroke-width="1"/>
+  <path d="M96,392 C70,378 58,366 52,358 C64,360 86,372 100,388 Z" fill="#E4C8A8" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M118,396 C92,380 78,366 70,356 C84,360 108,374 122,392 Z" fill="#D7B48A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M150,388 L168,396" stroke="#C62828" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="22" y="408" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Then cut both ends.</text>
+
+  <!-- cross section: two tenderloins under the vertebra, gut below, backstrap already gone -->
+  <rect x="204" y="308" width="184" height="110" rx="6" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="214" y="328" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Under the bone</text>
+  <path d="M248,348 L268,338 L288,348 L280,360 L256,360 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.2"/>
+  <path d="M268,338 L268,332" stroke="#3A342C" stroke-width="2"/>
+  <path d="M236,356 L256,352 L252,364 L234,366 Z" fill="#F4F1EA" stroke="#6E241C" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <text x="214" y="360" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">off</text>
+  <ellipse cx="258" cy="378" rx="16" ry="8" fill="#7A2E28" stroke="#3A1410" stroke-width="1"/>
+  <ellipse cx="286" cy="378" rx="16" ry="8" fill="#7A2E28" stroke="#3A1410" stroke-width="1"/>
+  <text x="308" y="368" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">each side</text>
+  <ellipse cx="300" cy="398" rx="28" ry="10" fill="#E09A78" stroke="#C62828" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <path d="M292,394 L308,404 M308,394 L292,404" stroke="#C62828" stroke-width="1.6"/>
+  <text x="214" y="404" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gut</text>
 </svg>

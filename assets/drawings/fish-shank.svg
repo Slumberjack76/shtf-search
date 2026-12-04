@@ -1,16 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Shank, a point that cannot shift, and a stone above it.</text>
-  <path d="M40,120 L140,120" stroke="#8A6A42" stroke-width="8"/>
-  <path d="M140,120 L170,96" stroke="#5A5A5A" stroke-width="3"/>
-  <path d="M120,120 L120,96" stroke="#1A1A1A" stroke-width="2"/>
-  <text x="40" y="150" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">hardwood shank</text>
-  <text x="150" y="88" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">thorn, bone, or nail</text>
-  <text x="150" y="108" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">lashed into a notch</text>
-  <circle cx="280" cy="150" r="22" fill="#5A5A5A" stroke="none"/>
-  <path d="M280,128 L280,70" stroke="#1B6B93" stroke-width="3"/>
-  <text x="230" y="60" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">stone weight</text>
-  <text x="16" y="210" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Tie the stone on the line above the hook.</text>
-  <text x="16" y="236" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">The point has to stay put when a fish pulls.</text>
-  <text x="16" y="262" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">It is a weight, not the hook.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="700" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Shank hook. The point stays put.</text>
+  <text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Lash it into a notch. The stone hangs above the hook.</text>
+
+  <text x="12" y="72" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1 Notch one end of a short hardwood stick.</text>
+  <path d="M28,118 H210" stroke="#8A5A32" stroke-width="16" fill="none"/>
+  <path d="M40,112 H160 M36,124 H150" stroke="#5C3A20" stroke-width="1" fill="none"/>
+  <path d="M196,106 H228 V130 H196 Z" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M208,106 V130" stroke="#1A1A1A" stroke-width="1" fill="none"/>
+  <text x="28" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hardwood shank</text>
+  <text x="196" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">square notch</text>
+
+  <text x="12" y="188" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2 Seat the butt. Lash over the notch.</text>
+  <path d="M28,236 H190" stroke="#8A5A32" stroke-width="16" fill="none"/>
+  <path d="M40,230 H150 M36,242 H140" stroke="#5C3A20" stroke-width="1" fill="none"/>
+  <path d="M176,224 H210 V248 H176 Z" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M186,236 L250,196" stroke="#5A5A5A" stroke-width="4" fill="none"/>
+  <path d="M250,196 L242,192 L246,204 Z" fill="#3A3A3A" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- spaced wraps, gaps stay visible -->
+  <ellipse cx="168" cy="236" rx="6" ry="16" fill="none" stroke="#1B6B93" stroke-width="2"/>
+  <ellipse cx="184" cy="236" rx="6" ry="16" fill="none" stroke="#1B6B93" stroke-width="2"/>
+  <ellipse cx="200" cy="236" rx="6" ry="16" fill="none" stroke="#1B6B93" stroke-width="2"/>
+  <ellipse cx="216" cy="232" rx="6" ry="16" fill="none" stroke="#1B6B93" stroke-width="2"/>
+  <text x="28" y="276" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cord rings over the butt</text>
+  <text x="258" y="214" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">point</text>
+
+  <rect x="16" y="294" width="220" height="120" rx="6" fill="#EFEAE0" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="26" y="314" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">The notch holds the butt</text>
+  <path d="M36,360 H100" stroke="#8A5A32" stroke-width="14" fill="none"/>
+  <path d="M92,348 H124 V372 H92 Z" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M104,360 L156,328" stroke="#5A5A5A" stroke-width="3.5" fill="none"/>
+  <path d="M156,328 L148,324 L152,336 Z" fill="#3A3A3A" stroke="none"/>
+  <path d="M108,352 L120,368 M114,348 L128,366" fill="none" stroke="#1B6B93" stroke-width="1.5"/>
+  <text x="36" y="398" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">butt down in the square</text>
+
+  <rect x="248" y="294" width="140" height="120" rx="6" fill="#F8E8E4" stroke="#C62828" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <path d="M260,312 L276,328 M276,312 L260,328" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+  <text x="284" y="326" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">loose</text>
+  <path d="M268,360 H330" stroke="#8A5A32" stroke-width="8" fill="none"/>
+  <path d="M318,360 L352,332" stroke="#5A5A5A" stroke-width="2.4" fill="none"/>
+  <path d="M330,348 C344,340 356,356 342,366" fill="none" stroke="#1B6B93" stroke-width="1.4"/>
+  <path d="M336,336 C348,320 360,332 350,344" fill="none" stroke="#C62828" stroke-width="1.2"/>
+  <text x="258" y="398" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">it will pivot</text>
+
+  <text x="12" y="444" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">3 Tie a smooth stone on the line above the hook.</text>
+
+  <path d="M196,460 L196,500" stroke="#1B6B93" stroke-width="2.4" fill="none"/>
+  <text x="206" y="478" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">line to your hand</text>
+  <path d="M168,514 C178,490 230,490 242,518 C248,542 224,566 196,558 C164,548 154,530 168,514 Z" fill="#6A6A6A" stroke="#1A1A1A" stroke-width="1.3"/>
+  <ellipse cx="186" cy="520" rx="10" ry="6" fill="#9A9A9A" stroke="none"/>
+  <path d="M184,506 C196,516 206,510 200,526 C194,538 184,534 188,520" fill="none" stroke="#1B6B93" stroke-width="1.8"/>
+  <text x="250" y="536" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stone = weight</text>
+  <path d="M196,558 L196,600" stroke="#1B6B93" stroke-width="2.4" fill="none"/>
+  <path d="M160,612 H230" stroke="#8A5A32" stroke-width="8" fill="none"/>
+  <path d="M214,612 L252,584" stroke="#5A5A5A" stroke-width="3" fill="none"/>
+  <path d="M252,584 L244,580 L248,592 Z" fill="#3A3A3A" stroke="none"/>
+  <ellipse cx="188" cy="612" rx="5" ry="10" fill="none" stroke="#1B6B93" stroke-width="1.5"/>
+  <ellipse cx="202" cy="612" rx="5" ry="10" fill="none" stroke="#1B6B93" stroke-width="1.5"/>
+  <path d="M200,624 C214,636 230,628 222,616" fill="#C47A6A" stroke="#8A4038" stroke-width="1"/>
+  <text x="260" y="608" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hook below</text>
+  <text x="12" y="656" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">The stone sinks the bait. It is not the hook.</text>
+  <text x="12" y="676" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">If the point can pivot, the fish pulls off.</text>
 </svg>

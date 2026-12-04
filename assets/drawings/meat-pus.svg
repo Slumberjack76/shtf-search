@@ -1,15 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Pus, a bad organ smell, or green discharge: do not eat it.</text>
-  <rect x="30" y="56" width="120" height="80" rx="8" fill="#C45C4A"/>
-  <ellipse cx="90" cy="96" rx="22" ry="16" fill="#F5D76E" stroke="#1A1A1A"/>
-  <text x="36" y="160" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">pus in the meat,</text>
-  <text x="36" y="178" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">a lymph node,</text>
-  <text x="36" y="196" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">or under the jaw</text>
-  <ellipse cx="260" cy="100" rx="50" ry="30" fill="#6E8A62" stroke="#C62828" stroke-width="3"/>
-  <text x="200" y="160" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">green discharge</text>
-  <text x="200" y="178" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">or a bad smell</text>
-  <text x="200" y="196" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">from the organs</text>
-  <text x="16" y="236" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not trim a diseased carcass and hope.</text>
-  <text x="16" y="262" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">The whole animal is out.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="760" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Pus anywhere: do not eat the animal.</text>
+  <text x="12" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">In the meat, a node, or under the jaw. Or green discharge.</text>
+
+  <!-- abscess hero -->
+  <rect x="10" y="50" width="380" height="300" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M28,64 L42,78 M42,64 L28,78" stroke="#C62828" stroke-width="2.4"/>
+  <text x="50" y="76" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Pocket of pus in the meat</text>
+
+  <!-- muscle round -->
+  <path d="M36,118 C28,150 34,210 70,240 C110,272 180,268 206,230 C230,192 224,130 186,108 C140,84 60,86 36,118 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.3"/>
+  <path d="M52,140 C70,118 130,108 176,124 C200,136 208,170 190,200 C160,236 90,240 62,210 C46,188 44,156 52,140 Z" fill="#C45C4A" stroke="none"/>
+  <!-- grain -->
+  <path d="M70,150 C110,140 150,148 184,166" stroke="#8A4038" stroke-width="1"/>
+  <path d="M64,168 C108,156 156,164 190,184" stroke="#8A4038" stroke-width="1"/>
+  <path d="M66,186 C110,176 154,186 182,204" stroke="#8A4038" stroke-width="1"/>
+  <path d="M78,204 C112,196 146,206 168,220" stroke="#8A4038" stroke-width="1"/>
+  <path d="M90,140 C98,170 96,200 104,228" stroke="#E7B3A8" stroke-width="0.9"/>
+  <path d="M124,132 C128,164 124,198 132,226" stroke="#E7B3A8" stroke-width="0.9"/>
+  <path d="M156,140 C158,168 154,200 160,222" stroke="#E7B3A8" stroke-width="0.9"/>
+  <!-- inflamed halo -->
+  <ellipse cx="118" cy="178" rx="46" ry="38" fill="#6E2428" stroke="none"/>
+  <!-- fibrous wall -->
+  <ellipse cx="118" cy="178" rx="36" ry="29" fill="#E7D7B0" stroke="#1A1A1A" stroke-width="1.3"/>
+  <ellipse cx="118" cy="178" rx="28" ry="22" fill="#F3E6B0" stroke="#8A7040" stroke-width="1"/>
+  <!-- cheesy pus core -->
+  <path d="M100,166 C108,158 128,160 134,170 C140,180 130,194 116,196 C102,198 94,186 96,174 C96,168 98,168 100,166 Z" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M112,172 C120,168 128,174 126,182 C120,188 110,184 110,176 Z" fill="#E6C85A" stroke="none"/>
+  <path d="M124,184 C132,180 140,188 136,196 C128,202 118,196 120,188 Z" fill="#6E8A48" stroke="#1A1A1A" stroke-width="0.6"/>
+  <path d="M104,184 C110,180 116,186 112,192 C106,196 100,190 102,184 Z" fill="#E6C85A" stroke="none"/>
+  <ellipse cx="108" cy="168" rx="6" ry="3" fill="#FFFFFF" opacity="0.45" stroke="none"/>
+
+  <!-- leaders, stacked so they do not cross the words -->
+  <path d="M150,156 L228,108" stroke="#1A1A1A" stroke-width="1.1" fill="none"/>
+  <text x="232" y="112" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">thick wall</text>
+  <path d="M78,156 L228,136" stroke="#C62828" stroke-width="1.1" fill="none"/>
+  <text x="232" y="140" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">red rim</text>
+  <path d="M146,188 L228,168" stroke="#1A1A1A" stroke-width="1.1" fill="none"/>
+  <text x="232" y="164" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cheesy pus</text>
+  <text x="232" y="182" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">white, yellow,</text>
+  <text x="232" y="198" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">or green</text>
+  <text x="232" y="230" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Not a bruise</text>
+  <text x="232" y="248" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">you trim out.</text>
+  <text x="232" y="272" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">The whole animal</text>
+  <text x="232" y="288" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">is out.</text>
+  <text x="28" y="332" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Cut face of a round. Grain around a walled pocket.</text>
+
+  <!-- lymph node -->
+  <rect x="10" y="362" width="186" height="176" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="20" y="382" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Lymph node</text>
+  <!-- usual -->
+  <ellipse cx="52" cy="424" rx="22" ry="14" fill="#C4B49A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M40,420 C52,416 66,420 72,426" stroke="#8A7A62" stroke-width="1"/>
+  <text x="28" y="456" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">usual: small, tan</text>
+  <!-- cut node with pus -->
+  <ellipse cx="128" cy="430" rx="32" ry="24" fill="#C4B49A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="128" cy="430" rx="22" ry="16" fill="#F3E6B0" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="128" cy="430" rx="12" ry="8" fill="#F7F3EA" stroke="#8A7040" stroke-width="0.7"/>
+  <path d="M122,426 C126,422 134,426 132,432 C128,436 120,432 122,426 Z" fill="#6E8A48" stroke="none"/>
+  <text x="96" y="470" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pus inside</text>
+  <text x="20" y="516" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Pus in a node: animal out.</text>
+  <text x="20" y="532" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Do not eat the node.</text>
+
+  <!-- jaw -->
+  <rect x="204" y="362" width="186" height="176" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="214" y="382" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Under the jaw</text>
+  <!-- mandible -->
+  <path d="M224,430 C250,408 300,404 346,424" stroke="#C4A574" stroke-width="7"/>
+  <path d="M224,430 C250,408 300,404 346,424" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+  <text x="300" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">jaw bone</text>
+  <!-- soft lump -->
+  <path d="M250,436 C246,454 258,478 286,480 C314,482 328,460 322,442 C314,428 268,424 250,436 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1.1"/>
+  <ellipse cx="286" cy="454" rx="16" ry="12" fill="#F3E6B0" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M278,450 C284,446 294,450 292,456 C286,462 274,456 278,450 Z" fill="#6E8A48" stroke="none"/>
+  <path d="M274,448 L300,448" stroke="#C62828" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="214" y="506" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">soft lump, with pus</text>
+  <text x="214" y="524" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Not hard bone. Animal out.</text>
+
+  <!-- organs discharge -->
+  <rect x="10" y="550" width="380" height="140" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M28,568 L42,582 M42,568 L28,582" stroke="#C62828" stroke-width="2.2"/>
+  <text x="50" y="580" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Green discharge from the organs</text>
+  <!-- rumen -->
+  <path d="M28,600 C24,620 40,656 90,660 C140,664 160,640 150,616 C140,596 80,586 50,592 C36,594 30,594 28,600 Z" fill="#C4B07A" stroke="#5C4828" stroke-width="1.1"/>
+  <path d="M48,620 C70,612 110,616 130,630" stroke="#8A7040" stroke-width="1"/>
+  <!-- liver bit -->
+  <path d="M150,608 C170,592 210,594 214,616 C206,634 168,636 154,622 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1"/>
+  <!-- green pool and drips -->
+  <path d="M70,642 C90,634 120,636 132,648 C124,658 90,660 72,652 Z" fill="#3E6B3A" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M100,658 L96,674" stroke="#3E6B3A" stroke-width="2.4"/>
+  <circle cx="96" cy="678" r="3" fill="#3E6B3A" stroke="none"/>
+  <path d="M118,656 L122,670" stroke="#3E6B3A" stroke-width="2"/>
+  <!-- smell -->
+  <path d="M250,620 C258,612 270,612 276,622 C270,632 256,632 250,620 Z" fill="#E7C4A0" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="258" cy="622" r="1.4" fill="#1A1A1A" stroke="none"/>
+  <circle cx="268" cy="622" r="1.4" fill="#1A1A1A" stroke="none"/>
+  <path d="M286,612 C296,606 306,612 300,618" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+  <path d="M290,622 C302,616 314,624 306,630" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+  <path d="M286,632 C298,628 310,636 302,642" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+  <text x="230" y="660" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bad smell</text>
+  <text x="230" y="678" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Do not eat the meat.</text>
+
+  <text x="12" y="720" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not trim a diseased carcass and hope.</text>
+  <text x="12" y="742" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">One of these signs: the whole animal is out.</text>
 </svg>

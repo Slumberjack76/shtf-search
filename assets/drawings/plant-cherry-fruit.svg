@@ -1,41 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="400" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Flower and fruit. No papery husk means stop.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">GROUND CHERRY</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">NIGHTSHADE AND DATURA</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — yellow, hangs</text>
-  <path d="M80,78 L80,100" stroke="#3E6B32" stroke-width="2"/>
-  <path d="M58,108 C58,128 102,128 102,108 C102,120 58,120 58,108 Z" fill="#F2D15A"/>
-  <path d="M70,116 L78,122 L86,116" stroke="#5A3A1A" stroke-width="1.5"/>
-  <text x="16" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Hangs down. Often dark spots</text>
-  <text x="16" y="170" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">in the throat. Five fused lobes.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWERS — star, or a trumpet</text>
-  <circle cx="250" cy="112" r="18" fill="none" stroke="#7A4E9A" stroke-width="6"/>
-  <circle cx="250" cy="112" r="4" fill="#F2D15A" stroke="none"/>
-  <path d="M310,96 C310,78 348,78 348,100 C348,118 310,118 310,100 Z" fill="#F7F3EA"/>
-  <path d="M318,100 L340,100" stroke="#E7D48A" stroke-width="3"/>
-  <text x="210" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Nightshade: purple star, yellow</text>
-  <text x="210" y="170" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">anthers. Datura: huge white trumpet.</text>
-  <text x="16" y="196" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FRUIT — berry in a husk</text>
-  <path d="M50,214 L110,214 L100,268 L60,268 Z" fill="#E7D48A"/>
-  <path d="M80,214 L80,204" stroke="#3E6B32" stroke-width="2"/>
-  <circle cx="80" cy="244" r="12" fill="#E08A00"/>
-  <text x="16" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Papery husk. Eat only a ripe</text>
-  <text x="16" y="300" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">soft berry from a dry husk.</text>
-  <text x="210" y="196" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FRUIT — bare or spiny</text>
-  <circle cx="250" cy="244" r="14" fill="#F2D15A"/>
-  <path d="M242,228 L246,234 M250,224 L250,232 M258,228 L254,234" stroke="#3E6B32" stroke-width="1.6"/>
-  <circle cx="330" cy="244" r="16" fill="#C4B49A"/>
-  <path d="M318,236 L312,228 M330,228 L330,220 M342,236 L350,226 M322,252 L314,258 M340,254 L348,262" stroke="#5A5A5A" stroke-width="1.6"/>
-  <text x="210" y="286" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Yellow berry, no husk: poison.</text>
-  <text x="210" y="300" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Spiny round pod: datura. Poison.</text>
-  <text x="16" y="326" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — not food</text>
-  <path d="M70,340 L70,378" stroke="#8A6A42" stroke-width="4"/>
-  <path d="M70,356 L54,370 M70,362 L88,376" stroke="#8A6A42" stroke-width="2"/>
-  <text x="100" y="366" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Green fruit is not food.</text>
-  <text x="210" y="326" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — thick, deadly</text>
-  <path d="M250,338 L250,384" stroke="#C4A574" stroke-width="12"/>
-  <text x="276" y="366" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Every part. Do not eat it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 830" aria-hidden="true">
+  <rect width="400" height="830" fill="#F4F1EA"/>
+  <text x="12" y="16" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Papery lantern, or do not eat it.</text>
+  <rect x="8" y="22" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,32 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="36" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">GROUND CHERRY</text>
+  <rect x="206" y="22" width="186" height="20" fill="#C62828"/>
+  <path d="M214,28 l10,10 M224,28 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="232" y="36" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">NIGHTSHADE · DATURA</text>
+
+  <text x="12" y="58" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWERS, ONE SCALE</text>
+
+  <!-- life-size ground cherry: nodding yellow, ~1 cm -->
+  <path d="M28,78 L28,118 L46,132 L58,156" fill="none" stroke="#3E6844" stroke-width="2" stroke-linecap="round"/>
+  <path d="M28,100 L18,92" stroke="#3E6844" stroke-width="1.2"/>
+  <path d="M18,92 C12,86 10,98 18,102 C24,104 26,96 18,94 Z" fill="#4E7A48" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M58,156 L64,164" stroke="#3E6844" stroke-width="1.2"/>
+  <path d="M64,162 L70,158 L72,166 L66,170 L60,168 L62,160 Z" fill="#E2B43A" stroke="#1A1A1A" stroke-width="0.8"/>
+  <circle cx="66" cy="164" r="1.4" fill="#5C4A28"/>
+  <text x="78" y="100" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hangs, yellow</text>
+  <text x="78" y="116" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">real size</text>
+
+  <!-- life-size nightshade star ~3 cm at 6 px/cm = 18 px -->
+  <path d="M168,86 L174,100 L188,100 L176,108 L180,122 L168,114 L156,122 L160,108 L148,100 L162,100 Z" fill="#4A2C78" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M168,100 L168,112 M164,104 L172,108 M172,104 L164,108" stroke="#E6C200" stroke-width="1.1" stroke-linecap="round"/>
+  <text x="120" y="146" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">purple star</text>
+  <text x="120" y="162" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">yellow anthers</text>
+
+  <!-- datura trumpet, ~16 cm at 6 px/cm = 96 px, side view -->
+  <path d="M248,118 L258,112 L262,122 L256,128 L266,124 L258,136 L270,132 L258,146 L248,140 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M258,124 C286,112 314,100 340,96 L354,78 L344,100 L358,96 L346,112 L366,118 L346,128 L360,138 L344,140 L354,160 L338,146 C312,156 286,150 258,140 Z" fill="#F7F4EC" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M300,116 C318,112 332,108 344,112 C332,124 316,132 300,136" fill="#D4D0C4" stroke="none"/>
+  <path d="M258,128 C300,120 328,116 346,118" fill="none" stroke="#8A8680" stroke-width="0.8"/>
+  <text x="248" y="78" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">white trumpet</text>
+  <text x="248" y="176" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">5 long tips</text>
+  <text x="248" y="192" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">real size. huge</text>
+
+  <path d="M12,214 L72,214" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,209 L12,219 M72,209 L72,219" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="80" y="218" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">10 cm. Flowers above, same scale.</text>
+
+  <!-- enlarged faces -->
+  <text x="12" y="246" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FACE, ENLARGED</text>
+  <text x="214" y="246" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FACE, ENLARGED</text>
+
+  <!-- physalis face: shallow 5 lobes, dark throat smudges, separate yellow anthers -->
+  <path d="M98,268 C118,276 140,294 152,310 C148,328 138,348 132,372 C118,368 108,374 98,372 C88,374 78,368 64,372 C58,348 48,328 44,310 C56,294 78,276 98,268 Z" fill="#E2B43A" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M98,286 C112,294 128,308 136,322 C128,336 116,350 98,356 C80,350 68,336 60,322 C68,308 84,294 98,286 Z" fill="#F0D56A" stroke="none"/>
+  <g fill="#5C4A28">
+    <ellipse cx="98" cy="318" rx="5" ry="12" transform="rotate(0 98 340)"/>
+    <ellipse cx="98" cy="318" rx="5" ry="12" transform="rotate(72 98 340)"/>
+    <ellipse cx="98" cy="318" rx="5" ry="12" transform="rotate(144 98 340)"/>
+    <ellipse cx="98" cy="318" rx="5" ry="12" transform="rotate(216 98 340)"/>
+    <ellipse cx="98" cy="318" rx="5" ry="12" transform="rotate(288 98 340)"/>
+  </g>
+  <g fill="#E6C200" stroke="#1A1A1A" stroke-width="0.6">
+    <ellipse cx="98" cy="332" rx="2.4" ry="5" transform="rotate(36 98 340)"/>
+    <ellipse cx="98" cy="332" rx="2.4" ry="5" transform="rotate(108 98 340)"/>
+    <ellipse cx="98" cy="332" rx="2.4" ry="5" transform="rotate(180 98 340)"/>
+    <ellipse cx="98" cy="332" rx="2.4" ry="5" transform="rotate(252 98 340)"/>
+    <ellipse cx="98" cy="332" rx="2.4" ry="5" transform="rotate(324 98 340)"/>
+  </g>
+  <circle cx="98" cy="340" r="3" fill="#6B8F4A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <text x="12" y="396" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">5 lobes. dark center.</text>
+  <text x="12" y="412" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Not a purple star.</text>
+
+  <!-- nightshade face: deep star, yellow anther cone -->
+  <path d="M300,278 L312,314 L350,314 L319,336 L331,372 L300,350 L269,372 L281,336 L250,314 L288,314 Z" fill="#4A2C78" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M300,300 L308,322 L332,322 L314,336 L322,358 L300,344 L278,358 L286,336 L268,322 L292,322 Z" fill="#5C3D8A" stroke="none"/>
+  <g fill="#E6C200" stroke="#1A1A1A" stroke-width="0.7">
+    <path d="M296.8,325.0 L297.2,312.2 L302.8,312.2 L303.2,325.0 Z"/>
+    <path d="M302.4,326.4 L313.6,317.2 L316.9,321.4 L305.7,330.6 Z"/>
+    <path d="M301.7,330.5 L308.0,344.2 L303.1,346.4 L296.8,332.7 Z"/>
+    <path d="M297.6,330.5 L292.0,344.2 L287.1,341.4 L292.7,327.7 Z"/>
+    <path d="M296.8,326.4 L286.4,321.4 L289.1,316.6 L299.5,321.6 Z"/>
+  </g>
+  <circle cx="300" cy="328" r="2.6" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.4"/>
+  <text x="214" y="396" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">purple star</text>
+  <text x="214" y="412" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">yellow anthers, in a cone</text>
+
+  <!-- fruits, about 2.4x: 24 px/cm. 2 cm bar = 48 px -->
+  <text x="12" y="442" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FRUIT, ONE SCALE</text>
+  <text x="12" y="462" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">DRY HUSK</text>
+  <text x="150" y="462" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">NO HUSK</text>
+  <text x="286" y="462" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">SPINY POD</text>
+
+  <!-- lantern ~3.5 cm tall, ~2.2 cm wide. Front opened so the berry reads inside. -->
+  <path d="M70,484 C70,496 78,504 78,514" fill="none" stroke="#3E6844" stroke-width="1.6"/>
+  <path d="M70,514 C42,528 36,566 44,600 C50,624 60,634 70,630 C80,634 90,624 96,600 C104,566 98,528 70,514 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="70" cy="590" rx="22" ry="20" fill="#E2A020" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M54,582 C64,572 80,572 88,584" fill="none" stroke="#F2D48A" stroke-width="1.4"/>
+  <circle cx="60" cy="594" r="1.4" fill="#6B4A18"/>
+  <circle cx="74" cy="600" r="1.2" fill="#6B4A18"/>
+  <circle cx="66" cy="604" r="1" fill="#6B4A18"/>
+  <!-- top cap tucks over the berry -->
+  <path d="M70,514 C42,528 36,552 44,568 C56,556 64,562 70,556 C76,562 84,556 96,568 C104,552 98,528 70,514 Z" fill="#D8C49A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <!-- thin side lips and a bottom cup: the berry stays inside -->
+  <path d="M44,568 C38,590 42,612 52,622 C48,600 50,582 56,570 Z" fill="#D8C49A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M96,568 C102,590 98,612 88,622 C92,600 90,582 84,570 Z" fill="#D8C49A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M52,608 C60,628 80,628 88,608 C78,620 62,620 52,608 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M44,568 C56,556 64,562 70,556 C76,562 84,556 96,568" fill="none" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="3 2"/>
+  <path d="M70,520 C68,544 66,560 70,566" fill="none" stroke="#8A7048" stroke-width="0.9"/>
+  <path d="M58,526 C50,546 52,562 56,572" fill="none" stroke="#8A7048" stroke-width="0.8"/>
+  <path d="M82,526 C90,546 88,562 84,572" fill="none" stroke="#8A7048" stroke-width="0.8"/>
+  <path d="M50,544 C46,558 48,568 52,574" fill="none" stroke="#8A7048" stroke-width="0.7"/>
+  <path d="M90,544 C94,558 92,568 88,574" fill="none" stroke="#8A7048" stroke-width="0.7"/>
+  <path d="M50,542 C64,534 82,544 94,532" fill="none" stroke="#A08058" stroke-width="0.6"/>
+  <ellipse cx="70" cy="574" rx="44" ry="64" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="118" y="496" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="118" y="560" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">cutaway</text>
+  <text x="12" y="658" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">papery. 10 ribs.</text>
+  <text x="12" y="674" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">berry sealed inside</text>
+
+  <!-- green fruit, not food -->
+  <path d="M48,692 C36,700 34,722 40,734 C46,744 58,744 64,734 C70,744 82,744 88,734 C94,722 92,700 80,692 C72,686 56,686 48,692 Z" fill="#5C7A48" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M64,696 L64,730" stroke="#2A4A30" stroke-width="0.7"/>
+  <path d="M52,708 C50,720 52,730 56,734" fill="none" stroke="#2A4A30" stroke-width="0.6"/>
+  <path d="M76,708 C78,720 76,730 72,734" fill="none" stroke="#2A4A30" stroke-width="0.6"/>
+  <path d="M96,704 L108,716 M108,704 L96,716" fill="none" stroke="#C62828" stroke-width="2" stroke-linecap="round"/>
+  <text x="116" y="712" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">green: not food</text>
+
+  <!-- nightshade berry, no lantern, small starry cap -->
+  <path d="M200,520 L200,548" stroke="#6A6A5C" stroke-width="1.4"/>
+  <circle cx="200" cy="572" r="15" fill="#E2A020" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M188,564 C194,570 206,570 212,564" fill="none" stroke="#C48A20" stroke-width="0.7"/>
+  <!-- small starry calyx on the stem end. It does not wrap the berry. -->
+  <path d="M200,534 L203,544 L214,546 L205,552 L208,562 L200,556 L192,562 L195,552 L186,546 L197,544 Z" fill="#5C6A48" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M188,560 L212,584 M212,560 L188,584" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="150" y="616" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">yellow berry</text>
+  <text x="150" y="632" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">starry cap only</text>
+  <text x="150" y="648" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">no lantern</text>
+
+  <!-- datura pod, pendent, short spines, ~3 cm -->
+  <path d="M318,478 C330,490 326,508 318,514" fill="none" stroke="#3E6844" stroke-width="1.6"/>
+  <circle cx="318" cy="556" r="32" fill="#6E8F4E" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M300,540 C308,534 328,534 336,542" fill="none" stroke="#4E6A38" stroke-width="0.8"/>
+  <path d="M292,568 C300,560 336,560 344,570" fill="none" stroke="#4E6A38" stroke-width="0.7"/>
+  <!-- short prickles, under 1 cm at this scale (24 px/cm, 8 mm ~ 19 px) -->
+  <g stroke="#6B3E12" stroke-width="1.5" stroke-linecap="round">
+    <path d="M318,524 L318,508"/>
+    <path d="M336,530 L348,518"/>
+    <path d="M348,544 L364,536"/>
+    <path d="M350,564 L366,566"/>
+    <path d="M344,582 L358,594"/>
+    <path d="M328,588 L334,604"/>
+    <path d="M308,588 L302,604"/>
+    <path d="M292,582 L278,594"/>
+    <path d="M286,564 L270,566"/>
+    <path d="M288,544 L272,536"/>
+    <path d="M300,530 L288,518"/>
+    <path d="M332,548 L346,548"/>
+    <path d="M304,548 L290,548"/>
+    <path d="M318,572 L318,588"/>
+  </g>
+  <path d="M296,540 L340,584 M340,540 L296,584" fill="none" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="268" y="628" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">round. short spines</text>
+  <text x="268" y="644" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">not a husk</text>
+
+  <!-- tuberous root -->
+  <path d="M318,656 L318,672" stroke="#6B4A28" stroke-width="3"/>
+  <path d="M300,674 C292,686 294,710 310,716 C322,720 336,710 338,694 C348,708 362,700 358,684 C366,674 350,666 336,672 C326,662 308,664 300,674 Z" fill="#8A6238" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M312,686 C318,692 328,690 332,682" fill="none" stroke="#6B4A28" stroke-width="0.8"/>
+  <text x="250" y="740" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">thick root. all poison</text>
+
+  <path d="M12,756 L60,756" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,751 L12,761 M60,751 L60,761" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="68" y="760" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">2 cm. Fruit row, same scale.</text>
+
+  <rect x="8" y="772" width="384" height="50" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <ellipse cx="36" cy="797" rx="22" ry="12" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <text x="22" y="801" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="66" y="790" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Berry must sit in a dry papery lantern.</text>
+  <text x="66" y="808" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">No husk, or a first look: do not eat.</text>
 </svg>

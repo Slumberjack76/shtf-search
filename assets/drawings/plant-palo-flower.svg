@@ -1,37 +1,173 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="360" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Flower, pod, and root. Do not cook on oleander sticks.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PALO VERDE</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">OLEANDER</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — yellow, five petals</text>
-  <circle cx="70" cy="110" r="22" fill="#F2D15A"/>
-  <circle cx="70" cy="110" r="6" fill="#C45C26"/>
-  <path d="M70,88 L70,78 M92,110 L104,110 M70,132 L70,144 M48,110 L36,110" stroke="#F2D15A" stroke-width="6"/>
-  <text x="16" y="164" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Small yellow flowers along</text>
-  <text x="16" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">the green twigs in spring.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — cluster at the tip</text>
-  <circle cx="270" cy="108" r="16" fill="#E07AA8"/>
-  <circle cx="298" cy="96" r="14" fill="#F4C2D4"/>
-  <circle cx="306" cy="124" r="14" fill="#E07AA8"/>
-  <circle cx="270" cy="108" r="3" fill="#F2D15A" stroke="none"/>
-  <text x="210" y="164" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Pink, red, or white. Five petals.</text>
-  <text x="210" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">In a bunch at the end of the twig.</text>
-  <text x="16" y="204" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">POD — flat, pinched, tan seeds</text>
-  <path d="M24,224 C70,214 130,236 170,222 C150,246 60,250 24,236 Z" fill="#C4A574"/>
-  <path d="M55,228 L55,238 M90,230 L90,242 M125,228 L125,236" stroke="#8A6A42" stroke-width="1.5"/>
-  <text x="16" y="266" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Tan or green seeds. Never red.</text>
-  <text x="210" y="204" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">POD — long twin pods</text>
-  <path d="M240,220 L330,248" stroke="#6B5344" stroke-width="6"/>
-  <path d="M246,236 L336,214" stroke="#6B5344" stroke-width="6"/>
-  <text x="210" y="266" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Pods, leaves, and flowers: poison.</text>
-  <text x="16" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — taproot, not food</text>
-  <path d="M60,304 L60,348" stroke="#8A6A42" stroke-width="6"/>
-  <path d="M60,324 L40,340 M60,332 L84,346" stroke="#8A6A42" stroke-width="3"/>
-  <text x="48" y="348" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Cook seeds. Skip moldy pods.</text>
-  <text x="210" y="292" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — poison. Smoke too.</text>
-  <path d="M250,308 L250,348" stroke="#6B5344" stroke-width="6"/>
-  <path d="M250,328 L228,344 M250,334 L274,348" stroke="#6B5344" stroke-width="3"/>
-  <text x="286" y="334" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Do not burn it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" aria-hidden="true">
+  <rect width="400" height="680" fill="#F4F1EA"/>
+  <text x="12" y="18" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Yellow on green bark. Tip cluster is oleander.</text>
+  <rect x="8" y="26" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,36 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="40" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">EDIBLE · PALO VERDE</text>
+  <rect x="206" y="26" width="186" height="20" fill="#C62828"/>
+  <path d="M214,32 l10,10 M224,32 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="230" y="40" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">POISON · OLEANDER</text>
+  <text x="12" y="62" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ALONG the green twig</text>
+  <text x="214" y="62" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">CLUSTER at the tip</text>
+
+  <ellipse cx="64" cy="120" rx="44" ry="48" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M48,164 L48,78" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M48,162 L48,80" stroke="#6E9A3C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M48,112 L108,96" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M48,110 L106,98" stroke="#7AAA48" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M48,140 L96,162" stroke="#1A1A1A" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M48,138 L94,160" stroke="#628E38" stroke-width="3.2" stroke-linecap="round"/>
+
+  <line x1="48" y1="96" x2="30" y2="91" stroke="#3E6844" stroke-width="0.8"/>
+  <ellipse cx="30" cy="89" rx="3.4" ry="2.5" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="30" cy="86.5" rx="2.7" ry="1.9" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="0.45"/>
+  <line x1="48" y1="124" x2="28" y2="123" stroke="#3E6844" stroke-width="0.8"/>
+  <ellipse cx="28" cy="121" rx="3.4" ry="2.5" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="28" cy="118.5" rx="2.7" ry="1.9" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="0.45"/>
+  <line x1="48" y1="148" x2="32" y2="149" stroke="#3E6844" stroke-width="0.8"/>
+  <ellipse cx="32" cy="147" rx="3.4" ry="2.5" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="32" cy="144.5" rx="2.7" ry="1.9" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="0.45"/>
+  <line x1="78" y1="104" x2="74" y2="89" stroke="#3E6844" stroke-width="0.8"/>
+  <ellipse cx="74" cy="87" rx="3.4" ry="2.5" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="74" cy="84.5" rx="2.7" ry="1.9" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="0.45"/>
+  <line x1="98" y1="100" x2="100" y2="87" stroke="#3E6844" stroke-width="0.8"/>
+  <ellipse cx="100" cy="85" rx="3.4" ry="2.5" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="100" cy="82.5" rx="2.7" ry="1.9" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="0.45"/>
+  <line x1="72" y1="150" x2="76" y2="161" stroke="#3E6844" stroke-width="0.8"/>
+  <ellipse cx="76" cy="159" rx="3.4" ry="2.5" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="76" cy="156.5" rx="2.7" ry="1.9" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="0.45"/>
+  <text x="12" y="184" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Life size. Flowers along the twig.</text>
+
+  <path d="M300,176 L300,132" stroke="#3A2C24" stroke-width="8" stroke-linecap="round"/>
+  <path d="M300,174 L300,134" stroke="#6B5344" stroke-width="5" stroke-linecap="round"/>
+  <line x1="300" y1="132" x2="262" y2="118" stroke="#5C4638" stroke-width="1.4"/>
+  <line x1="300" y1="132" x2="304" y2="108" stroke="#5C4638" stroke-width="1.4"/>
+  <line x1="300" y1="132" x2="346" y2="122" stroke="#5C4638" stroke-width="1.4"/>
+
+  <ellipse cx="262.0" cy="102.7" rx="4.2" ry="7.0" transform="rotate(0.0 262.0 102.7)" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="268.9" cy="107.8" rx="4.2" ry="7.0" transform="rotate(72.0 268.9 107.8)" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="266.3" cy="115.9" rx="4.2" ry="7.0" transform="rotate(144.0 266.3 115.9)" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="257.7" cy="115.9" rx="4.2" ry="7.0" transform="rotate(216.0 257.7 115.9)" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="255.1" cy="107.8" rx="4.2" ry="7.0" transform="rotate(288.0 255.1 107.8)" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <circle cx="262.0" cy="110.0" r="3.1" fill="#F6E7B8" stroke="#1A1A1A" stroke-width="0.6"/>
+  <ellipse cx="263.6" cy="107.7" rx="1.0" ry="2.2" transform="rotate(36.0 263.6 107.7)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="264.7" cy="110.9" rx="1.0" ry="2.2" transform="rotate(108.0 264.7 110.9)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="262.0" cy="112.8" rx="1.0" ry="2.2" transform="rotate(180.0 262.0 112.8)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="259.3" cy="110.9" rx="1.0" ry="2.2" transform="rotate(252.0 259.3 110.9)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="260.4" cy="107.7" rx="1.0" ry="2.2" transform="rotate(324.0 260.4 107.7)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="304.0" cy="83.7" rx="4.8" ry="8.0" transform="rotate(0.0 304.0 83.7)" fill="#D35D82" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="311.9" cy="89.4" rx="4.8" ry="8.0" transform="rotate(72.0 311.9 89.4)" fill="#D35D82" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="308.9" cy="98.7" rx="4.8" ry="8.0" transform="rotate(144.0 308.9 98.7)" fill="#D35D82" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="299.1" cy="98.7" rx="4.8" ry="8.0" transform="rotate(216.0 299.1 98.7)" fill="#D35D82" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="296.1" cy="89.4" rx="4.8" ry="8.0" transform="rotate(288.0 296.1 89.4)" fill="#D35D82" stroke="#1A1A1A" stroke-width="0.8"/>
+  <circle cx="304.0" cy="92.0" r="3.5" fill="#F6E7B8" stroke="#1A1A1A" stroke-width="0.6"/>
+  <ellipse cx="305.9" cy="89.4" rx="1.1" ry="2.6" transform="rotate(36.0 305.9 89.4)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="307.0" cy="93.0" rx="1.1" ry="2.6" transform="rotate(108.0 307.0 93.0)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="304.0" cy="95.2" rx="1.1" ry="2.6" transform="rotate(180.0 304.0 95.2)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="301.0" cy="93.0" rx="1.1" ry="2.6" transform="rotate(252.0 301.0 93.0)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="302.1" cy="89.4" rx="1.1" ry="2.6" transform="rotate(324.0 302.1 89.4)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="346.0" cy="106.7" rx="4.2" ry="7.0" transform="rotate(0.0 346.0 106.7)" fill="#8E2438" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="352.9" cy="111.8" rx="4.2" ry="7.0" transform="rotate(72.0 352.9 111.8)" fill="#8E2438" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="350.3" cy="119.9" rx="4.2" ry="7.0" transform="rotate(144.0 350.3 119.9)" fill="#8E2438" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="341.7" cy="119.9" rx="4.2" ry="7.0" transform="rotate(216.0 341.7 119.9)" fill="#8E2438" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="339.1" cy="111.8" rx="4.2" ry="7.0" transform="rotate(288.0 339.1 111.8)" fill="#8E2438" stroke="#1A1A1A" stroke-width="0.8"/>
+  <circle cx="346.0" cy="114.0" r="3.1" fill="#F6E7B8" stroke="#1A1A1A" stroke-width="0.6"/>
+  <ellipse cx="347.6" cy="111.7" rx="1.0" ry="2.2" transform="rotate(36.0 347.6 111.7)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="348.7" cy="114.9" rx="1.0" ry="2.2" transform="rotate(108.0 348.7 114.9)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="346.0" cy="116.8" rx="1.0" ry="2.2" transform="rotate(180.0 346.0 116.8)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="343.3" cy="114.9" rx="1.0" ry="2.2" transform="rotate(252.0 343.3 114.9)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <ellipse cx="344.4" cy="111.7" rx="1.0" ry="2.2" transform="rotate(324.0 344.4 111.7)" fill="#F6E7B8" stroke="#4A2030" stroke-width="0.6"/>
+  <text x="214" y="172" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Pink, red, or white.</text>
+  <text x="214" y="186" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Five petals. Only at the tip.</text>
+
+  <text x="12" y="208" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">POD — nearly round</text>
+  <!-- Life size at 8 px/cm: 8 cm long, 1 cm thick (FNA 3–12 × 0.8–1 cm). -->
+  <path d="M16,226 C22,222 32,222 40,224 C48,226 52,222 60,224 C68,226 74,222 80,226 C74,230 68,226 60,228 C52,230 48,226 40,228 C32,230 22,230 16,226 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="0.9"/>
+  <circle cx="94" cy="226" r="4" fill="#C4A574" stroke="#1A1A1A" stroke-width="0.9"/>
+  <text x="102" y="224" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="10">round cut</text>
+  <text x="102" y="236" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="10">1 cm thick</text>
+  <path d="M16,248 C22,244 32,244 40,246 C48,248 52,244 58,246 C52,250 48,248 40,250 C32,252 22,252 16,248 Z" fill="#2A2A2A" stroke="#1A1A1A" stroke-width="0.8"/>
+  <circle cx="32" cy="247" r="0.7" fill="#E7E2D4"/>
+  <path d="M64,242 l7,7 M71,242 l-7,7" fill="none" stroke="#C62828" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="80" y="252" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">moldy — skip</text>
+  <text x="12" y="270" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Tan or green seeds. Never red.</text>
+
+  <text x="214" y="210" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PODS — a pair</text>
+  <path d="M292,222 Q278,248 272,276 Q282,284 288,274 Q296,248 304,222 Z" fill="#8A6A50" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M298,230 Q284,250 278,272" fill="none" stroke="#4A382C" stroke-width="0.8"/>
+  <path d="M308,222 Q326,250 336,276 Q346,284 334,272 Q322,248 318,222 Z" fill="#A48468" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M314,230 Q324,252 332,272" fill="none" stroke="#4A382C" stroke-width="0.8"/>
+  <path d="M296,222 L314,222" stroke="#5C4638" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="278" cy="282" rx="3.6" ry="2.2" fill="#8E2438" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M274,282 L266,292 M278,280 L276,294 M282,282 L290,292 M270,284 L264,290 M286,284 L294,290" fill="none" stroke="#E4D7A8" stroke-width="0.8" stroke-linecap="round"/>
+  <text x="214" y="308" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Long pair. Plumed seeds. Poison.</text>
+
+  <text x="214" y="334" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ENLARGED POD — 4×</text>
+  <text x="214" y="348" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Not the 8 cm bar.</text>
+  <!-- 4× of a 1 cm subterete pod: each seed segment stays round, neck stays narrow. -->
+  <path d="M214,392 C222,378 244,378 260,386 C268,392 272,378 288,384 C304,378 326,378 334,392 C326,406 304,406 288,400 C272,406 268,392 260,398 C244,406 222,406 214,392 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="242" cy="392" rx="9" ry="8" fill="#C6B05A" stroke="#1A1A1A" stroke-width="0.7"/>
+  <ellipse cx="308" cy="392" rx="9" ry="8" fill="#7A8A40" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="366" cy="392" r="14" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="352" y="368" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="10">round cut</text>
+  <text x="214" y="424" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Pinched between seeds.</text>
+  <text x="214" y="438" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">The cut is a circle.</text>
+
+  <text x="12" y="286" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ENLARGED — not the bar</text>
+  <ellipse cx="78" cy="352" rx="16" ry="11" transform="rotate(-40 78 352)" fill="#E2BE3A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="122" cy="352" rx="16" ry="11" transform="rotate(40 122 352)" fill="#E2BE3A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="86" cy="378" rx="14" ry="12" transform="rotate(18 86 378)" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="114" cy="378" rx="14" ry="12" transform="rotate(-18 114 378)" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="100" cy="328" rx="24" ry="16" fill="#F6E7B0" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M100,316 L100,340" fill="none" stroke="#E2C878" stroke-width="1"/>
+  <path d="M92,392 Q100,384 108,392 L104,398 Q100,394 96,398 Z" fill="#6E9A3C" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="100" cy="358" r="5" fill="#F4D35A" stroke="#1A1A1A" stroke-width="0.7"/>
+
+  <line x1="100.0" y1="356.0" x2="100.0" y2="350.0" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="100.0" cy="350.0" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="101.4" y1="356.6" x2="105.7" y2="352.3" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="105.7" cy="352.3" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="102.0" y1="358.0" x2="108.0" y2="358.0" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="108.0" cy="358.0" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="101.4" y1="359.4" x2="105.7" y2="363.7" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="105.7" cy="363.7" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="100.0" y1="360.0" x2="100.0" y2="366.0" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="100.0" cy="366.0" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="98.6" y1="359.4" x2="94.3" y2="363.7" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="94.3" cy="363.7" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="98.0" y1="358.0" x2="92.0" y2="358.0" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="92.0" cy="358.0" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <line x1="98.6" y1="356.6" x2="94.3" y2="352.3" stroke="#6B4A28" stroke-width="0.6"/>
+  <circle cx="94.3" cy="352.3" r="1.1" fill="#C9A62E" stroke="#1A1A1A" stroke-width="0.3"/>
+  <text x="12" y="418" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Five petals. Top one is paler.</text>
+  <line x1="100" y1="312" x2="132" y2="300" stroke="#1A1A1A" stroke-width="0.7"/>
+  <text x="136" y="304" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">paler petal</text>
+
+  <text x="12" y="442" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — not food</text>
+  <path d="M40,456 L40,508" stroke="#5C4030" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40,478 L22,500" stroke="#5C4030" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40,488 L62,510" stroke="#5C4030" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="486" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Deep taproot.</text>
+  <text x="72" y="500" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Do not eat it.</text>
+
+  <text x="214" y="460" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">WOOD — do not use</text>
+  <path d="M248,514 C238,502 234,488 244,474 C248,486 254,482 258,470 C264,486 272,488 270,502 C276,506 272,516 248,514 Z" fill="#C62828" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M252,512 C248,500 252,490 258,480 C260,492 266,494 264,510 Z" fill="#E6C44A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <path d="M238,488 l24,22 M262,488 l-24,22" fill="none" stroke="#F4F1EA" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M300,500 L348,478" stroke="#6B5344" stroke-width="5" stroke-linecap="round"/>
+  <path d="M348,478 L360,472" stroke="#8A8A8A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M332,472 l14,16 M346,472 l-14,16" fill="none" stroke="#C62828" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="214" y="540" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Not a skewer. Do not burn.</text>
+  <text x="214" y="554" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Smoke is poison too.</text>
+
+  <line x1="12" y1="610" x2="76" y2="610" stroke="#1A1A1A" stroke-width="1.6"/>
+  <line x1="12" y1="605" x2="12" y2="615" stroke="#1A1A1A" stroke-width="1.4"/>
+  <line x1="76" y1="605" x2="76" y2="615" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="82" y="614" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">8 cm, except enlarged parts</text>
+
+  <rect x="8" y="628" width="384" height="32" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.7"/>
+  <ellipse cx="42" cy="644" rx="26" ry="11" fill="#F4F1EA" stroke="#C62828" stroke-width="1.7"/>
+  <text x="27" y="648" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TELL</text>
+  <text x="76" y="642" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Yellow on green bark. A colored cluster</text>
+  <text x="76" y="656" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">on brown wood is oleander.</text>
 </svg>

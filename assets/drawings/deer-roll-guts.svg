@@ -1,14 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="320" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Free the diaphragm. Cut the tubes. Roll the guts out whole.</text>
-  <path d="M40,150 C60,90 140,80 220,90 L320,110 C350,140 340,190 280,200 L80,210 C40,200 30,180 40,150 Z" fill="#EED2A4"/>
-  <path d="M120,110 Q200,140 280,112" stroke="#5A5A5A" stroke-width="4"/>
-  <text x="130" y="78" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cut the diaphragm off the ribs</text>
-  <path d="M250,70 L300,100" stroke="#C62828" stroke-width="3"/>
-  <text x="250" y="64" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">windpipe and food tube</text>
-  <ellipse cx="150" cy="160" rx="36" ry="22" fill="#E7B4A8" stroke="#C62828" stroke-width="3"/>
-  <path d="M170,175 C210,200 250,210 290,190" stroke="#E7B4A8" stroke-width="10"/>
-  <text x="40" y="250" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">roll onto the side so the guts fall out</text>
-  <text x="40" y="274" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cut them free. Do not slice the gut or the stomach.</text>
-  <text x="40" y="300" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">Head is to the right in this view. Reach forward of the diaphragm.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="520" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Free the guts. Do not slice them.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">On its side, head left. Cuts are dashed and numbered.</text>
+
+  <g transform="translate(0,28)">
+    <path d="M168,168 C176,198 170,230 176,262 C178,286 174,300 184,312 L164,316 L168,296 C164,274 158,252 152,230 C146,206 150,186 158,166 Z" fill="#B08968" stroke-width="1.4"/>
+    <path d="M142,164 C152,196 146,228 152,260 C154,284 150,302 160,314 L140,318 L144,296 C140,272 134,250 128,226 C122,202 126,180 136,162 Z" fill="#A67C52" stroke-width="1.6"/>
+    <path d="M146,306 L164,310 L160,322 L142,320 Z" fill="#2A241C"/>
+
+    <path d="M18,108 C12,98 20,86 36,82 C56,76 78,72 98,74 C112,70 122,78 126,90 C138,76 158,64 178,66 C214,60 258,66 300,64 C336,62 362,66 376,82 C388,98 386,120 376,138 C366,154 350,164 334,162 C318,176 300,170 292,158 C278,186 246,204 210,208 C176,212 152,202 140,186 C128,168 120,144 114,122 C104,130 82,136 60,128 C40,122 26,116 18,108 Z" fill="#C4A574" stroke-width="2"/>
+    <path d="M160,66 L156,58 M200,64 L196,56 M250,64 L246,56 M310,68 L306,60" stroke="#6B4A2E" stroke-width="1.2"/>
+    <path d="M108,68 C98,44 108,16 132,16 C152,18 152,48 134,70 C122,80 112,76 108,68 Z" fill="#C4A574" stroke-width="1.6"/>
+    <path d="M114,64 C108,46 118,30 132,30 C144,36 142,54 126,68 Z" fill="#E8B4A8" stroke="none"/>
+    <path d="M16,104 C12,110 14,120 26,120 C34,114 30,102 20,102 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M28,116 Q42,122 54,114" stroke="#1A1A1A" stroke-width="1.3"/>
+    <ellipse cx="84" cy="96" rx="5" ry="4" fill="#1A1A1A" stroke="none"/>
+    <circle cx="82.5" cy="95" r="1.1" fill="#F4F1EA" stroke="none"/>
+
+    <!-- spine -->
+    <path d="M150,92 C200,78 270,76 330,88" stroke="#E7E0D4" stroke-width="6"/>
+    <path d="M150,92 C200,78 270,76 330,88" stroke="#5C564C" stroke-width="1"/>
+    <path d="M170,88 L173,76 L178,88 M200,84 L203,72 L208,84 M230,82 L233,70 L238,82 M260,82 L263,72 L268,82 M290,84 L293,74 L298,84" fill="#E7E0D4" stroke="#5C564C" stroke-width="0.9"/>
+
+    <!-- open cavity -->
+    <path d="M148,108 C180,96 250,94 310,108 C340,120 352,150 336,176 C312,198 250,206 190,198 C158,192 136,168 140,140 C142,122 144,112 148,108 Z" fill="#F6EFE2" stroke="#5C4030" stroke-width="2.4"/>
+
+    <!-- ribs, last rib marked -->
+    <path d="M162,112 Q156,146 168,172 M176,110 Q170,144 182,170 M190,108 Q184,140 196,166 M204,108 Q198,136 210,160 M218,108 Q212,132 224,154 M232,108 Q226,128 238,148" stroke="#8A8175" stroke-width="1.5"/>
+    <path d="M246,108 Q240,126 252,144" stroke="#1A1A1A" stroke-width="2.3"/>
+    <text x="258" y="172" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">last rib</text>
+
+    <!-- lungs and heart, so "reach forward" has a place -->
+    <path d="M158,124 C176,114 200,118 204,136 C206,150 186,158 168,150 C156,144 150,132 158,124 Z" fill="#F0C2BC" stroke="#A86862" stroke-width="1"/>
+    <path d="M168,150 C156,142 154,128 166,122 C176,118 188,126 186,140 C184,152 176,156 168,150 Z" fill="#7A1E1E" stroke="#4A1010" stroke-width="1"/>
+
+    <!-- diaphragm, dome toward the head, cut off the ribs -->
+    <path d="M176,168 C160,148 162,124 184,116 C206,108 232,114 242,128 C226,126 206,128 194,140 C182,154 178,162 186,170 Z" fill="#C47A6A" stroke="#7A4038" stroke-width="1.1"/>
+    <path d="M168,160 C186,142 214,128 244,122" stroke="#C62828" stroke-width="2.2" stroke-dasharray="5 3"/>
+    <circle cx="156" cy="156" r="8" fill="#C62828" stroke-width="1"/>
+    <text x="156" y="160" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+
+    <!-- neck tubes: food tube near the spine, windpipe below it -->
+    <path d="M48,96 C70,92 96,96 118,104" stroke="#E7D7B8" stroke-width="5"/>
+    <path d="M48,96 C70,92 96,96 118,104" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M46,112 C70,108 98,112 120,120" stroke="#D8E4EA" stroke-width="7"/>
+    <path d="M46,112 C70,108 98,112 120,120" stroke="#1B6B93" stroke-width="1.2"/>
+    <path d="M58,108 L58,116 M70,108 L70,116 M82,108 L82,116 M94,108 L94,116" stroke="#1B6B93" stroke-width="1"/>
+    <path d="M78,90 L78,128" stroke="#C62828" stroke-width="2.2" stroke-dasharray="4 2.5"/>
+    <circle cx="78" cy="78" r="8" fill="#C62828" stroke-width="1"/>
+    <text x="78" y="82" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+
+    <!-- paunch and gut leaving through the belly, still whole -->
+    <path d="M200,188 C230,210 250,250 236,286 C220,322 160,330 128,308 C96,286 100,246 124,220 C142,202 176,186 200,188 Z" fill="#C6A44A" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+    <g fill="#8C7330" stroke="none">
+      <circle cx="160" cy="250" r="1.5"/><circle cx="184" cy="270" r="1.5"/><circle cx="150" cy="286" r="1.5"/>
+      <circle cx="200" cy="292" r="1.5"/><circle cx="176" cy="236" r="1.5"/><circle cx="210" cy="250" r="1.5"/>
+    </g>
+    <path d="M168,268 C150,250 168,232 186,246 C200,236 214,256 198,270 C186,280 174,278 168,268 Z" fill="#E09A78" stroke="#C62828" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+    <path d="M150,300 C166,286 188,292 196,308 C186,322 160,324 148,312 Z" fill="#E09A78" stroke="#C62828" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+    <path d="M186,248 L198,260 M198,248 L186,260" stroke="#C62828" stroke-width="2"/>
+    <!-- thin sheet you may cut; the gut wall you may not -->
+    <path d="M214,176 C220,200 228,214 236,230" stroke="#E6D3A1" stroke-width="3"/>
+    <path d="M220,198 L236,206" stroke="#C62828" stroke-width="1.6" stroke-dasharray="3 2"/>
+
+    <!-- fall direction -->
+    <path d="M250,240 L292,300" stroke="#1A1A1A" stroke-width="2"/>
+    <path d="M292,300 L282,292 M292,300 L280,304" stroke="#1A1A1A" stroke-width="2"/>
+
+    <!-- roll arrow over the back -->
+    <path d="M250,46 C300,28 346,46 350,78" stroke="#2E6F40" stroke-width="2.2"/>
+    <path d="M350,78 L340,70 M350,78 L344,88" stroke="#2E6F40" stroke-width="2.2"/>
+    <circle cx="236" cy="52" r="8" fill="#2E6F40" stroke-width="1"/>
+    <text x="236" y="56" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
+  </g>
+
+  <text x="8" y="76" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">food tube</text>
+  <path d="M62,80 L72,122" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="8" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">windpipe</text>
+  <path d="M64,170 L56,152" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="304" y="146" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">diaphragm</text>
+  <path d="M302,150 L250,168" stroke="#C62828" stroke-width="1.1"/>
+  <text x="292" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">guts fall</text>
+  <text x="248" y="86" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">roll</text>
+  <text x="96" y="360" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PAUNCH — do not slice</text>
+
+  <text x="12" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">1  Cut the diaphragm free from the ribs.</text>
+  <text x="12" y="420" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">2  Reach forward. Cut windpipe and food tube.</text>
+  <text x="12" y="440" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">3  Roll onto the side so the guts fall out.</text>
+  <text x="12" y="460" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Cut the thin sheet. Leave the gut wall whole.</text>
+  <text x="12" y="484" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">X on the paunch means do not open it.</text>
+  <text x="12" y="506" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Same deer. Belly opening faces you.</text>
 </svg>

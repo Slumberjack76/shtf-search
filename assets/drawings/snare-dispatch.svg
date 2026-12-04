@@ -1,13 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="260" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Check often. If it is alive, kill it, then dress it.</text>
-  <circle cx="150" cy="110" r="28" fill="none" stroke="#1A1A1A" stroke-width="3"/>
-  <ellipse cx="150" cy="150" rx="22" ry="14" fill="#C4A574"/>
-  <text x="190" y="100" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">loop on the trail</text>
-  <path d="M210,70 L160,110" stroke="#C62828" stroke-width="4"/>
-  <text x="220" y="78" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">hard blow</text>
-  <text x="220" y="98" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">to the head</text>
-  <text x="16" y="200" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">A plain snare often catches and does not kill.</text>
-  <text x="16" y="226" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not leave a live animal in it.</text>
-  <text x="16" y="250" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Then dress it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" aria-hidden="true">
+  <rect width="400" height="620" fill="#F4F1EA"/>
+  <text x="12" y="22" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">If it is alive, kill it, then dress it.</text>
+  <text x="12" y="40" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">A plain snare often catches and does not kill. Check often.</text>
+
+  <text x="12" y="64" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1. Hard blow to the head</text>
+
+  <!-- ground -->
+  <path d="M16,250 L300,250" stroke="#8A6A42" stroke-width="2"/>
+  <path d="M20,258 L40,252 M60,260 L84,252 M110,258 L130,250" stroke="#C4A574" stroke-width="1.2"/>
+
+  <!-- stake and snare -->
+  <path d="M36,160 L36,262" stroke="#6E5434" stroke-width="6" stroke-linecap="round"/>
+  <path d="M36,168 L158,198" stroke="#5C3A1E" stroke-width="2.4"/>
+  <ellipse cx="172" cy="200" rx="16" ry="9" fill="none" stroke="#1A1A1A" stroke-width="2.4"/>
+  <text x="16" y="150" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">snare</text>
+
+  <!-- rabbit, side, head to the right so the back of the skull is clear -->
+  <ellipse cx="150" cy="214" rx="46" ry="20" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.5"/>
+  <ellipse cx="112" cy="220" rx="16" ry="12" fill="#A88858" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M100,228 L90,250 L112,250 L108,226 Z" fill="#8A6A42" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M150,230 L146,250 L164,250 L160,228 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="190" cy="204" rx="16" ry="13" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M180,198 C176,172 184,158 188,158 C190,174 188,196 186,200" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M192,196 C200,170 212,158 214,160 C208,178 200,196 196,200" fill="#E7D3A8" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="198" cy="204" r="2" fill="#1A1A1A"/>
+  <circle cx="108" cy="208" r="6" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- skull target: behind the ears -->
+  <circle cx="184" cy="188" r="7" fill="#C62828" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- club -->
+  <path d="M250,70 L196,176" stroke="#6E5434" stroke-width="8" stroke-linecap="round"/>
+  <path d="M248,74 L200,172" stroke="#C4A574" stroke-width="2"/>
+  <path d="M196,176 L188,184 L200,186 Z" fill="#4A3420"/>
+  <path d="M250,70 L268,58 L274,72 L256,80 Z" fill="#E7C4A8" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M262,64 L270,56" stroke="#1A1A1A" stroke-width="1.2"/>
+  <!-- motion -->
+  <path d="M230,96 L248,88" stroke="#C62828" stroke-width="2"/>
+  <path d="M220,112 L240,100" stroke="#C62828" stroke-width="2"/>
+  <path d="M248,88 L240,86 L246,96" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <text x="250" y="110" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">back of</text>
+  <text x="250" y="126" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">the head</text>
+  <text x="250" y="148" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">long stick.</text>
+  <text x="250" y="164" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Stay back.</text>
+
+  <text x="16" y="278" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Do not leave a live animal in the snare.</text>
+
+  <!-- dress -->
+  <text x="12" y="308" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2. Then dress it</text>
+  <rect x="10" y="318" width="380" height="250" rx="4" fill="#E6E0D4" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- belly-up rabbit -->
+  <ellipse cx="150" cy="430" rx="70" ry="36" fill="#E7D3A8" stroke="#1A1A1A" stroke-width="1.6"/>
+  <ellipse cx="150" cy="430" rx="48" ry="22" fill="#F3E6D4" stroke="#C4A574" stroke-width="1"/>
+  <!-- head -->
+  <ellipse cx="230" cy="418" rx="22" ry="18" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M220,406 C216,384 226,372 230,372 C232,388 228,406 226,410" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M234,406 C242,384 254,374 256,376 C248,392 240,406 236,410" fill="#E7D3A8" stroke="#1A1A1A" stroke-width="1.1"/>
+  <circle cx="240" cy="418" r="2" fill="#1A1A1A"/>
+  <!-- hind legs up -->
+  <path d="M96,410 L78,378 L96,374 L108,408" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M112,404 L100,366 L116,362 L124,404" fill="#A88858" stroke="#1A1A1A" stroke-width="1.2"/>
+  <!-- front legs -->
+  <path d="M188,408 L196,376 L208,380 L200,412" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M176,412 L180,380 L192,384 L186,414" fill="#E7D3A8" stroke="#1A1A1A" stroke-width="1.2"/>
+  <!-- tail -->
+  <circle cx="84" cy="436" r="7" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- dashed cut: belly wall only -->
+  <path d="M118,430 L196,424" fill="none" stroke="#C62828" stroke-width="2.4" stroke-dasharray="5 3"/>
+  <path d="M196,424 L188,418 L190,430" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <text x="108" y="378" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">belly wall only</text>
+
+  <!-- do not cut gut: mark is below the dashed cut, not on it -->
+  <ellipse cx="146" cy="454" rx="16" ry="8" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M158,446 L170,434 M170,446 L158,434" stroke="#C62828" stroke-width="2"/>
+  <text x="176" y="492" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not cut the gut</text>
+
+  <text x="22" y="508" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashed line: slit the belly wall. Pull the guts out.</text>
+  <text x="22" y="528" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Do not slice the intestines or the bladder.</text>
+  <text x="22" y="552" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">On its back. Head to the right. Hind legs to the left.</text>
+  <text x="12" y="592" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Dress it at once. In the heat, cool the meat the same day.</text>
+  <text x="12" y="612" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Spotted liver: do not eat it. See the small-game card.</text>
 </svg>

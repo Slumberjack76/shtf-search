@@ -1,11 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">No thermometer: 1-inch chunks, simmered through.</text>
-  <path d="M80,160 C80,100 240,100 240,160 L220,180 L100,180 Z" fill="#5A5A5A"/>
-  <circle cx="130" cy="140" r="10" fill="#C45C4A"/>
-  <circle cx="160" cy="132" r="10" fill="#C45C4A"/>
-  <circle cx="190" cy="142" r="10" fill="#C45C4A"/>
-  <text x="16" y="210" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">About 1 inch. Center gray-brown all the way through.</text>
-  <text x="16" y="234" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">The pot has to be at a simmer, not just hot outside.</text>
-  <text x="16" y="260" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">If you are not sure, do not eat it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="700" fill="#F4F1EA" stroke="none"/>
+  <text x="14" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">1-inch chunks, simmered through</text>
+  <text x="14" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">No thermometer. The center has to cook, not just the pot.</text>
+
+  <!-- camp pot -->
+  <path d="M46,168 L58,318 Q140,348 222,318 L234,168" fill="#5C564C" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M64,186 L74,308 Q140,330 206,308 L216,186" fill="#3A342C" stroke="none"/>
+  <ellipse cx="140" cy="168" rx="98" ry="24" fill="#6E675C" stroke="#1A1A1A" stroke-width="1.5"/>
+  <ellipse cx="140" cy="168" rx="82" ry="16" fill="#C5D5DE" stroke="#1B6B93" stroke-width="1.3"/>
+  <ellipse cx="140" cy="200" rx="74" ry="14" fill="#A9C3CE" stroke="none"/>
+  <!-- handles -->
+  <path d="M46,196 C18,196 14,230 40,238" stroke="#1A1A1A" stroke-width="3"/>
+  <path d="M234,196 C264,196 270,230 244,238" stroke="#1A1A1A" stroke-width="3"/>
+  <!-- chunks in the water, about one size -->
+  <ellipse cx="100" cy="188" rx="22" ry="13" fill="#A8483C" stroke="#5C2824" stroke-width="1.1"/>
+  <ellipse cx="148" cy="180" rx="24" ry="13" fill="#C45C4A" stroke="#5C2824" stroke-width="1.1"/>
+  <ellipse cx="190" cy="192" rx="20" ry="12" fill="#8C3A32" stroke="#5C2824" stroke-width="1.1"/>
+  <ellipse cx="124" cy="206" rx="18" ry="10" fill="#A8483C" stroke="#5C2824" stroke-width="1"/>
+  <path d="M86,184 C100,180 114,186 112,190" stroke="#E7B3A8" stroke-width="1"/>
+  <path d="M134,176 C152,172 166,178 164,182" stroke="#E7B3A8" stroke-width="1"/>
+  <!-- simmer bubbles, small, not a rolling boil -->
+  <circle cx="92" cy="162" r="3" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1"/>
+  <circle cx="118" cy="154" r="2.4" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1"/>
+  <circle cx="146" cy="158" r="3.2" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1"/>
+  <circle cx="172" cy="150" r="2.2" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1"/>
+  <circle cx="188" cy="162" r="2.8" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1"/>
+  <circle cx="130" cy="146" r="1.8" fill="#F4F1EA" stroke="#1B6B93" stroke-width="0.9"/>
+  <circle cx="160" cy="142" r="1.6" fill="#F4F1EA" stroke="#1B6B93" stroke-width="0.9"/>
+  <path d="M108,128 C112,118 108,110 114,100" stroke="#1B6B93" stroke-width="1.2"/>
+  <path d="M160,124 C164,112 158,104 166,94" stroke="#1B6B93" stroke-width="1.2"/>
+  <text x="46" y="78" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">simmer</text>
+  <text x="100" y="78" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">small bubbles</text>
+  <!-- low fire, not a cue by itself -->
+  <path d="M118,364 C112,344 124,336 122,318 C134,334 146,324 142,346 C154,332 160,348 148,364 Z" fill="#C45C4A" stroke="#8A4038" stroke-width="1"/>
+  <path d="M128,364 C126,350 134,346 132,336 C140,348 146,344 142,364 Z" fill="#E8D5A3" stroke="none"/>
+  <path d="M70,364 L200,364" stroke="#3A342C" stroke-width="4"/>
+  <text x="14" y="390" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">The water is simmering.</text>
+
+  <!-- 1 inch sample -->
+  <rect x="268" y="96" width="118" height="150" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="278" y="116" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Chunk size</text>
+  <rect x="304" y="128" width="46" height="46" rx="6" fill="#C45C4A" stroke="#5C2824" stroke-width="1.2"/>
+  <path d="M312,144 C326,140 342,146 344,152" stroke="#8A4038" stroke-width="1"/>
+  <path d="M292,128 L292,174" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M286,128 L292,128 M286,174 L292,174" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="278" y="204" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">about 1 inch</text>
+  <text x="278" y="222" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">same in the pot</text>
+
+  <!-- hot outside is not enough -->
+  <rect x="262" y="250" width="124" height="156" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.4"/>
+  <path d="M300,286 L306,332 Q327,344 348,332 L354,286" fill="#6E675C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <ellipse cx="327" cy="286" rx="28" ry="7" fill="#8A8478" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M292,274 L348,338 M348,274 L292,338" stroke="#C62828" stroke-width="1.8"/>
+  <text x="274" y="368" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hot outside only</text>
+  <text x="274" y="386" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">no bubbles</text>
+
+  <!-- cut one open -->
+  <text x="14" y="424" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cut a chunk open</text>
+
+  <rect x="14" y="436" width="180" height="176" rx="8" fill="#FFFCF7" stroke="#2E6F40" stroke-width="1.6"/>
+  <path d="M40,500 L70,470 L118,470 L148,500 L118,534 L70,534 Z" fill="#7A5A42" stroke="#4A3428" stroke-width="1.3"/>
+  <path d="M78,488 L104,488 L110,514 L74,514 Z" fill="#6B4E3A" stroke="#4A3428" stroke-width="1"/>
+  <path d="M82,496 L100,496 M84,504 L98,504" stroke="#4A3428" stroke-width="1"/>
+  <path d="M150,478 L158,490 L176,466" stroke="#2E6F40" stroke-width="2.6" fill="none"/>
+  <text x="26" y="568" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">gray-brown center</text>
+  <text x="26" y="590" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">all the way through</text>
+
+  <rect x="206" y="436" width="180" height="176" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M232,500 L262,470 L310,470 L340,500 L310,534 L262,534 Z" fill="#7A5A42" stroke="#4A3428" stroke-width="1.3"/>
+  <path d="M270,488 L296,488 L302,514 L266,514 Z" fill="#C45C4A" stroke="#8A4038" stroke-width="1"/>
+  <path d="M248,478 L324,522 M324,478 L248,522" stroke="#C62828" stroke-width="2.2"/>
+  <text x="218" y="564" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">still pink inside</text>
+  <text x="218" y="584" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">not done</text>
+  <text x="218" y="600" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not eat it yet</text>
+
+  <text x="14" y="646" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">If you are not sure, do not eat it.</text>
+  <text x="14" y="670" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Keep the pot at a simmer. Then cut a chunk and look.</text>
 </svg>

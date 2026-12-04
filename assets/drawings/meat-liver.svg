@@ -1,16 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Look at the liver before you keep any of the meat.</text>
-  <path d="M24,100 C24,76 110,72 122,100 C130,126 90,146 44,134 Z" fill="#8C3A32"/>
-  <text x="24" y="170" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">smooth, wet,</text>
-  <text x="24" y="188" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">dark red or purple</text>
-  <path d="M180,100 C180,76 280,72 292,100 C300,126 250,146 198,134 Z" fill="#8C3A32" stroke="#C62828" stroke-width="3"/>
-  <circle cx="214" cy="104" r="4" fill="#FFFFFF" stroke="none"/>
-  <circle cx="236" cy="116" r="4" fill="#F5D76E" stroke="none"/>
-  <circle cx="254" cy="100" r="3" fill="#FFFFFF" stroke="none"/>
-  <circle cx="228" cy="128" r="3" fill="#FFFFFF" stroke="none"/>
-  <text x="176" y="170" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">many spots, or</text>
-  <text x="176" y="188" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">a swollen spleen</text>
-  <text x="16" y="230" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Spotted liver: the whole animal is out.</text>
-  <text x="16" y="256" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not trim around it and keep the rest.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 690" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="690" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Look at the liver and the spleen.</text>
+  <text x="12" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Same scale. Dots on the liver are enlarged pinhead spots.</text>
+
+  <!-- NORMAL -->
+  <rect x="10" y="50" width="186" height="400" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="20" y="70" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">LOOKS NORMAL</text>
+  <circle cx="176" cy="66" r="10" fill="#2E6F40" stroke="none"/>
+  <path d="M171,66 L175,71 L183,60" stroke="#F4F1EA" stroke-width="2.2" fill="none"/>
+
+  <g transform="translate(26,86)">
+    <!-- one liver: shallow top notch, caudate bump on the lower edge -->
+    <path d="M26,52 C18,26 48,8 78,16 C102,8 110,24 104,38 C120,18 154,24 158,52 C164,86 154,118 130,134 C98,152 50,146 30,124 C12,104 12,72 26,52 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.3"/>
+    <path d="M40,96 C58,112 90,124 118,116 C100,136 60,138 36,118 Z" fill="#54241C" stroke="none"/>
+    <path d="M108,36 C128,48 142,72 140,96 C124,84 112,60 108,36 Z" fill="#8A4034" stroke="none"/>
+    <path d="M100,18 C92,32 94,46 88,56" stroke="#3E1814" stroke-width="1.4" fill="none"/>
+    <ellipse cx="58" cy="62" rx="22" ry="10" fill="#FFFFFF" opacity="0.26" stroke="none"/>
+    <path d="M40,58 Q58,48 76,60" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" fill="none"/>
+    <ellipse cx="124" cy="58" rx="14" ry="6" fill="#FFFFFF" opacity="0.16" stroke="none"/>
+    <!-- flat spleen -->
+    <path d="M10,176 C40,166 100,164 138,174 C146,178 140,188 126,192 C84,202 32,200 12,190 C4,186 4,180 10,176 Z" fill="#2C1016" stroke="#1A1A1A" stroke-width="1.1"/>
+    <path d="M26,178 C64,172 108,174 128,180" stroke="#6A3038" stroke-width="1.3" fill="none"/>
+  </g>
+  <line x1="46" y1="292" x2="46" y2="318" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M46,292 L42,298 M46,292 L50,298" stroke="#1A1A1A" stroke-width="1" fill="none"/>
+  <text x="52" y="314" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">spleen</text>
+  <text x="20" y="348" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">smooth, wet liver</text>
+  <text x="20" y="366" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">dark red or purple</text>
+  <text x="20" y="386" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">spleen stays flat</text>
+  <text x="20" y="406" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">A deer has no bile sac.</text>
+  <text x="20" y="426" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Spleen is its own organ.</text>
+
+  <!-- DISEASED -->
+  <rect x="204" y="50" width="186" height="400" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="2"/>
+  <text x="214" y="70" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">DO NOT EAT</text>
+  <circle cx="370" cy="66" r="10" fill="#C62828" stroke="none"/>
+  <path d="M365,61 L375,71 M375,61 L365,71" stroke="#F4F1EA" stroke-width="2.2" fill="none"/>
+
+  <g transform="translate(220,86)">
+    <path d="M26,52 C18,26 48,8 78,16 C102,8 110,24 104,38 C120,18 154,24 158,52 C164,86 154,118 130,134 C98,152 50,146 30,124 C12,104 12,72 26,52 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.3"/>
+    <path d="M40,96 C58,112 90,124 118,116 C100,136 60,138 36,118 Z" fill="#54241C" stroke="none"/>
+    <path d="M108,36 C128,48 142,72 140,96 C124,84 112,60 108,36 Z" fill="#8A4034" stroke="none"/>
+    <path d="M100,18 C92,32 94,46 88,56" stroke="#3E1814" stroke-width="1.4" fill="none"/>
+    <ellipse cx="58" cy="64" rx="18" ry="8" fill="#FFFFFF" opacity="0.14" stroke="none"/>
+    <!-- one bigger pale lump, outside the tell ring -->
+    <path d="M36,92 C46,86 60,92 58,104 C52,116 36,114 30,102 C28,94 30,94 36,92 Z" fill="#F3E6B0" stroke="#1A1A1A" stroke-width="0.8"/>
+    <g stroke="#1A1A1A" stroke-width="0.45">
+      <circle cx="108" cy="40" r="2.2" fill="#F7F3EA"/>
+      <circle cx="122" cy="48" r="2" fill="#E6C85A"/>
+      <circle cx="112" cy="56" r="2.3" fill="#F7F3EA"/>
+      <circle cx="128" cy="62" r="1.9" fill="#F7F3EA"/>
+      <circle cx="100" cy="50" r="2.1" fill="#E6C85A"/>
+      <circle cx="136" cy="52" r="2" fill="#F7F3EA"/>
+      <circle cx="118" cy="70" r="1.8" fill="#E6C85A"/>
+      <circle cx="96" cy="64" r="2.2" fill="#F7F3EA"/>
+      <circle cx="86" cy="46" r="2" fill="#F7F3EA"/>
+      <circle cx="74" cy="38" r="2.1" fill="#E6C85A"/>
+      <circle cx="62" cy="50" r="1.9" fill="#F7F3EA"/>
+      <circle cx="48" cy="44" r="2.2" fill="#F7F3EA"/>
+      <circle cx="40" cy="60" r="2" fill="#E6C85A"/>
+      <circle cx="52" cy="72" r="1.8" fill="#F7F3EA"/>
+      <circle cx="70" cy="78" r="2.1" fill="#F7F3EA"/>
+      <circle cx="88" cy="84" r="2" fill="#E6C85A"/>
+      <circle cx="104" cy="90" r="1.8" fill="#F7F3EA"/>
+      <circle cx="124" cy="86" r="2.2" fill="#F7F3EA"/>
+      <circle cx="138" cy="78" r="1.8" fill="#E6C85A"/>
+      <circle cx="146" cy="64" r="2" fill="#F7F3EA"/>
+      <circle cx="78" cy="100" r="2" fill="#F7F3EA"/>
+      <circle cx="96" cy="108" r="1.8" fill="#E6C85A"/>
+      <circle cx="116" cy="112" r="2.1" fill="#F7F3EA"/>
+      <circle cx="132" cy="104" r="1.7" fill="#F7F3EA"/>
+      <circle cx="48" cy="112" r="2" fill="#E6C85A"/>
+      <circle cx="30" cy="78" r="1.8" fill="#F7F3EA"/>
+      <circle cx="24" cy="100" r="2" fill="#F7F3EA"/>
+      <circle cx="108" cy="126" r="1.9" fill="#E6C85A"/>
+      <circle cx="126" cy="136" r="1.8" fill="#F7F3EA"/>
+    </g>
+    <ellipse cx="114" cy="54" rx="32" ry="24" fill="none" stroke="#C62828" stroke-width="1.7" stroke-dasharray="4 2.5"/>
+    <!-- swollen spleen -->
+    <path d="M2,168 C34,150 104,148 142,166 C156,182 148,214 106,228 C52,242 4,222 0,192 C-2,176 0,172 2,168 Z" fill="#4A1822" stroke="#1A1A1A" stroke-width="1.2"/>
+    <ellipse cx="74" cy="184" rx="30" ry="10" fill="#FFFFFF" opacity="0.16" stroke="none"/>
+    <path d="M30,176 Q74,164 122,178" stroke="#FFFFFF" stroke-width="1.4" opacity="0.6" fill="none"/>
+    <circle cx="46" cy="194" r="2.2" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="0.4"/>
+    <circle cx="74" cy="206" r="2" fill="#E6C85A" stroke="#1A1A1A" stroke-width="0.4"/>
+    <circle cx="102" cy="192" r="2.2" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="0.4"/>
+    <circle cx="62" cy="180" r="1.8" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="0.4"/>
+  </g>
+  <text x="214" y="356" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TELL: many spots</text>
+  <text x="214" y="374" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">white or yellow</text>
+  <text x="214" y="394" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">swollen spleen</text>
+  <text x="214" y="412" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">round, not a flat strap</text>
+  <text x="214" y="432" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Either sign: animal out.</text>
+
+  <!-- inset: pin head equals one spot -->
+  <rect x="10" y="462" width="380" height="150" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="482" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">One real spot is the size of a pin head.</text>
+  <path d="M22,496 C22,492 64,488 108,498 C132,506 136,528 120,540 C90,554 36,552 24,534 C16,522 16,504 22,496 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.1"/>
+  <circle cx="48" cy="518" r="5" fill="#E6C85A" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="70" cy="508" r="4.5" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="92" cy="522" r="5.5" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="64" cy="532" r="4" fill="#E6C85A" stroke="#1A1A1A" stroke-width="0.7"/>
+  <!-- the compared spot, pulled out so the bracket is unambiguous -->
+  <circle cx="150" cy="524" r="7" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="198" cy="524" r="7" fill="#D5D8DC" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="205" y1="524" x2="236" y2="524" stroke="#8A9096" stroke-width="2.2"/>
+  <line x1="205" y1="524" x2="236" y2="524" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M174,510 L174,538" stroke="#C62828" stroke-width="1.3" fill="none"/>
+  <path d="M174,510 L180,510 M174,538 L180,538" stroke="#C62828" stroke-width="1.3" fill="none"/>
+  <text x="136" y="506" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">spot</text>
+  <text x="178" y="506" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">pin head</text>
+  <text x="244" y="518" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Same width.</text>
+  <text x="244" y="536" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Bigger lumps</text>
+  <text x="244" y="552" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">count too.</text>
+  <text x="22" y="592" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Pale lump on the bad liver is bigger than a pinhead.</text>
+
+  <text x="12" y="644" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Spotted liver: the whole animal is out.</text>
+  <text x="12" y="668" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not trim the spots and keep the meat.</text>
 </svg>

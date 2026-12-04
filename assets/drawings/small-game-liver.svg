@@ -1,17 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Liver: smooth and dark red, or do not eat the animal.</text>
-  <path d="M30,90 C30,68 110,64 120,90 C128,116 90,132 48,122 Z" fill="#8C3A32"/>
-  <text x="30" y="156" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">smooth, dark red</text>
-  <text x="30" y="174" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">normal to look at</text>
-  <path d="M180,90 C180,68 270,64 280,90 C288,116 246,132 198,122 Z" fill="#8C3A32" stroke="#C62828" stroke-width="3"/>
-  <circle cx="214" cy="96" r="4" fill="#FFFFFF" stroke="none"/>
-  <circle cx="232" cy="108" r="3" fill="#F5D76E" stroke="none"/>
-  <circle cx="248" cy="94" r="4" fill="#FFFFFF" stroke="none"/>
-  <circle cx="226" cy="118" r="3" fill="#FFFFFF" stroke="none"/>
-  <text x="176" y="156" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">many white or yellow spots</text>
-  <text x="176" y="174" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">or a big swollen spleen</text>
-  <text x="16" y="214" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">DO NOT EAT. Wash your hands.</text>
-  <text x="16" y="244" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Rabbits and squirrels do have a small green bile sac.</text>
-  <text x="16" y="264" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Do not break it. A deer does not have one.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="590" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Smooth dark-red liver, or do not eat it.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Same size. Gut side, so the bile sac shows. It is normal.</text>
+
+  <!-- EDIBLE pane -->
+  <rect x="12" y="50" width="184" height="318" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.6"/>
+  <text x="24" y="72" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">EDIBLE</text>
+  <path d="M108,62 L116,72 L132,52" fill="none" stroke="#2E6F40" stroke-width="2.4"/>
+
+  <g transform="translate(28,96)">
+    <path d="M8,48 C4,22 36,6 66,16 C76,20 74,42 62,52 C42,64 16,62 8,48 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.2"/>
+    <path d="M70,18 C98,6 132,20 134,46 C136,72 106,86 80,74 C68,66 66,44 70,18 Z" fill="#7A342C" stroke="#3E1814" stroke-width="1.2"/>
+    <path d="M62,36 C70,28 88,30 90,46 C86,60 68,62 60,50 Z" fill="#5C2420" stroke="#3E1814" stroke-width="1"/>
+    <path d="M36,62 C48,56 66,64 62,78 C50,86 32,78 36,62 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1"/>
+    <path d="M24,40 C48,32 70,36 78,44" stroke="#8A4038" stroke-width="1"/>
+    <ellipse cx="40" cy="36" rx="16" ry="7" fill="#FFFFFF" opacity="0.2" stroke="none"/>
+    <!-- bile sac, normal -->
+    <path d="M74,40 C70,48 74,62 86,62 C98,60 100,46 92,38 C86,32 76,34 74,40 Z" fill="#2E6F40" stroke="#1A1A1A" stroke-width="1.2"/>
+    <ellipse cx="86" cy="48" rx="4" ry="7" fill="#3E8F52" stroke="none"/>
+    <!-- thin spleen -->
+    <path d="M16,96 C40,88 78,90 100,100 C92,112 44,116 18,108 Z" fill="#4A1218" stroke="#1A1A1A" stroke-width="1.1"/>
+  </g>
+  <text x="24" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">smooth, dark red</text>
+  <text x="24" y="312" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bile sac is normal</text>
+  <text x="24" y="334" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">spleen stays thin</text>
+
+  <!-- DO NOT EAT pane -->
+  <rect x="204" y="50" width="184" height="318" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="2"/>
+  <text x="216" y="72" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">DO NOT EAT</text>
+  <path d="M330,56 L346,74 M346,56 L330,74" stroke="#C62828" stroke-width="2.4"/>
+
+  <g transform="translate(220,96)">
+    <path d="M8,48 C4,22 36,6 66,16 C76,20 74,42 62,52 C42,64 16,62 8,48 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.2"/>
+    <path d="M70,18 C98,6 132,20 134,46 C136,72 106,86 80,74 C68,66 66,44 70,18 Z" fill="#7A342C" stroke="#3E1814" stroke-width="1.2"/>
+    <path d="M62,36 C70,28 88,30 90,46 C86,60 68,62 60,50 Z" fill="#5C2420" stroke="#3E1814" stroke-width="1"/>
+    <path d="M36,62 C48,56 66,64 62,78 C50,86 32,78 36,62 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1"/>
+    <ellipse cx="40" cy="36" rx="16" ry="7" fill="#FFFFFF" opacity="0.16" stroke="none"/>
+    <path d="M74,40 C70,48 74,62 86,62 C98,60 100,46 92,38 C86,32 76,34 74,40 Z" fill="#2E6F40" stroke="#1A1A1A" stroke-width="1.2"/>
+    <!-- pinhead spots, white and yellow -->
+    <g stroke="none">
+      <circle cx="28" cy="30" r="2.2" fill="#F7F3EA"/>
+      <circle cx="42" cy="24" r="1.8" fill="#F5D76E"/>
+      <circle cx="54" cy="34" r="2" fill="#F7F3EA"/>
+      <circle cx="36" cy="44" r="1.7" fill="#F5D76E"/>
+      <circle cx="22" cy="48" r="2" fill="#F7F3EA"/>
+      <circle cx="48" cy="52" r="1.6" fill="#F7F3EA"/>
+      <circle cx="86" cy="24" r="2.1" fill="#F7F3EA"/>
+      <circle cx="104" cy="30" r="1.8" fill="#F5D76E"/>
+      <circle cx="118" cy="40" r="2.2" fill="#F7F3EA"/>
+      <circle cx="96" cy="46" r="1.7" fill="#F5D76E"/>
+      <circle cx="112" cy="54" r="2" fill="#F7F3EA"/>
+      <circle cx="78" cy="70" r="1.8" fill="#F7F3EA"/>
+      <circle cx="96" cy="74" r="1.6" fill="#F5D76E"/>
+      <circle cx="50" cy="70" r="2" fill="#F7F3EA"/>
+      <circle cx="34" cy="66" r="1.6" fill="#F5D76E"/>
+      <circle cx="108" cy="68" r="1.7" fill="#F7F3EA"/>
+    </g>
+    <circle cx="46" cy="36" r="20" fill="none" stroke="#C62828" stroke-width="1.6"/>
+    <!-- swollen spleen -->
+    <path d="M8,92 C22,78 70,74 108,90 C122,108 96,132 52,130 C16,126 -2,110 8,92 Z" fill="#3A1014" stroke="#1A1A1A" stroke-width="1.2"/>
+    <circle cx="40" cy="104" r="2" fill="#F7F3EA" stroke="none"/>
+    <circle cx="62" cy="98" r="1.7" fill="#F5D76E" stroke="none"/>
+    <circle cx="78" cy="110" r="2" fill="#F7F3EA" stroke="none"/>
+    <circle cx="52" cy="116" r="1.6" fill="#F5D76E" stroke="none"/>
+  </g>
+  <text x="216" y="292" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">many pinhead spots</text>
+  <text x="216" y="312" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">or a swollen spleen</text>
+  <text x="216" y="334" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">bile sac is still normal</text>
+
+  <!-- pinhead scale inset -->
+  <rect x="12" y="380" width="376" height="164" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="24" y="402" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Pinhead size. Not the green sac.</text>
+
+  <circle cx="78" cy="470" r="36" fill="#6E2E28" stroke="#1A1A1A" stroke-width="1.4"/>
+  <ellipse cx="66" cy="458" rx="12" ry="6" fill="#FFFFFF" opacity="0.2" stroke="none"/>
+  <text x="48" y="522" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">smooth</text>
+
+  <circle cx="210" cy="470" r="36" fill="#6E2E28" stroke="#C62828" stroke-width="1.6"/>
+  <g stroke="none">
+    <circle cx="196" cy="456" r="2.4" fill="#F7F3EA"/>
+    <circle cx="210" cy="450" r="2" fill="#F5D76E"/>
+    <circle cx="224" cy="458" r="2.2" fill="#F7F3EA"/>
+    <circle cx="202" cy="470" r="1.8" fill="#F5D76E"/>
+    <circle cx="218" cy="474" r="2" fill="#F7F3EA"/>
+    <circle cx="206" cy="484" r="1.7" fill="#F7F3EA"/>
+    <circle cx="226" cy="482" r="2.1" fill="#F5D76E"/>
+  </g>
+  <!-- pin for scale -->
+  <path d="M248,446 L286,484" stroke="#C8C2B4" stroke-width="2"/>
+  <circle cx="248" cy="446" r="5" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M282,480 L292,490" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="168" y="522" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pinhead spots</text>
+
+  <text x="12" y="572" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Wash your hands. Do not eat that animal.</text>
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Check the splint, seen from above: rescuer slides one finger under the tie (snug, not tight) and gently squeezes a fingertip -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="470" fill="#F4F1EA" stroke="none"/>
 
   <!-- rigid board, seen from above -->
   <path d="M-4,106 L280,106 C286,106 290,110 290,116 L290,226 C290,232 286,236 280,236 L-4,236 Z" fill="#D6D0C4"/>
@@ -65,4 +65,32 @@
   <!-- small knot at the side -->
   <path d="M184,216 C178,210 180,202 188,204 L198,204 C206,202 208,210 202,216 C196,222 190,222 184,216 Z" fill="#FFFFFF" stroke-width="2.2"/>
   <path d="M188,220 L180,236 M198,220 L206,236" fill="none" stroke-width="2.2"/>
+
+  <rect x="168" y="6" width="220" height="44" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="176" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">One finger under the tie</text>
+  <text x="176" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Snug, not tight</text>
+  <path d="M200,50 L192,132" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <path d="M12,252 H388" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="12" y="276" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Check fingers or toes</text>
+
+  <!-- fingertip: press the nail, color returns. Word "pink" carries the meaning. -->
+  <rect x="12" y="290" width="176" height="164" rx="4" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="312" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Fingertip</text>
+  <path d="M36,332 L108,332 L112,358 L34,358 Z" fill="#EED2A4" stroke="#1A1A1A" stroke-width="2"/>
+  <ellipse cx="100" cy="345" rx="14" ry="9" fill="#F3C2C2" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M128,338 L146,345 L128,352" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+  <text x="22" y="384" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Press the nail.</text>
+  <text x="22" y="404" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Pink comes back.</text>
+  <text x="22" y="426" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Warm. They can feel it.</text>
+  <text x="22" y="444" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Same check on the toes.</text>
+
+  <path d="M206,332 L214,342 L230,322" fill="none" stroke="#1A1A1A" stroke-width="2.2"/>
+  <text x="238" y="338" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Warm and pink</text>
+  <path d="M206,366 L214,376 L230,356" fill="none" stroke="#1A1A1A" stroke-width="2.2"/>
+  <text x="238" y="372" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">They can feel it</text>
+
+  <path d="M206,408 L220,422 M220,408 L206,422" fill="none" stroke="#C62828" stroke-width="2.2"/>
+  <text x="230" y="416" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cold, blue, or numb</text>
+  <text x="206" y="444" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Loosen the ties.</text>
 </svg>

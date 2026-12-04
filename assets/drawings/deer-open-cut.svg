@@ -1,32 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="340" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">On its back. Head slightly downhill. Shallow midline cut.</text>
-  <path d="M24,118 C44,100 78,96 112,102 L250,108 C292,110 322,122 340,146 L354,176 C334,184 300,176 268,168 L120,162 C78,158 44,146 24,118 Z" fill="#C4A574"/>
-  <circle cx="16" cy="108" r="12" fill="#EED2A4"/>
-  <path d="M112,102 L100,72" stroke="#C4A574" stroke-width="8"/>
-  <path d="M248,108 L262,74" stroke="#C4A574" stroke-width="8"/>
-  <path d="M120,162 L108,200" stroke="#C4A574" stroke-width="8"/>
-  <path d="M246,164 L260,202" stroke="#C4A574" stroke-width="8"/>
-  <path d="M70,128 L292,136" stroke="#1B6B93" stroke-width="3" stroke-dasharray="7 4"/>
-  <text x="86" y="122" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">breastbone</text>
-  <text x="168" y="126" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">midline</text>
-  <circle cx="318" cy="156" r="9" fill="none" stroke="#1B6B93" stroke-width="3"/>
-  <text x="250" y="198" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tie the anus</text>
-  <path d="M40,58 L18,78" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M18,78 L30,74 M18,78 L22,66" stroke-width="2"/>
-  <text x="46" y="56" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">head downhill</text>
-  <rect x="12" y="214" width="376" height="114" rx="8" fill="#FFFFFF" stroke="#D6D0C4"/>
-  <text x="22" y="234" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Knife from the inside. Edge toward the hide.</text>
-  <rect x="22" y="246" width="200" height="16" rx="2" fill="#8A6A42" stroke="none"/>
-  <text x="28" y="258" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">HIDE — outside</text>
-  <rect x="22" y="264" width="200" height="14" fill="#E7D3A8" stroke="none"/>
-  <path d="M36,292 L150,278 L168,286 L150,294 Z" fill="#D0D0D0" stroke="#1A1A1A"/>
-  <path d="M36,286 L148,278" stroke="#1B6B93" stroke-width="3"/>
-  <text x="172" y="276" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">edge UP</text>
-  <path d="M168,286 L210,300 L210,274 Z" fill="#5A5A5A"/>
-  <text x="214" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">handle</text>
-  <path d="M70,300 C86,286 100,286 112,302" stroke="#E2BB82" stroke-width="8" stroke-linecap="round"/>
-  <path d="M96,304 C112,290 126,292 136,306" stroke="#EED2A4" stroke-width="8" stroke-linecap="round"/>
-  <text x="150" y="312" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">two fingers push the guts down</text>
-  <rect x="22" y="308" width="120" height="12" rx="2" fill="#E7B4A8" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="530" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Edge up. Fingers hold the guts down.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">On its back, head left. Cut hide and belly wall only.</text>
+
+  <!-- ventral deer, belly toward us -->
+  <g>
+    <!-- hind legs splayed, hock and cloven hoof -->
+    <path d="M262,122 C286,104 308,86 322,78 C332,74 336,84 326,92 C308,106 284,120 268,132 Z" fill="#A67C52"/>
+    <path d="M318,74 L310,62 L318,60 L326,72 Z" fill="#2A241C"/>
+    <path d="M326,78 L334,64 L342,68 L334,82 Z" fill="#2A241C"/>
+    <path d="M262,164 C286,182 308,200 322,208 C332,212 336,202 326,194 C308,180 284,166 268,154 Z" fill="#A67C52"/>
+    <path d="M318,212 L310,224 L318,226 L326,214 Z" fill="#2A241C"/>
+    <path d="M326,208 L334,222 L342,218 L334,204 Z" fill="#2A241C"/>
+    <!-- front legs, knee and cloven hoof -->
+    <path d="M124,118 C108,100 90,86 76,80 C66,76 62,86 72,92 C88,102 108,114 122,126 Z" fill="#A67C52"/>
+    <path d="M70,78 L62,66 L70,64 L78,76 Z" fill="#2A241C"/>
+    <path d="M78,82 L86,68 L94,72 L86,86 Z" fill="#2A241C"/>
+    <path d="M124,168 C108,186 90,200 76,206 C66,210 62,200 72,194 C88,184 108,172 122,160 Z" fill="#A67C52"/>
+    <path d="M70,208 L62,220 L70,222 L78,210 Z" fill="#2A241C"/>
+    <path d="M78,204 L86,218 L94,214 L86,200 Z" fill="#2A241C"/>
+
+    <!-- tail -->
+    <path d="M332,132 C348,118 362,128 356,144 C350,156 336,152 330,142 Z" fill="#F7F3EA"/>
+
+    <!-- body, belly up -->
+    <path d="M78,143
+      C96,112 130,100 170,102
+      C220,98 280,104 318,118
+      C340,128 352,140 348,146
+      C352,154 340,164 318,172
+      C280,186 220,190 170,186
+      C130,184 96,174 78,143 Z" fill="#C4A574" stroke-width="2"/>
+    <!-- white belly -->
+    <path d="M120,140 C160,124 250,124 300,138 C250,156 160,158 120,146 Z" fill="#F7F3EA" stroke="none"/>
+    <!-- hair ticks -->
+    <path d="M140,108 L136,100 M180,104 L176,96 M230,106 L226,98 M280,116 L276,108" stroke="#6B4A2E" stroke-width="1.2"/>
+
+    <!-- head, chin toward us, nose left -->
+    <path d="M20,146 C16,132 28,118 48,116 C70,114 86,126 90,142 C86,158 64,168 44,164 C28,160 22,154 20,146 Z" fill="#C4A574" stroke-width="1.8"/>
+    <path d="M18,144 C14,148 16,156 26,156 C32,150 28,142 20,142 Z" fill="#1A1A1A" stroke="none"/>
+    <ellipse cx="62" cy="132" rx="4" ry="3.2" fill="#1A1A1A" stroke="none"/>
+    <path d="M70,112 C62,92 78,84 88,96 C80,108 76,114 70,112 Z" fill="#C4A574" stroke-width="1.4"/>
+    <path d="M74,110 C70,98 80,94 84,102 Z" fill="#E8B4A8" stroke="none"/>
+    <path d="M34,152 L50,150" stroke="#1A1A1A" stroke-width="1.2"/>
+
+    <!-- breastbone under the chest -->
+    <path d="M108,138 C128,132 150,132 162,140 C150,148 128,148 108,142 Z" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.1"/>
+    <path d="M116,140 L124,140 M132,140 L140,140 M148,140 L154,140" stroke="#5C564C" stroke-width="1"/>
+
+    <!-- opened midline: paunch in the slit -->
+    <path d="M168,146 C200,138 260,138 300,148 C260,156 200,156 168,148 Z" fill="#C6A44A" stroke="#C62828" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+    <g fill="#8C7330" stroke="none">
+      <circle cx="190" cy="146" r="1.1"/><circle cx="206" cy="144" r="1.1"/><circle cx="222" cy="147" r="1.1"/>
+      <circle cx="238" cy="144" r="1.1"/><circle cx="254" cy="147" r="1.1"/><circle cx="270" cy="145" r="1.1"/>
+    </g>
+
+    <!-- pelvis / aitch hint -->
+    <path d="M300,136 C312,144 312,156 300,162" stroke="#E7E0D4" stroke-width="4"/>
+    <path d="M300,136 C312,144 312,156 300,162" stroke="#5C564C" stroke-width="1"/>
+
+    <!-- cut direction, dashed, breastbone to pelvis -->
+    <path d="M162,143 C210,136 270,136 304,146" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+
+    <!-- knife: handle in the hand, blade between two fingers, edge toward the hide (up, toward us / the slit) -->
+    <path d="M168,196 L156,214 L176,218 L186,198 Z" fill="#8B5E3C"/>
+    <circle cx="164" cy="208" r="1.4" fill="#E7E0D4" stroke="none"/>
+    <circle cx="172" cy="210" r="1.4" fill="#E7E0D4" stroke="none"/>
+    <path d="M176,196 L210,168 L228,162 L196,190 Z" fill="#D5D1C8" stroke="#1A1A1A" stroke-width="1.2"/>
+    <!-- sharp edge, the side toward the hide -->
+    <path d="M180,190 L224,160" stroke="#C62828" stroke-width="2"/>
+    <!-- two fingers under the blade, on the paunch -->
+    <path d="M198,166 C192,156 198,146 208,146 C216,146 220,156 214,166 C210,172 202,172 198,166 Z" fill="#E0B07A"/>
+    <path d="M214,164 C210,152 218,144 228,146 C236,148 238,158 230,166 C224,172 218,170 214,164 Z" fill="#E0B07A"/>
+    <path d="M204,150 L206,144 M222,148 L226,142" stroke="#C48A62" stroke-width="1"/>
+
+    <!-- badges -->
+    <circle cx="158" cy="128" r="8" fill="#C62828" stroke-width="1"/>
+    <circle cx="214" cy="186" r="8" fill="#C62828" stroke-width="1"/>
+    <circle cx="312" cy="128" r="8" fill="#C62828" stroke-width="1"/>
+    <text x="158" y="132" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+    <text x="214" y="190" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+    <text x="312" y="132" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
+  </g>
+
+  <text x="96" y="92" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">breastbone</text>
+  <text x="286" y="96" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">to pelvis</text>
+  <text x="232" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">2 fingers</text>
+  <text x="168" y="236" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">EDGE UP — do not stab</text>
+  <text x="250" y="208" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">paunch</text>
+
+  <!-- cross section -->
+  <rect x="10" y="252" width="380" height="266" rx="8" fill="#FBF8F2" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="272" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Belly wall, cut across</text>
+  <text x="22" y="288" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Outside is at the top. The edge points that way.</text>
+
+  <!-- layers -->
+  <path d="M28,304 L36,298 M44,304 L52,298 M60,304 L68,298 M76,304 L84,298 M92,304 L100,298 M108,304 L116,298 M124,304 L132,298 M140,304 L148,298" stroke="#6B4A2E" stroke-width="1.3"/>
+  <rect x="28" y="304" width="150" height="26" fill="#C4A574"/>
+  <rect x="28" y="330" width="150" height="16" fill="#E6D3A1"/>
+  <!-- Midline is a pale seam. Muscle sits off to each side. -->
+  <rect x="28" y="346" width="22" height="28" fill="#A33B32"/>
+  <rect x="156" y="346" width="22" height="28" fill="#A33B32"/>
+  <rect x="50" y="346" width="106" height="28" fill="#EFE4D2"/>
+  <path d="M32,354 L42,366 M164,354 L174,366" stroke="#6E241C" stroke-width="0.9"/>
+  <rect x="28" y="374" width="150" height="8" fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- paunch -->
+  <rect x="28" y="430" width="150" height="58" rx="8" fill="#C6A44A" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+  <g fill="#8C7330" stroke="none">
+    <circle cx="48" cy="450" r="1.4"/><circle cx="64" cy="462" r="1.4"/><circle cx="80" cy="448" r="1.4"/>
+    <circle cx="98" cy="466" r="1.4"/><circle cx="116" cy="452" r="1.4"/><circle cx="134" cy="464" r="1.4"/>
+    <circle cx="56" cy="474" r="1.4"/><circle cx="88" cy="476" r="1.4"/><circle cx="150" cy="470" r="1.3"/>
+  </g>
+  <path d="M48,448 L58,458 M78,446 L88,456 M108,450 L118,460" stroke="#8C7330" stroke-width="1"/>
+  <path d="M40,444 L50,454 M50,444 L40,454" stroke="#C62828" stroke-width="2"/>
+
+  <!-- knife and fingers in the gap, edge toward the hide -->
+  <path d="M46,392 L168,392 L164,408 L50,408 Z" fill="#E4E0D8" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M46,392 L168,392" stroke="#C62828" stroke-width="2.4"/>
+  <path d="M164,392 L176,400 L164,408 Z" fill="#C8C4BC" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- fingers below the edge, pushing the paunch -->
+  <path d="M70,408 C64,418 66,432 78,434 C90,436 96,422 90,410 Z" fill="#E0B07A"/>
+  <path d="M108,408 C102,418 104,432 116,434 C128,436 134,422 128,410 Z" fill="#E0B07A"/>
+  <path d="M76,416 L80,424 M114,416 L118,424" stroke="#C48A62" stroke-width="1"/>
+
+  <!-- arrows -->
+  <path d="M186,360 L186,318" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M186,318 L181,326 M186,318 L191,326" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M100,438 L100,456" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M100,456 L95,448 M100,456 L105,448" stroke="#1A1A1A" stroke-width="1.6"/>
+
+  <!-- layer labels, right column, clear of the stack -->
+  <text x="192" y="320" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">HIDE + hair</text>
+  <text x="192" y="342" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">fat</text>
+  <text x="192" y="360" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pale seam</text>
+  <text x="192" y="374" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">muscle is off to the side</text>
+  <text x="192" y="392" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">thin lining</text>
+  <text x="192" y="404" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">EDGE toward hide</text>
+  <text x="192" y="424" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">2 fingers</text>
+  <text x="192" y="456" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PAUNCH</text>
+  <text x="192" y="474" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">DO NOT CUT</text>
+  <text x="192" y="498" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Fingers push it off the blade.</text>
 </svg>

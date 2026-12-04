@@ -1,27 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="340" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Leaf and stem. Silver or prickly is nightshade.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">GROUND CHERRY</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">SILVERLEAF NIGHTSHADE</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF — plain green, alternate</text>
-  <path d="M40,150 L150,110" stroke="#3E6B32" stroke-width="3"/>
-  <path d="M70,140 C60,110 100,104 96,136 Z" fill="#6E8F45"/>
-  <path d="M110,126 C100,98 142,94 136,124 Z" fill="#7C9A46"/>
-  <text x="16" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Simple oval leaves, one at a</text>
-  <text x="16" y="190" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">node, not silver, not spiny.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF — silver, wavy edge</text>
-  <path d="M230,150 L360,112" stroke="#8A8A80" stroke-width="3"/>
-  <path d="M260,140 C250,108 310,100 300,140 C292,128 270,128 260,140 Z" fill="#C5C6B8"/>
-  <path d="M320,124 C314,100 360,96 352,126 C344,116 328,114 320,124 Z" fill="#D5D6C8"/>
-  <text x="210" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Oblong, silvery, often wavy.</text>
-  <text x="210" y="190" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Alternate on the stem.</text>
-  <text x="16" y="216" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM — sprawling, no spines</text>
-  <path d="M30,250 C80,270 120,250 170,290" stroke="#3E6B32" stroke-width="4"/>
-  <text x="16" y="320" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Low and branching. Leaves only.</text>
-  <text x="210" y="216" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM — upright, with prickles</text>
-  <path d="M240,240 L340,300" stroke="#8A8A80" stroke-width="5"/>
-  <path d="M270,258 L262,248 M300,274 L292,264 M326,288 L318,278" stroke="#1A1A1A" stroke-width="1.8"/>
-  <text x="210" y="320" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Short sharp prickles. Poison.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 700" aria-hidden="true">
+  <rect width="400" height="700" fill="#F4F1EA"/>
+  <text x="12" y="17" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Plain green, no prickles. Silver and spines: stop.</text>
+  <rect x="8" y="24" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,34 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="38" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">GROUND CHERRY</text>
+  <rect x="206" y="24" width="186" height="20" fill="#C62828"/>
+  <path d="M214,30 l10,10 M224,30 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="232" y="38" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">SILVERLEAF · POISON</text>
+
+  <text x="12" y="60" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">SPRAWLING STEM</text>
+  <text x="214" y="60" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">UPRIGHT, PRICKLY</text>
+
+  <!-- ground cherry: zigzag stem, small alternate plain leaves, 8 px/cm -->
+  <path d="M36,300 L62,250 L40,200 L70,150 L48,108" fill="none" stroke="#3E6844" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62,250 L78,242" stroke="#3E6844" stroke-width="1.4"/>
+  <path d="M78,242 C86,232 98,236 96,250 C90,258 80,256 78,248 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M40,200 L28,188" stroke="#3E6844" stroke-width="1.4"/>
+  <path d="M28,188 C18,180 16,196 26,202 C34,206 36,196 28,190 Z" fill="#4E7A48" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M70,150 L86,140" stroke="#3E6844" stroke-width="1.4"/>
+  <path d="M86,140 C94,128 108,134 104,148 C98,156 88,152 86,144 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M48,108 L36,96" stroke="#3E6844" stroke-width="1.3"/>
+  <path d="M36,96 C26,88 24,102 34,108 C40,112 42,102 36,98 Z" fill="#5C8A4C" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="96" y="168" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">alternate</text>
+  <path d="M94,172 L78,158" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="96" y="190" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">plain green</text>
+  <text x="96" y="212" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">no prickles</text>
+  <text x="12" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Low, zigzag. Leaves only.</text>
+
+  <!-- silverleaf: upright, prickles, wavy silvery leaves -->
+  <path d="M268,108 L268,308" stroke="#8A8A78" stroke-width="4" stroke-linecap="round"/>
+  <path d="M268,140 L258,132 M268,150 L278,142 M268,176 L256,170 M268,196 L280,188 M268,230 L258,224 M268,256 L276,250 M268,280 L260,274" stroke="#6B3E12" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M258,132 L254,126 M278,142 L284,136 M256,170 L250,164 M280,188 L286,182 M258,224 L252,218" stroke="#2A2118" stroke-width="1.1" stroke-linecap="round"/>
+  <ellipse cx="258" cy="168" rx="16" ry="12" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="214" y="156" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <!-- wavy oblong leaf -->
+  <path d="M270,130 C286,112 304,122 320,114 C334,108 346,124 336,136 C324,146 310,136 296,146 C284,154 274,142 270,134 Z" fill="#C8C4B0" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M278,130 C296,124 314,132 332,126" fill="none" stroke="#8A8A78" stroke-width="0.8"/>
+  <path d="M300,118 L296,114 M312,120 L316,116 M304,140 L300,136 M318,136 L322,132" stroke="#5A5A4C" stroke-width="0.7"/>
+  <path d="M266,204 C250,188 232,200 216,192 C202,186 192,204 202,214 C214,224 228,214 242,224 C254,232 264,218 266,210 Z" fill="#B7B3A0" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M258,206 C240,200 222,208 208,202" fill="none" stroke="#8A8A78" stroke-width="0.8"/>
+  <text x="330" y="150" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">silvery</text>
+  <text x="330" y="168" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">wavy edge</text>
+  <text x="214" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Upright. Short prickles.</text>
+
+  <path d="M12,344 L52,344" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,339 L12,349 M52,339 L52,349" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="58" y="348" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">5 cm. Plants above, same scale.</text>
+
+  <!-- enlarged leaves -->
+  <text x="12" y="376" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF, ENLARGED</text>
+  <text x="214" y="376" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF, ENLARGED</text>
+
+  <path d="M96,396 L96,452" stroke="#3E6844" stroke-width="2"/>
+  <path d="M96,452 C86,434 66,426 56,448 C46,490 58,546 96,558 C134,546 146,490 136,448 C126,426 106,434 96,452 Z" fill="#4E7A48" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M82,448 C78,470 86,500 96,520" fill="none" stroke="#2A4A30" stroke-width="1.1"/>
+  <path d="M110,448 C116,472 112,502 100,522" fill="none" stroke="#2A4A30" stroke-width="1"/>
+  <path d="M96,440 L96,540" stroke="#2A4A30" stroke-width="1.2"/>
+  <path d="M78,500 C88,492 104,494 114,504" fill="none" stroke="#6E9A58" stroke-width="1.2" opacity="0.8"/>
+  <text x="12" y="578" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">simple. heart-shaped base.</text>
+  <text x="12" y="594" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Not silver. Edge mostly plain.</text>
+
+  <path d="M300,400 L300,424" stroke="#8A8A78" stroke-width="2"/>
+  <path d="M300,428 C288,436 276,430 270,448 C264,466 276,478 268,496 C262,514 274,528 270,544 C278,558 294,566 306,558 C318,550 312,534 324,518 C336,502 324,488 332,472 C340,456 328,444 320,434 C312,426 306,424 300,428 Z" fill="#C8C4B0" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M292,440 C286,470 288,510 296,546" fill="none" stroke="#6A6A5C" stroke-width="0.9"/>
+  <path d="M308,438 C316,468 314,512 306,548" fill="none" stroke="#6A6A5C" stroke-width="0.9"/>
+  <path d="M300,430 L300,552" stroke="#5A5A4C" stroke-width="1.1"/>
+  <!-- stellate hairs -->
+  <path d="M286,470 L286,462 M282,466 L290,466 M283,463 L289,469 M289,463 L283,469" stroke="#5A5A4C" stroke-width="0.7"/>
+  <path d="M310,490 L310,482 M306,486 L314,486 M307,483 L313,489 M313,483 L307,489" stroke="#5A5A4C" stroke-width="0.7"/>
+  <path d="M292,510 L292,502 M288,506 L296,506 M289,503 L295,509 M295,503 L289,509" stroke="#5A5A4C" stroke-width="0.7"/>
+  <path d="M316,530 L316,522 M312,526 L320,526 M313,523 L319,529 M319,523 L313,529" stroke="#5A5A4C" stroke-width="0.7"/>
+  <circle cx="360" cy="470" r="28" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M360,458 L360,446 M354,452 L366,452 M355,448 L365,456 M365,448 L355,456" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M348,478 L348,468 M343,473 L353,473 M344,470 L352,476 M352,470 L344,476" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M372,484 L372,474 M367,479 L377,479 M368,476 L376,482 M376,476 L368,482" stroke="#1A1A1A" stroke-width="0.9"/>
+  <text x="214" y="578" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">star hairs make it silver</text>
+  <text x="214" y="594" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Oblong. Wavy edge.</text>
+
+  <rect x="8" y="612" width="384" height="76" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <ellipse cx="36" cy="636" rx="24" ry="12" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="18" y="640" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TELL</text>
+  <text x="68" y="632" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Short prickles on a silvery stem.</text>
+  <text x="68" y="648" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Ground cherry is plain green,</text>
+  <text x="68" y="664" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">unarmed, and sprawling.</text>
+  <text x="68" y="680" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Leaf is not the food. Match flower and husk too.</text>
 </svg>

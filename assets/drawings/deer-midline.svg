@@ -1,21 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="320" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Shallow cut. Knife edge toward the hide. Do not stab.</text>
-  <rect x="24" y="44" width="352" height="22" rx="3" fill="#8A6A42" stroke="none"/>
-  <text x="36" y="60" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HIDE — outside. Edge points this way.</text>
-  <rect x="24" y="66" width="352" height="28" fill="#E7D3A8" stroke="none"/>
-  <text x="36" y="86" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">belly wall</text>
-  <path d="M70,150 L250,120 L278,136 L250,152 Z" fill="#D0D0D0"/>
-  <path d="M78,142 L248,122" stroke="#1B6B93" stroke-width="4"/>
-  <text x="300" y="108" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">edge UP</text>
-  <path d="M278,136 L318,156 L318,118 Z" fill="#5A5A5A"/>
-  <text x="324" y="142" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">handle</text>
-  <path d="M90,168 C120,148 150,148 176,170" stroke="#E2BB82" stroke-width="10"/>
-  <path d="M130,176 C160,156 188,158 210,178" stroke="#EED2A4" stroke-width="10"/>
-  <text x="40" y="206" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">two fingers push the guts down, away from the blade</text>
-  <rect x="40" y="216" width="200" height="16" rx="3" fill="#E7B4A8" stroke="none"/>
-  <path d="M36,250 L340,250" stroke="#1B6B93" stroke-width="3" stroke-dasharray="7 4"/>
-  <text x="36" y="272" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">breastbone</text>
-  <text x="250" y="272" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pelvis</text>
-  <text x="12" y="302" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Skin and belly wall only. Start where the breastbone ends.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="450" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Start at the breastbone. Do not stab.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Edge toward the hide. Two fingers hold the guts down.</text>
+
+  <!-- belly hide, close view. Head is left. -->
+  <path d="M24,70 C90,54 200,50 312,62 C364,70 386,100 378,146 C370,206 342,256 300,276 C236,304 130,300 72,272 C34,250 12,186 16,124 C18,92 20,78 24,70 Z" fill="#C4A574" stroke-width="2"/>
+  <path d="M64,112 C140,88 260,88 334,116 C302,156 236,174 156,170 C96,166 64,142 64,112 Z" fill="#F7F3EA" stroke="none"/>
+  <path d="M88,104 L84,96 M128,92 L124,84 M176,88 L172,80 M230,90 L226,82 M284,102 L280,94" stroke="#6B4A2E" stroke-width="1.2"/>
+
+  <!-- breastbone, where the cut starts -->
+  <path d="M46,100 C76,88 112,90 128,106 C110,116 74,116 48,108 Z" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.2"/>
+  <path d="M60,102 L70,102 M80,104 L90,104 M100,106 L110,106" stroke="#5C564C" stroke-width="1.1"/>
+
+  <!-- opened hide: pale seam in the middle, red muscle to each side -->
+  <path d="M136,118 C184,106 252,108 314,128 C252,120 184,118 136,128 Z" fill="#EFE4D2" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M134,114 C184,102 246,102 308,120" stroke="#A33B32" stroke-width="4"/>
+  <path d="M148,196 C198,210 258,210 322,194" stroke="#A33B32" stroke-width="4"/>
+
+  <!-- paunch, under the fingers. Dashed = do not cut. -->
+  <path d="M156,198 C206,184 272,186 330,206 C284,228 206,232 156,216 Z" fill="#C6A44A" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+  <g fill="#8C7330" stroke="none">
+    <circle cx="186" cy="206" r="1.4"/><circle cx="208" cy="200" r="1.4"/><circle cx="232" cy="208" r="1.4"/>
+    <circle cx="256" cy="202" r="1.4"/><circle cx="280" cy="210" r="1.4"/><circle cx="304" cy="204" r="1.4"/>
+    <circle cx="214" cy="216" r="1.4"/><circle cx="248" cy="218" r="1.4"/><circle cx="286" cy="216" r="1.4"/>
+  </g>
+  <path d="M176,202 L188,214 M188,202 L176,214" stroke="#C62828" stroke-width="2"/>
+
+  <!-- two fingers on the paunch, under the blade. Tips tuck just under the steel. -->
+  <path d="M198,214 C186,192 182,172 200,166 C218,160 230,176 224,200 C220,218 206,224 198,214 Z" fill="#E0B07A"/>
+  <path d="M234,212 C224,188 222,168 240,162 C258,156 270,174 262,198 C258,216 242,220 234,212 Z" fill="#E0B07A"/>
+  <path d="M196,174 Q204,168 212,176" stroke="#C48A62" stroke-width="1.1"/>
+  <path d="M234,170 Q244,164 254,172" stroke="#C48A62" stroke-width="1.1"/>
+  <path d="M198,196 Q208,202 218,194" stroke="#C48A62" stroke-width="1"/>
+  <path d="M236,194 Q246,200 256,192" stroke="#C48A62" stroke-width="1"/>
+
+  <!-- knife. Blade stays in the slit, above the fingers. Handle drops to the left. -->
+  <path d="M152,170 L112,262 L142,272 L176,178 Z" fill="#E4E0D8" stroke-width="1.2"/>
+  <path d="M112,262 L88,308 L128,320 L148,270 Z" fill="#6B4428"/>
+  <circle cx="102" cy="292" r="2.2" fill="#E7E0D4" stroke="none"/>
+  <circle cx="116" cy="300" r="2.2" fill="#E7E0D4" stroke="none"/>
+  <path d="M156,168 L196,142 L314,132 L326,148 L206,164 Z" fill="#E4E0D8" stroke-width="1.2"/>
+  <path d="M188,140 L320,128" stroke="#C62828" stroke-width="2.8"/>
+  <path d="M206,162 L326,148" stroke="#8A8680" stroke-width="1.5"/>
+  <path d="M248,136 L234,108" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M234,108 L228,120 M234,108 L244,116" stroke="#C62828" stroke-width="1.6"/>
+
+  <!-- palm on the wood handle only -->
+  <path d="M78,286 C66,306 74,336 104,346 C140,356 164,334 158,308 C154,290 136,280 112,284 C94,276 82,274 78,286 Z" fill="#E0B07A"/>
+  <path d="M96,314 Q114,324 134,312" stroke="#C48A62" stroke-width="1.1"/>
+  <path d="M92,330 Q110,338 132,328" stroke="#C48A62" stroke-width="1"/>
+
+  <!-- short slices toward the pelvis -->
+  <path d="M168,128 L300,118" stroke="#C62828" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <path d="M300,118 L290,112 M300,118 L292,126" stroke="#C62828" stroke-width="1.6"/>
+
+  <circle cx="118" cy="104" r="9" fill="#C62828" stroke-width="1"/>
+  <text x="118" y="108" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+
+  <text x="28" y="84" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">breastbone</text>
+  <text x="286" y="84" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">toward pelvis</text>
+  <text x="318" y="108" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">EDGE</text>
+  <text x="248" y="252" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">2 fingers</text>
+  <text x="28" y="214" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PAUNCH</text>
+  <text x="28" y="230" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">do not cut</text>
+  <text x="118" y="368" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not stab. Short slices.</text>
+
+  <text x="12" y="394" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">1  Open a nick where the breastbone ends.</text>
+  <text x="12" y="412" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">2  Slide the blade between two fingers.</text>
+  <text x="12" y="430" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Red edge faces the hide, not the paunch.</text>
+  <text x="12" y="448" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Pale seam in the middle. Muscle is to each side.</text>
 </svg>

@@ -1,22 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="340" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cord lock. Count the wraps. 1 and 2, then 3.</text>
-  <path d="M150,70 L376,70" stroke="#1B6B93" stroke-width="6"/>
-  <path d="M376,70 L362,62 M376,70 L362,78" stroke="#1B6B93" stroke-width="3"/>
-  <text x="330" y="58" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">anchor</text>
-  <ellipse cx="190" cy="70" rx="16" ry="22" stroke="#C62828" stroke-width="3"/>
-  <ellipse cx="232" cy="70" rx="16" ry="22" stroke="#C62828" stroke-width="3"/>
-  <ellipse cx="300" cy="70" rx="16" ry="22" stroke="#C45C26" stroke-width="3"/>
-  <text x="184" y="46" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">1</text>
-  <text x="226" y="46" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">2</text>
-  <text x="294" y="46" fill="#C45C26" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">3</text>
-  <path d="M300,92 L300,108 L320,108" stroke="#C45C26" stroke-width="3"/>
-  <text x="236" y="132" fill="#C45C26" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tuck the tag</text>
-  <path d="M190,92 C190,150 40,150 40,200 C40,246 110,250 150,220 C186,194 210,150 200,110" stroke="#1A1A1A" stroke-width="3"/>
-  <text x="52" y="196" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">NOOSE</text>
-  <text x="12" y="128" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1 and 2 face the noose</text>
-  <text x="12" y="268" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">Slide the hitch toward the anchor to shrink the noose.</text>
-  <text x="12" y="288" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">If the noose tries to open, the wraps jam.</text>
-  <text x="12" y="308" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">Wire: twist a small eye. Pass the standing wire through it.</text>
-  <text x="12" y="328" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not use a slip knot. It opens and lets go.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" aria-hidden="true">
+  <rect width="400" height="640" fill="#F4F1EA"/>
+  <text x="12" y="22" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Cord lock. Two wraps, then one tuck.</text>
+  <text x="12" y="40" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Wraps 1 and 2 face the noose. Wrap 3 faces the anchor.</text>
+
+  <!-- anchor tree -->
+  <path d="M352,78 L368,78 L374,168 L346,168 Z" fill="#6E5434" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M358,90 L358,160 M364,96 L364,150" fill="none" stroke="#4A3420" stroke-width="1.2"/>
+  <path d="M346,168 L374,168 L380,176 L340,176 Z" fill="#C4A574" stroke="#6E5434" stroke-width="1"/>
+  <text x="332" y="70" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ANCHOR</text>
+
+  <!-- tag first, so wrap 3 crosses over it -->
+  <path d="M220,160 L308,176" fill="none" stroke="#8A4A28" stroke-width="6" stroke-linecap="round"/>
+  <path d="M292,174 L312,178" fill="none" stroke="#C62828" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- rope under-passes of the three wraps (behind the standing line) -->
+  <path d="M118,148 C118,176 148,176 148,148" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M168,148 C168,176 198,176 198,148" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M228,148 C228,178 262,178 262,148" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- standing line, paints over the backs of the wraps -->
+  <path d="M100,148 L340,148" fill="none" stroke="#5C3A1E" stroke-width="9" stroke-linecap="round"/>
+  <path d="M110,145 L330,145" fill="none" stroke="#C4A574" stroke-width="1.6"/>
+  <path d="M140,148 L150,144 M170,148 L180,144 M200,148 L210,144 M250,148 L260,144 M290,148 L300,144" fill="none" stroke="#3A2414" stroke-width="1.2"/>
+  <!-- tie onto the tree -->
+  <path d="M336,148 C348,148 356,140 356,128 C356,116 348,112 340,118" fill="none" stroke="#5C3A1E" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- fronts of the wraps, over the standing line -->
+  <path d="M118,148 C118,120 148,120 148,148" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M122,136 C130,128 140,128 146,136" fill="none" stroke="#C4A574" stroke-width="1.5"/>
+  <path d="M168,148 C168,120 198,120 198,148" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M172,136 C180,128 190,128 196,136" fill="none" stroke="#C4A574" stroke-width="1.5"/>
+  <path d="M228,148 C228,116 262,116 262,148" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M234,132 C244,122 252,122 258,132" fill="none" stroke="#C4A574" stroke-width="1.5"/>
+
+  <!-- noose, continuous with the standing line at the left of wrap 1 -->
+  <path d="M100,148 C70,148 28,176 28,236 C28,304 78,328 140,312 C186,300 176,210 156,176" fill="none" stroke="#5C3A1E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M90,152 C64,156 36,184 36,236 C36,290 74,312 124,302" fill="none" stroke="#C4A574" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- return of the noose into wrap 1: the working end -->
+  <path d="M156,176 C150,164 140,168 133,160" fill="none" stroke="#5C3A1E" stroke-width="7" stroke-linecap="round"/>
+
+  <text x="48" y="250" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">NOOSE</text>
+
+  <!-- numbers -->
+  <circle cx="133" cy="104" r="10" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="128" y="108" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1</text>
+  <circle cx="183" cy="104" r="10" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="178" y="108" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2</text>
+  <circle cx="245" cy="100" r="10" fill="#F4F1EA" stroke="#C45C26" stroke-width="1.6"/>
+  <text x="240" y="104" fill="#C45C26" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">3</text>
+
+  <path d="M118,88 L208,88" fill="none" stroke="#C62828" stroke-width="1.4"/>
+  <path d="M118,84 L118,92 M208,84 L208,92" fill="none" stroke="#C62828" stroke-width="1.4"/>
+  <text x="112" y="80" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">face the noose</text>
+
+  <text x="268" y="112" fill="#C45C26" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">faces</text>
+  <text x="268" y="126" fill="#C45C26" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">anchor</text>
+
+  <text x="268" y="196" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TAG</text>
+  <text x="248" y="212" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">tucked under 3</text>
+  <path d="M262,188 L292,178" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- slide direction, clear of the noose -->
+  <path d="M318,230 L236,230" fill="none" stroke="#2E6F40" stroke-width="3"/>
+  <path d="M236,230 L248,222 L248,238 Z" fill="#2E6F40"/>
+  <text x="220" y="252" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">slide this way</text>
+  <text x="220" y="268" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">away from the anchor</text>
+  <text x="220" y="284" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">noose shrinks</text>
+
+  <path d="M230,310 L290,310" fill="none" stroke="#C62828" stroke-width="2.4"/>
+  <path d="M290,310 L278,302 L278,318 Z" fill="#C62828"/>
+  <path d="M298,302 L312,316 M312,302 L298,316" fill="none" stroke="#C62828" stroke-width="2.4"/>
+  <text x="168" y="336" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull to open it — the wraps jam</text>
+
+  <!-- open vs shut -->
+  <text x="12" y="364" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Hitch moves away from the anchor. Loop only shrinks.</text>
+
+  <rect x="10" y="374" width="178" height="100" rx="4" fill="#E6E0D4" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="18" y="392" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">OPEN</text>
+  <ellipse cx="58" cy="430" rx="26" ry="22" fill="none" stroke="#5C3A1E" stroke-width="4"/>
+  <circle cx="86" cy="418" r="5" fill="#E6E0D4" stroke="#5C3A1E" stroke-width="2.5"/>
+  <path d="M91,418 L158,418" fill="none" stroke="#5C3A1E" stroke-width="3"/>
+  <path d="M158,406 L158,452" fill="none" stroke="#6E5434" stroke-width="5"/>
+  <text x="96" y="408" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">short to anchor</text>
+  <text x="18" y="464" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">big noose</text>
+
+  <path d="M196,424 L222,424" fill="none" stroke="#2E6F40" stroke-width="3"/>
+  <path d="M222,424 L212,416 L212,432 Z" fill="#2E6F40"/>
+
+  <rect x="230" y="374" width="160" height="100" rx="4" fill="#E6E0D4" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="238" y="392" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">SHUT</text>
+  <ellipse cx="268" cy="434" rx="12" ry="11" fill="none" stroke="#5C3A1E" stroke-width="4"/>
+  <circle cx="282" cy="424" r="5" fill="#E6E0D4" stroke="#5C3A1E" stroke-width="2.5"/>
+  <path d="M287,424 L360,412" fill="none" stroke="#5C3A1E" stroke-width="3"/>
+  <path d="M364,400 L364,452" fill="none" stroke="#6E5434" stroke-width="5"/>
+  <text x="292" y="408" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">longer standing</text>
+  <text x="238" y="464" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">smaller noose</text>
+
+  <!-- how to count, three panes -->
+  <text x="12" y="496" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Tie it in this order.</text>
+
+  <rect x="10" y="506" width="122" height="78" rx="3" fill="#F4F1EA" stroke="#C62828" stroke-width="1.4"/>
+  <text x="18" y="524" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1 then 2</text>
+  <path d="M28,548 L108,548" fill="none" stroke="#5C3A1E" stroke-width="4"/>
+  <ellipse cx="48" cy="548" rx="8" ry="12" fill="none" stroke="#C62828" stroke-width="2.4"/>
+  <ellipse cx="70" cy="548" rx="8" ry="12" fill="none" stroke="#C62828" stroke-width="2.4"/>
+  <text x="18" y="574" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">both face noose</text>
+
+  <rect x="140" y="506" width="118" height="78" rx="3" fill="#F4F1EA" stroke="#C45C26" stroke-width="1.4"/>
+  <text x="148" y="524" fill="#C45C26" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">then 3</text>
+  <path d="M154,548 L244,548" fill="none" stroke="#5C3A1E" stroke-width="4"/>
+  <ellipse cx="210" cy="548" rx="8" ry="12" fill="none" stroke="#C45C26" stroke-width="2.4"/>
+  <text x="148" y="574" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">faces the anchor</text>
+
+  <rect x="266" y="506" width="124" height="78" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="274" y="524" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tuck the tag</text>
+  <path d="M280,548 L376,548" fill="none" stroke="#5C3A1E" stroke-width="4"/>
+  <ellipse cx="330" cy="548" rx="8" ry="12" fill="none" stroke="#C45C26" stroke-width="2.4"/>
+  <path d="M324,556 L360,564" fill="none" stroke="#C62828" stroke-width="3" stroke-linecap="round"/>
+  <text x="274" y="574" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">under wrap 3</text>
+
+  <text x="12" y="608" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Jam holds a caught animal. The hitch does not slide back.</text>
+  <text x="12" y="628" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Not a slip knot. A slip knot opens and lets go.</text>
 </svg>

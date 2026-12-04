@@ -1,33 +1,147 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="360" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Leaf and stem. No licorice smell means stop.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FENNEL</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">POISON HEMLOCK</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF — thread-like</text>
-  <path d="M40,130 L120,100" stroke="#3E6B32" stroke-width="2"/>
-  <path d="M70,122 L52,100 M70,122 L48,112 M70,122 L50,128 M70,122 L56,140 M100,110 L88,92 M100,110 L92,84 M100,110 L110,88 M100,110 L118,96" stroke="#3E6B32" stroke-width="1.3"/>
-  <text x="16" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Hair-fine leaflets, like dill.</text>
-  <text x="16" y="182" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Crushed leaf smells of licorice.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAF — fern, broader pieces</text>
-  <path d="M230,140 L340,100" stroke="#2F6B3A" stroke-width="2"/>
-  <path d="M260,128 L246,108 L258,112 L248,96 M290,116 L278,96 L292,102 L280,84 M320,108 L308,90 L324,96" fill="#3E6B32" stroke="#1A1A1A" stroke-width="1.2"/>
-  <text x="210" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Triangle leaf, fern-like, hairless.</text>
-  <text x="210" y="182" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Musty smell. Not licorice.</text>
-  <text x="16" y="208" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM — green, no purple spots</text>
-  <path d="M70,224 L70,300" stroke="#6E8F45" stroke-width="14"/>
-  <ellipse cx="70" cy="224" rx="10" ry="5" fill="#8FB56A"/>
-  <text x="16" y="324" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Smooth green. Crush it: licorice.</text>
-  <text x="16" y="338" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">If the smell is weak, do not eat it.</text>
-  <text x="210" y="208" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM — hollow, purple spots</text>
-  <path d="M300,224 L300,300" stroke="#6E8F45" stroke-width="16"/>
-  <ellipse cx="300" cy="224" rx="12" ry="6" fill="#F4F1EA"/>
-  <ellipse cx="300" cy="224" rx="6" ry="3" fill="#6E8F45"/>
-  <g fill="#7A4E9A" stroke="none">
-    <ellipse cx="292" cy="248" rx="5" ry="3"/><ellipse cx="308" cy="266" rx="4" ry="2.6"/>
-    <ellipse cx="294" cy="284" rx="5" ry="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 780" aria-hidden="true">
+  <rect width="400" height="780" fill="#F4F1EA"/>
+  <text x="12" y="16" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Threads and licorice. Purple spots: stop.</text>
+  <rect x="8" y="22" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,32 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="36" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">FENNEL</text>
+  <rect x="206" y="22" width="186" height="20" fill="#C62828"/>
+  <path d="M214,28 l10,10 M224,28 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="236" y="36" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">POISON HEMLOCK</text>
+
+  <text x="12" y="58" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LEAVES, ONE SCALE</text>
+
+  <!-- fennel: thread-like segments, under 0.5 mm wide. 18 px/cm -->
+  <path d="M46,250 L78,86" fill="none" stroke="#2E6F40" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke="#2E6F40" stroke-width="1" stroke-linecap="round">
+    <path d="M52,230 L30,216"/>
+    <path d="M40,224 L32,214"/>
+    <path d="M38,220 L30,228"/>
+    <path d="M56,214 L26,204"/>
+    <path d="M40,210 L32,200"/>
+    <path d="M38,206 L28,214"/>
+    <path d="M58,198 L24,186"/>
+    <path d="M40,192 L30,182"/>
+    <path d="M38,190 L30,198"/>
+    <path d="M60,182 L28,168"/>
+    <path d="M42,176 L34,166"/>
+    <path d="M40,174 L32,182"/>
+    <path d="M62,166 L32,150"/>
+    <path d="M46,158 L38,148"/>
+    <path d="M44,156 L36,164"/>
+    <path d="M64,150 L36,134"/>
+    <path d="M48,142 L42,132"/>
+    <path d="M66,134 L42,118"/>
+    <path d="M52,126 L46,116"/>
+    <path d="M68,118 L48,104"/>
+    <path d="M70,104 L56,92"/>
+    <path d="M54,222 L76,210"/>
+    <path d="M66,216 L74,206"/>
+    <path d="M58,206 L82,196"/>
+    <path d="M72,200 L80,190"/>
+    <path d="M60,190 L86,178"/>
+    <path d="M74,184 L84,174"/>
+    <path d="M62,174 L88,162"/>
+    <path d="M76,168 L86,158"/>
+    <path d="M64,158 L90,146"/>
+    <path d="M78,152 L88,142"/>
+    <path d="M66,142 L88,130"/>
+    <path d="M68,126 L84,116"/>
+    <path d="M70,110 L80,100"/>
   </g>
-  <text x="210" y="324" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Hairless. Purple blotches. Hollow.</text>
-  <text x="210" y="338" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Every part is deadly.</text>
+  <text x="100" y="120" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">thread-like</text>
+  <text x="100" y="136" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">like dill</text>
+  <text x="100" y="158" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">crush: licorice</text>
+  <text x="100" y="174" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">weak smell: stop</text>
+
+  <!-- hemlock: triangular fern leaf. Flat oval leaflets with teeth. Veins to the tips. -->
+  <path d="M248,252 L278,108" fill="none" stroke="#2A4A30" stroke-width="2" stroke-linecap="round"/>
+  <path d="M251,236 L246,228 M257,210 L238,196 M263,178 L248,164 M271,140 L274,122" fill="none" stroke="#2A4A30" stroke-width="1.2"/>
+  <path d="M252,232 L278,224 M257,206 L284,192 M264,174 L286,160" fill="none" stroke="#2A4A30" stroke-width="1.2"/>
+  <!-- serrate leaflets. Teeth are large enough to see. Veins run to a tooth tip. -->
+  <path d="M246,228 L230,216 L222,206 L230,218 L214,212 L204,204 L214,218 L198,224 L210,232 L202,240 L216,234 L226,240 L218,248 L232,236 L246,232 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M238,196 L226,186 L218,178 L226,188 L214,184 L208,176 L216,190 L204,196 L214,202 L208,210 L220,202 L238,200 Z" fill="#4E7A48" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M248,164 L238,156 L232,148 L238,158 L230,154 L226,146 L232,160 L222,166 L230,170 L226,176 L236,168 L248,168 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M278,224 L294,212 L302,202 L294,214 L310,208 L320,200 L310,214 L326,220 L314,228 L322,236 L308,230 L298,236 L306,244 L292,232 L278,228 Z" fill="#4E7A48" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M284,192 L296,182 L304,174 L296,184 L308,180 L314,172 L306,186 L318,192 L308,198 L314,206 L302,198 L284,196 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M286,160 L296,152 L302,144 L296,154 L304,150 L308,142 L302,156 L312,162 L304,166 L308,172 L298,164 L286,164 Z" fill="#4E7A48" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M274,122 L270,112 L276,104 L282,112 L288,106 L284,116 L280,124 L274,122 Z" fill="#5C8A4C" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M244,228 L210,222 M236,196 L214,194 M246,164 L230,164 M280,224 L314,220 M286,192 L308,190 M288,160 L304,160 M276,120 L280,108" fill="none" stroke="#1E4A30" stroke-width="0.7"/>
+  <path d="M220,218 L214,206 M306,214 L314,202" fill="none" stroke="#1E4A30" stroke-width="0.6"/>
+  <text x="318" y="86" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">fern-like</text>
+  <text x="248" y="274" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">flat teeth. hairless</text>
+  <text x="248" y="290" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">crush: musty</text>
+
+  <path d="M12,312 L102,312" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,307 L12,317 M102,307 L102,317" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="110" y="316" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">5 cm. Leaves above, same scale.</text>
+
+  <!-- stems -->
+  <text x="12" y="348" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM CUT, ENLARGED</text>
+  <text x="214" y="348" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">STEM CUT, ENLARGED</text>
+
+  <!-- fennel stem: striped, no spots, solid pith -->
+  <path d="M78,368 L78,468" stroke="#3E6844" stroke-width="16" stroke-linecap="round"/>
+  <path d="M74,372 L74,464" stroke="#C6B45A" stroke-width="1.4"/>
+  <path d="M82,372 L82,464" stroke="#1E4A30" stroke-width="1.6"/>
+  <ellipse cx="78" cy="492" rx="28" ry="16" fill="#E4D8C0" stroke="#1A1A1A" stroke-width="1.3"/>
+  <ellipse cx="78" cy="492" rx="22" ry="11" fill="#F4EBD8" stroke="#8A7A60" stroke-width="0.7"/>
+  <path d="M64,488 L92,488 M68,496 L88,496" stroke="#C8B898" stroke-width="0.7"/>
+  <text x="114" y="400" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">smooth. green</text>
+  <text x="114" y="418" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">no purple spots</text>
+  <text x="114" y="444" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">solid white pith</text>
+  <text x="12" y="530" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">hairless. striped</text>
+
+  <!-- hemlock stem: grooves, purple blotches, hollow -->
+  <path d="M278,368 L278,468" stroke="#3E6844" stroke-width="16" stroke-linecap="round"/>
+  <path d="M272,372 L272,464" stroke="#1E4A30" stroke-width="1.3"/>
+  <path d="M278,372 L278,464" stroke="#1E4A30" stroke-width="1.1"/>
+  <path d="M284,372 L284,464" stroke="#1E4A30" stroke-width="1.3"/>
+  <!-- purple blotches: dark fill, black outline, word PURPLE -->
+  <path d="M272,392 C276,386 286,388 288,396 C284,404 274,402 272,396 Z" fill="#3A1830" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M274,424 C280,416 290,420 288,430 C282,438 272,434 274,426 Z" fill="#3A1830" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M270,448 C276,442 284,446 282,454 C276,460 268,456 270,450 Z" fill="#3A1830" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="280" cy="400" rx="22" ry="16" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="304" y="386" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="304" y="404" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">PURPLE</text>
+  <ellipse cx="278" cy="492" rx="28" ry="16" fill="#3E6844" stroke="#1A1A1A" stroke-width="1.3"/>
+  <ellipse cx="278" cy="492" rx="14" ry="7" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="304" y="444" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hollow</text>
+  <text x="304" y="462" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">hairless</text>
+  <text x="248" y="530" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">empty center</text>
+
+  <!-- small flower cue for step 5. Not the leaf scale. -->
+  <text x="12" y="562" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWERS, NOT TO SCALE</text>
+  <path d="M70,590 L70,610" stroke="#2E6F40" stroke-width="1.4"/>
+  <path d="M70,610 L48,628 M70,610 L62,634 M70,610 L78,634 M70,610 L92,628 M70,610 L40,616 M70,610 L100,616" fill="none" stroke="#2E6F40" stroke-width="1"/>
+  <g fill="#E2B43A" stroke="#1A1A1A" stroke-width="0.6">
+    <circle cx="48" cy="628" r="3.2"/>
+    <circle cx="62" cy="634" r="3"/>
+    <circle cx="78" cy="634" r="3"/>
+    <circle cx="92" cy="628" r="3.2"/>
+    <circle cx="40" cy="616" r="2.6"/>
+    <circle cx="100" cy="616" r="2.6"/>
+    <circle cx="70" cy="622" r="3"/>
+  </g>
+  <text x="12" y="658" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">flowers yellow</text>
+
+  <path d="M278,590 L278,610" stroke="#2A4A30" stroke-width="1.4"/>
+  <path d="M278,610 L256,628 M278,610 L270,634 M278,610 L286,634 M278,610 L300,628 M278,610 L248,616 M278,610 L308,616" fill="none" stroke="#2A4A30" stroke-width="1"/>
+  <g fill="#F7F4EC" stroke="#1A1A1A" stroke-width="0.7">
+    <circle cx="256" cy="628" r="3.2"/>
+    <circle cx="270" cy="634" r="3"/>
+    <circle cx="286" cy="634" r="3"/>
+    <circle cx="300" cy="628" r="3.2"/>
+    <circle cx="248" cy="616" r="2.6"/>
+    <circle cx="308" cy="616" r="2.6"/>
+    <circle cx="278" cy="622" r="3"/>
+  </g>
+  <text x="214" y="658" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">flowers white</text>
+  <text x="214" y="674" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11">white is not fennel</text>
+
+  <rect x="8" y="692" width="384" height="76" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <ellipse cx="40" cy="730" rx="24" ry="13" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <text x="24" y="734" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="72" y="716" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Purple blotches on a hollow stem.</text>
+  <text x="72" y="734" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">No strong licorice smell means stop.</text>
+  <text x="72" y="752" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Yellow flowers too. If unsure, do not eat.</text>
 </svg>

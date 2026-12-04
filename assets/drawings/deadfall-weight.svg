@@ -1,10 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Log or flat rock heavy enough to kill at once.</text>
-  <path d="M50,80 L220,60 L340,150 L300,170 L80,150 Z" fill="#8A6A42"/>
-  <path d="M16,190 L380,190" stroke="#8A6A42" stroke-width="3"/>
-  <path d="M70,180 L48,220" stroke="#EED2A4" stroke-width="8"/>
-  <path d="M300,176 L330,220" stroke="#EED2A4" stroke-width="8"/>
-  <text x="16" y="236" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Fit the sticks first. Keep your hands out from under it.</text>
-  <text x="16" y="260" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">A nudge on the bait must drop the weight.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1160" aria-hidden="true">
+<rect width="400" height="1160" fill="#F4F1EA" stroke="none"/>
+<text x="12" y="26" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Weight goes on last.</text>
+<text x="12" y="48" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Heavy enough to kill at once.</text>
+<rect x="12" y="62" width="184" height="248" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+<rect x="204" y="62" width="184" height="248" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+<path d="M24,82 L31,90 L44,74" fill="none" stroke="#2E6F40" stroke-width="3" stroke-linecap="round"/>
+<text x="50" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">LOG</text>
+<path d="M216,82 L223,90 L236,74" fill="none" stroke="#2E6F40" stroke-width="3" stroke-linecap="round"/>
+<text x="242" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">FLAT ROCK</text>
+<line x1="28" y1="250" x2="176" y2="250" stroke="#5C4030" stroke-width="2"/>
+<path d="M36,200 L74,182 L84,200 L46,220 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M62,178 L96,158 L164,228 L176,250 L84,250 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="1.6"/>
+<ellipse cx="80" cy="196" rx="15" ry="11" fill="#A67C4E" stroke="#1A1A1A" stroke-width="1.1"/>
+<ellipse cx="80" cy="196" rx="8" ry="5" fill="none" stroke="#5C3A1E" stroke-width="0.9"/>
+<ellipse cx="80" cy="196" rx="3" ry="2" fill="none" stroke="#5C3A1E" stroke-width="0.8"/>
+<path d="M104,172 Q128,200 158,236" fill="none" stroke="#5C3A1E" stroke-width="1"/>
+<text x="28" y="274" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">low end on the ground</text>
+<text x="28" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">high end on the tip</text>
+<line x1="220" y1="250" x2="372" y2="250" stroke="#5C4030" stroke-width="2"/>
+<path d="M328,196 L358,184 L368,202 L338,214 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M248,176 L272,164 L340,156 L358,198 L312,250 L248,250 Z" fill="#8A8678" stroke="#1A1A1A" stroke-width="1.6"/>
+<path d="M248,176 L248,250 L270,250 L270,188 Z" fill="#6E6A60" stroke="#1A1A1A" stroke-width="1"/>
+<path d="M286,176 L332,190" fill="none" stroke="#4E4C46" stroke-width="1.1"/>
+<path d="M244,180 L244,250" fill="none" stroke="#2E6F40" stroke-width="2.5"/>
+<text x="220" y="274" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">square edge on the ground</text>
+<text x="220" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">it hinges, it does not roll</text>
+<rect x="12" y="322" width="376" height="118" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="78" cy="380" r="36" fill="#8A8678" stroke="#1A1A1A" stroke-width="1.6"/>
+<path d="M58,366 Q78,352 98,366" fill="none" stroke="#4E4C46" stroke-width="1.2"/>
+<path d="M54,386 Q78,372 104,390" fill="none" stroke="#4E4C46" stroke-width="1"/>
+<path d="M40,348 A46 46 0 0 1 116,348" fill="none" stroke="#C62828" stroke-width="1.6"/>
+<path d="M108,340 L118,348 L106,354" fill="none" stroke="#C62828" stroke-width="1.6"/>
+<line x1="48" y1="424" x2="128" y2="424" stroke="#5C4030" stroke-width="2"/>
+<path d="M68,370 L88,390 M88,370 L68,390" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<text x="150" y="366" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">ROUND ROCK</text>
+<text x="150" y="388" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">It rolls off the stick.</text>
+<text x="150" y="410" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Do not use it as the weight.</text>
+<line x1="12" y1="456" x2="388" y2="456" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="480" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Hands stay outside the fall.</text>
+<text x="12" y="500" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Grip the ends. Never the space under it.</text>
+<line x1="16" y1="700" x2="384" y2="700" stroke="#5C4030" stroke-width="2.4"/>
+<path d="M28,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M56,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M84,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M112,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M140,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M168,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M196,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M224,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M252,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M280,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M308,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M336,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M364,700 l-3,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M78,548 L132,524 L318,676 L352,700 L292,700 L108,612 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="1.8"/>
+<ellipse cx="104" cy="568" rx="22" ry="16" fill="#A67C4E" stroke="#1A1A1A" stroke-width="1.2"/>
+<ellipse cx="104" cy="568" rx="12" ry="8" fill="none" stroke="#5C3A1E" stroke-width="1"/>
+<ellipse cx="104" cy="568" rx="5" ry="3" fill="none" stroke="#5C3A1E" stroke-width="0.8"/>
+<path d="M140,548 Q200,590 300,680" fill="none" stroke="#5C3A1E" stroke-width="1.1"/>
+<path d="M292,700 L318,676 L352,700 Z" fill="#6B4423" stroke="#1A1A1A" stroke-width="1.1"/>
+<path d="M189,639 L211,661 M211,639 L189,661" fill="none" stroke="#C62828" stroke-width="2.4"/>
+<text x="168" y="684" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">under it</text>
+<rect x="20" y="532" width="11" height="32" rx="5" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.2"/>
+<rect x="32" y="524" width="11" height="40" rx="5" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.2"/>
+<rect x="44" y="530" width="11" height="34" rx="5" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M18,558 C8,566 6,584 14,596 C24,606 40,598 42,584 L36,564 Z" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M22,588 C18,608 28,624 46,622 C56,616 52,598 44,588 Z" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.3"/>
+<text x="16" y="516" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hand</text>
+<rect x="358" y="656" width="10" height="26" rx="4" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.1"/>
+<rect x="368" y="650" width="10" height="32" rx="4" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.1"/>
+<rect x="378" y="656" width="10" height="26" rx="4" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.1"/>
+<path d="M356,684 C350,700 360,716 380,714 C392,708 388,690 378,680 Z" fill="#E0B090" stroke="#1A1A1A" stroke-width="1.2"/>
+<text x="358" y="644" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hand</text>
+<line x1="12" y1="728" x2="388" y2="728" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="752" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Fit the sticks before the weight.</text>
+<rect x="12" y="766" width="168" height="130" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+<rect x="220" y="766" width="168" height="130" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+<line x1="28" y1="868" x2="164" y2="868" stroke="#5C4030" stroke-width="1.6"/>
+<path d="M70,792 L86,808 L86,868 L70,868 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M40,850 L150,800" fill="none" stroke="#C9956A" stroke-width="8" stroke-linecap="square"/>
+<path d="M40,850 L150,800" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M36,858 L120,858" fill="none" stroke="#C9956A" stroke-width="7"/>
+<path d="M36,858 L120,858" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<path d="M28,782 L35,790 L48,774" fill="none" stroke="#2E6F40" stroke-width="3" stroke-linecap="round"/>
+<text x="52" y="790" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1 sticks</text>
+<text x="28" y="882" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="500">They hold with no weight.</text>
+<path d="M186,830 L210,830" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+<path d="M202,822 L214,830 L202,838" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+<line x1="236" y1="868" x2="372" y2="868" stroke="#5C4030" stroke-width="1.6"/>
+<path d="M278,812 L294,826 L294,868 L278,868 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M248,856 L340,812" fill="none" stroke="#C9956A" stroke-width="7"/>
+<path d="M248,856 L340,812" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<path d="M244,862 L320,862" fill="none" stroke="#C9956A" stroke-width="6"/>
+<path d="M244,862 L320,862" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<path d="M300,800 L360,786 L372,868 L292,868 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="1.2"/>
+<text x="236" y="790" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2 then the log</text>
+<text x="236" y="882" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">After the sticks hold.</text>
+<line x1="12" y1="912" x2="388" y2="912" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="936" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">A nudge on the bait must drop it.</text>
+<path d="M28,980 L120,972 L148,988 L120,1004 L28,996 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.4"/>
+<ellipse cx="142" cy="988" rx="8" ry="6" fill="#8B3A3A" stroke="#1A1A1A" stroke-width="1"/>
+<path d="M160,960 L148,984" fill="none" stroke="#C62828" stroke-width="1.8"/>
+<path d="M154,978 L146,990 L162,986" fill="none" stroke="#C62828" stroke-width="1.6"/>
+<text x="28" y="1032" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">nudge the point</text>
+<path d="M250,960 L250,1020" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+<path d="M240,1008 L250,1022 L260,1008" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+<text x="268" y="990" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">weight drops</text>
+<text x="12" y="1064" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">If it will not drop, the trigger is hung.</text>
+<text x="12" y="1086" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Reset it. Do not add weight to a stuck set.</text>
+<text x="12" y="1114" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">If your hands cannot stay out, stop.</text>
+<text x="12" y="1136" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Prop the log until the sticks hold alone.</text>
 </svg>

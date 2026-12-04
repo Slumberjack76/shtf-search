@@ -1,25 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cut skin only. Do not cut into the meat.</text>
-  <!-- rabbit case skin -->
-  <text x="16" y="48" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">RABBIT</text>
-  <ellipse cx="110" cy="120" rx="78" ry="32" fill="#C4A574"/>
-  <circle cx="36" cy="112" r="14" fill="#EED2A4"/>
-  <path d="M70,108 L150,108" stroke="#1B6B93" stroke-width="3"/>
-  <path d="M70,108 L58,96 M70,108 L58,120" stroke="#1B6B93" stroke-width="2"/>
-  <path d="M150,108 L162,96 M150,108 L162,120" stroke="#1B6B93" stroke-width="2"/>
-  <text x="48" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">slit across the back</text>
-  <text x="48" y="184" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">pull hide both ways</text>
-  <!-- squirrel tail -->
-  <text x="220" y="48" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">SQUIRREL</text>
-  <path d="M250,200 L310,150" stroke="#8A6A42" stroke-width="8"/>
-  <path d="M310,150 L360,120" stroke="#5A5A5A" stroke-width="6"/>
-  <path d="M300,168 L250,210" stroke="#C4A574" stroke-width="10"/>
-  <path d="M250,200 L230,240" stroke="#1A1A1A" stroke-width="6"/>
-  <rect x="214" y="236" width="36" height="14" rx="3" fill="#5A5A5A" stroke="none"/>
-  <text x="214" y="268" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">foot on the tail skin</text>
-  <path d="M268,150 L268,110" stroke="#1B6B93" stroke-width="3"/>
-  <path d="M268,110 L260,122 M268,110 L276,122" stroke="#1B6B93" stroke-width="3"/>
-  <text x="220" y="100" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull the hind legs up</text>
-  <text x="16" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">Then cut off the head and the feet. They do not go in the pot.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="620" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Two skins. Cut the hide only.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Rabbit pulls both ways. Squirrel: foot on the tail, pull up.</text>
+
+  <!-- RABBIT dorsal, small -->
+  <text x="16" y="64" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">RABBIT</text>
+  <path d="M48,120 C40,88 52,62 68,60 C84,60 86,92 76,120 Z" fill="#C4A574" stroke-width="1.4"/>
+  <path d="M56,112 C54,90 62,74 72,76 C78,86 74,108 66,114 Z" fill="#E8B4A8" stroke="none"/>
+  <path d="M36,140 C30,128 38,116 52,116 C64,120 66,136 56,146 C46,152 36,148 36,140 Z" fill="#C4A574" stroke-width="1.3"/>
+  <ellipse cx="48" cy="132" rx="3" ry="2.4" fill="#1A1A1A" stroke="none"/>
+  <path d="M70,130 C110,112 180,110 230,124 C250,132 258,150 248,164 C220,180 140,182 96,170 C74,162 64,146 70,130 Z" fill="#C4A574" stroke-width="1.5"/>
+  <path d="M230,148 C248,140 268,150 262,164 C248,170 232,162 230,152 Z" fill="#F7F3EA" stroke-width="1.2"/>
+  <path d="M200,156 C220,170 236,196 228,206 L206,198 C210,184 200,168 192,160 Z" fill="#A67C52" stroke-width="1.2"/>
+  <!-- exposed back -->
+  <path d="M128,136 C146,128 174,130 182,144 C186,156 170,168 148,166 C132,162 122,148 128,136 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.2"/>
+  <path d="M154,132 L154,170" stroke="#C62828" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M118,142 C112,152 114,162 124,160 C120,150 118,144 118,142 Z" fill="#F0E2CC" stroke="#5C4030" stroke-width="1"/>
+  <path d="M186,140 C196,146 196,160 184,164 C190,154 188,144 186,140 Z" fill="#F0E2CC" stroke="#5C4030" stroke-width="1"/>
+  <path d="M96,148 L120,148" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M96,148 L106,142 M96,148 L106,154" stroke="#1B6B93" stroke-width="1.6"/>
+  <path d="M210,140 L186,148" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M210,140 L200,134 M210,140 L200,146" stroke="#1B6B93" stroke-width="1.6"/>
+  <text x="16" y="198" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">to the head</text>
+  <text x="248" y="128" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">and the tail</text>
+  <text x="124" y="86" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">skin only</text>
+
+  <!-- SQUIRREL: one animal. Tail pinned, hind legs up, head still furred. -->
+  <text x="248" y="214" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">SQUIRREL</text>
+  <path d="M12,392 L156,392" stroke="#C4B49A" stroke-width="1.6"/>
+  <path d="M8,374 C18,346 32,338 46,348 C40,332 56,326 68,340 C70,324 86,322 92,340 C104,328 118,342 108,364 C100,384 62,390 28,382 C14,378 8,376 8,374 Z" fill="#8A8680" stroke-width="1.3"/>
+  <path d="M22,368 C34,352 52,350 62,360 C60,348 74,346 80,360 C72,374 42,378 26,370 Z" fill="#B7B2A8" stroke="none"/>
+  <g fill="none" stroke="#2C2C2C" stroke-width="1.05">
+    <path d="M18,360 L10,348 M32,352 L26,338 M48,348 L46,334 M66,346 L68,332 M84,350 L92,338"/>
+    <path d="M24,378 L16,388 M46,380 L42,390 M70,376 L76,388"/>
+  </g>
+  <path d="M58,392 L118,392 L118,380 L62,380 Z" fill="#1A1A1A"/>
+  <path d="M70,380 L70,342 C70,328 84,318 98,318 C112,318 118,330 116,344 L114,380 Z" fill="#3A342C" stroke-width="1.3"/>
+  <path d="M78,336 L80,368" stroke="#5C5148" stroke-width="1.3"/>
+  <path d="M76,348 L96,352 M74,360 L96,364" stroke="#C4B49A" stroke-width="1.2"/>
+  <path d="M86,380 L96,370 L110,374 L112,380 Z" fill="#8A8680" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M78,366 L92,380" stroke="#C62828" stroke-width="2" stroke-dasharray="3 2"/>
+  <path d="M112,376 C128,360 130,332 122,308" fill="none" stroke="#F0E2CC" stroke-width="8"/>
+  <path d="M112,376 C128,360 130,332 122,308" fill="none" stroke="#8A8680" stroke-width="3.2"/>
+  <path d="M108,318 C100,334 106,358 124,368 C146,378 166,366 168,346 C170,326 156,308 138,304 C122,302 112,308 108,318 Z" fill="#8E8A82" stroke-width="1.4"/>
+  <path d="M124,348 C136,358 154,354 158,338 C148,348 130,346 122,334 Z" fill="#E4D3BC" stroke="none"/>
+  <path d="M150,308 C146,292 160,282 172,290 C178,298 172,314 160,316 Z" fill="#8E8A82" stroke-width="1.2"/>
+  <path d="M156,304 C154,294 164,288 170,296 C172,304 164,310 158,306 Z" fill="#E7B3A8" stroke="none"/>
+  <ellipse cx="138" cy="336" rx="3.4" ry="3" fill="#1A1A1A" stroke="none"/>
+  <circle cx="137" cy="335" r="1" fill="#F4F1EA" stroke="none"/>
+  <path d="M112,346 C106,350 106,358 114,358 C120,356 120,350 114,348 Z" fill="#1A1A1A" stroke="none"/>
+  <path d="M112,350 L96,346 M114,356 L98,360" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M158,314 L154,306 M164,322 L172,316" stroke="#2C2C2C" stroke-width="1"/>
+  <path d="M118,292 C114,306 124,318 142,320 C162,322 176,310 174,298 C172,286 158,278 142,278 C128,278 120,284 118,292 Z" fill="#F0E2CC" stroke="#5C4030" stroke-width="1.3"/>
+  <path d="M128,298 C126,308 136,316 148,314 C136,310 128,302 132,294 Z" fill="#8E8A82" stroke="none"/>
+  <path d="M126,268 C118,286 120,306 132,316 C146,324 170,318 176,300 C182,282 176,262 162,256 C146,250 132,254 126,268 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.3"/>
+  <path d="M140,264 C154,258 166,268 166,282 C158,270 146,268 138,276 Z" fill="#F3D2C8" stroke="none"/>
+  <path d="M146,270 L152,308" stroke="#E7E0D4" stroke-width="2"/>
+  <path d="M140,284 L150,282 M144,296 L154,292" stroke="#5C564C" stroke-width="1"/>
+  <path d="M138,274 C148,280 160,278 168,270" stroke="#C98B80" stroke-width="1.1"/>
+  <path d="M140,262 C132,246 118,236 104,230" stroke="#E7B3A8" stroke-width="8"/>
+  <path d="M164,260 C176,244 192,236 208,232" stroke="#E7B3A8" stroke-width="8"/>
+  <path d="M96,226 L118,222 L120,232 L98,236 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M192,224 L214,220 L216,230 L194,234 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M100,222 L98,214 M110,220 L110,212" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M198,220 L196,212 M208,218 L210,210" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M88,214 C86,204 102,198 122,204 L168,206 L196,200 C210,198 214,208 206,216 L120,222 L98,220 C90,218 88,216 88,214 Z" fill="#E8C4A8" stroke-width="1.3"/>
+  <path d="M108,206 L110,216 M132,208 L132,218 M156,208 L154,218 M178,206 L176,216" stroke="#C49A80" stroke-width="1.1"/>
+  <path d="M228,248 L228,286" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M228,248 L220,260 M228,248 L236,260" stroke="#1B6B93" stroke-width="1.6"/>
+  <path d="M204,286 L174,300" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M174,300 L186,294 M174,300 L184,308" stroke="#1B6B93" stroke-width="1.6"/>
+  <text x="242" y="262" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull hind legs up</text>
+  <text x="210" y="304" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">to the head</text>
+  <text x="210" y="392" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">foot on the tail skin</text>
+  <path d="M208,386 L120,384" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- shared skin-only inset -->
+  <rect x="16" y="414" width="368" height="186" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="28" y="436" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">The blade stops in the skin.</text>
+  <g stroke="#6B4A2E" stroke-width="1.2">
+    <path d="M40,464 L40,450 M50,466 L50,446 M60,464 L60,450 M70,466 L70,444 M80,464 L80,450"/>
+  </g>
+  <rect x="32" y="466" width="58" height="12" fill="#C4A574" stroke="#5C4030" stroke-width="1.1"/>
+  <text x="100" y="476" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hide</text>
+  <path d="M32,490 L90,490" stroke="#C62828" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="100" y="494" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stop</text>
+  <rect x="32" y="502" width="58" height="20" fill="#D4897C" stroke="#8A4038" stroke-width="1.1"/>
+  <text x="100" y="516" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">meat  X</text>
+  <path d="M200,458 L156,474" stroke="#C8C2B4" stroke-width="3.5"/>
+  <path d="M200,458 L156,474" stroke="#C62828" stroke-width="1.3"/>
+  <path d="M196,446 L216,454 L206,468 L186,458 Z" fill="#3A342C" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="220" y="470" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">edge in hide</text>
+  <text x="28" y="552" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Then the head and the feet come off. Not in the pot.</text>
+  <text x="28" y="576" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Do not open the guts while the hide is coming off.</text>
 </svg>

@@ -1,45 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="400" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Flower and root. Chambers mean water hemlock.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FENNEL</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">HEMLOCKS — never eat</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — yellow umbels</text>
-  <path d="M80,78 L80,108" stroke="#3E6B32" stroke-width="2"/>
-  <path d="M80,108 L52,92 M80,108 L64,86 M80,108 L96,86 M80,108 L112,94 M80,108 L108,112" stroke="#F2D15A" stroke-width="3"/>
-  <g fill="#F2D15A" stroke="none">
-    <circle cx="52" cy="92" r="4"/><circle cx="64" cy="86" r="4"/><circle cx="96" cy="86" r="4"/>
-    <circle cx="112" cy="94" r="4"/><circle cx="108" cy="112" r="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 750" aria-hidden="true">
+  <rect width="400" height="750" fill="#F4F1EA"/>
+  <text x="12" y="16" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Yellow umbel. A row of chambers: stop.</text>
+  <rect x="8" y="22" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,32 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="36" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">FENNEL</text>
+  <rect x="206" y="22" width="186" height="20" fill="#C62828"/>
+  <path d="M214,28 l10,10 M224,28 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="232" y="36" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">HEMLOCKS · POISON</text>
+
+  <text x="12" y="58" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">UMBELS, ONE SCALE</text>
+
+  <!-- fennel compound umbel, about 8 cm at 8 px/cm -->
+  <path d="M78,168 L78,188" stroke="#2E6F40" stroke-width="1.6"/>
+  <path d="M78,168 L46,132 M78,168 L58,124 M78,168 L74,118 M78,168 L96,120 M78,168 L112,130 M78,168 L118,148 M78,168 L40,156 M78,168 L108,164" fill="none" stroke="#2E6F40" stroke-width="1.1"/>
+  <g fill="#E2B43A" stroke="#1A1A1A" stroke-width="0.6">
+    <circle cx="46" cy="132" r="3.2"/>
+    <circle cx="40" cy="126" r="2.4"/>
+    <circle cx="52" cy="126" r="2.4"/>
+    <circle cx="58" cy="124" r="3"/>
+    <circle cx="52" cy="118" r="2.3"/>
+    <circle cx="64" cy="120" r="2.3"/>
+    <circle cx="74" cy="118" r="3.2"/>
+    <circle cx="68" cy="112" r="2.3"/>
+    <circle cx="80" cy="112" r="2.3"/>
+    <circle cx="96" cy="120" r="3"/>
+    <circle cx="90" cy="114" r="2.3"/>
+    <circle cx="102" cy="114" r="2.3"/>
+    <circle cx="112" cy="130" r="3.2"/>
+    <circle cx="106" cy="124" r="2.4"/>
+    <circle cx="118" cy="124" r="2.4"/>
+    <circle cx="118" cy="148" r="3"/>
+    <circle cx="124" cy="142" r="2.2"/>
+    <circle cx="112" cy="142" r="2.2"/>
+    <circle cx="40" cy="156" r="3"/>
+    <circle cx="34" cy="150" r="2.2"/>
+    <circle cx="46" cy="150" r="2.2"/>
+    <circle cx="108" cy="164" r="3"/>
+    <circle cx="102" cy="158" r="2.2"/>
+    <circle cx="114" cy="158" r="2.2"/>
   </g>
-  <text x="16" y="140" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Yellow flower umbrellas.</text>
-  <text x="16" y="154" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Whole plant smells of anise.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — white umbels</text>
-  <path d="M300,78 L300,108" stroke="#3E6B32" stroke-width="2"/>
-  <path d="M300,108 L272,92 M300,108 L284,84 M300,108 L316,84 M300,108 L332,94 M300,108 L328,114" stroke="#F4F1EA" stroke-width="2"/>
-  <g fill="#F7F3EA" stroke="#1A1A1A" stroke-width="1">
-    <circle cx="272" cy="92" r="5"/><circle cx="284" cy="84" r="5"/><circle cx="316" cy="84" r="5"/>
-    <circle cx="332" cy="94" r="5"/><circle cx="328" cy="114" r="5"/>
+  <text x="12" y="210" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">yellow clusters</text>
+  <text x="12" y="226" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">plus licorice smell</text>
+
+  <!-- white umbel, same geometry, shifted -->
+  <path d="M286,168 L286,188" stroke="#2A4A30" stroke-width="1.6"/>
+  <path d="M286,168 L254,132 M286,168 L266,124 M286,168 L282,118 M286,168 L304,120 M286,168 L320,130 M286,168 L326,148 M286,168 L248,156 M286,168 L316,164" fill="none" stroke="#2A4A30" stroke-width="1.1"/>
+  <g fill="#F7F4EC" stroke="#1A1A1A" stroke-width="0.7">
+    <circle cx="254" cy="132" r="3.2"/>
+    <circle cx="248" cy="126" r="2.4"/>
+    <circle cx="260" cy="126" r="2.4"/>
+    <circle cx="266" cy="124" r="3"/>
+    <circle cx="260" cy="118" r="2.3"/>
+    <circle cx="272" cy="120" r="2.3"/>
+    <circle cx="282" cy="118" r="3.2"/>
+    <circle cx="276" cy="112" r="2.3"/>
+    <circle cx="288" cy="112" r="2.3"/>
+    <circle cx="304" cy="120" r="3"/>
+    <circle cx="298" cy="114" r="2.3"/>
+    <circle cx="310" cy="114" r="2.3"/>
+    <circle cx="320" cy="130" r="3.2"/>
+    <circle cx="314" cy="124" r="2.4"/>
+    <circle cx="326" cy="124" r="2.4"/>
+    <circle cx="326" cy="148" r="3"/>
+    <circle cx="332" cy="142" r="2.2"/>
+    <circle cx="320" cy="142" r="2.2"/>
+    <circle cx="248" cy="156" r="3"/>
+    <circle cx="242" cy="150" r="2.2"/>
+    <circle cx="254" cy="150" r="2.2"/>
+    <circle cx="316" cy="164" r="3"/>
+    <circle cx="310" cy="158" r="2.2"/>
+    <circle cx="322" cy="158" r="2.2"/>
   </g>
-  <text x="210" y="140" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">White umbrellas. Poison hemlock</text>
-  <text x="210" y="154" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">and water hemlock both do this.</text>
-  <text x="16" y="182" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — smells of licorice</text>
-  <path d="M16,250 L184,250" stroke="#C4B49A" stroke-width="8"/>
-  <path d="M80,200 L80,250" stroke="#6E8F45" stroke-width="8"/>
-  <path d="M68,250 L62,300 C78,292 90,292 98,304 L92,250" fill="#F7F3EA"/>
-  <text x="16" y="324" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Base can be swollen. Cut it:</text>
-  <text x="16" y="338" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">it still smells of licorice.</text>
-  <text x="210" y="182" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — taproot, or chambers</text>
-  <path d="M206,250 L390,250" stroke="#C4B49A" stroke-width="8"/>
-  <path d="M250,200 L250,250" stroke="#6E8F45" stroke-width="6"/>
-  <path d="M238,250 L232,310 L268,310 L262,250" fill="#F7F3EA"/>
-  <path d="M248,214 L248,292" stroke="#3E6B32" stroke-width="5"/>
-  <ellipse cx="248" cy="214" rx="8" ry="4" fill="#F4F1EA"/>
-  <path d="M330,230 L330,250" stroke="#3E6B32" stroke-width="4"/>
-  <rect x="312" y="250" width="36" height="58" rx="8" fill="#E7D3A8"/>
-  <path d="M316,264 L344,264 M316,278 L344,278 M316,292 L344,292" stroke="#F4F1EA" stroke-width="3"/>
-  <text x="210" y="336" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Left: hemlock taproot, hollow stem.</text>
-  <text x="210" y="352" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Right: water hemlock, chambered.</text>
-  <text x="210" y="388" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">A bite of that root can kill.</text>
-  <text x="12" y="388" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">No licorice smell: stop.</text>
+  <text x="214" y="210" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">WHITE clusters</text>
+  <text x="214" y="226" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11">both hemlocks. not food</text>
+
+  <path d="M12,248 L52,248" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,243 L12,253 M52,243 L52,253" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="60" y="252" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">5 cm. Umbels above, same scale.</text>
+
+  <text x="12" y="284" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOTS, ONE SCALE</text>
+
+  <!-- fennel swollen base, solid cut, no pockets -->
+  <path d="M70,310 L70,336" stroke="#2E6F40" stroke-width="3"/>
+  <path d="M62,318 L48,308 M78,318 L92,308" fill="none" stroke="#2E6F40" stroke-width="1.4"/>
+  <path d="M48,348 C36,360 32,400 40,430 C48,454 92,454 100,430 C108,400 104,360 92,348 C84,340 56,340 48,348 Z" fill="#D9C48A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="74" cy="400" rx="22" ry="28" fill="#F4EBD8" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M58,392 C66,384 82,384 90,392" fill="none" stroke="#C4B48A" stroke-width="1"/>
+  <path d="M62,404 C70,396 80,396 88,406" fill="none" stroke="#C4B48A" stroke-width="1"/>
+  <path d="M64,418 C72,412 80,412 86,420" fill="none" stroke="#C4B48A" stroke-width="0.9"/>
+  <text x="12" y="478" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">swollen base</text>
+  <text x="12" y="494" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">solid. licorice smell</text>
+  <text x="12" y="510" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">no empty pockets</text>
+
+  <!-- poison hemlock: white taproot, one core, purple stem stub -->
+  <path d="M188,300 L188,334" stroke="#3E6844" stroke-width="10" stroke-linecap="round"/>
+  <path d="M184,308 C188,304 194,308 192,314 C188,320 182,316 184,310 Z" fill="#3A1830" stroke="#1A1A1A" stroke-width="0.7"/>
+  <text x="204" y="304" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">PURPLE</text>
+  <circle cx="214" cy="320" r="8" fill="#3E6844" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="214" cy="320" r="3.5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="226" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">hollow</text>
+  <path d="M168,334 C160,360 156,420 166,462 C174,484 206,486 214,460 C224,420 220,360 210,334 C200,324 178,324 168,334 Z" fill="#F4EBD8" stroke="#1A1A1A" stroke-width="1.2"/>
+  <ellipse cx="190" cy="408" rx="11" ry="20" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.7"/>
+  <path d="M184,400 L196,416 M196,400 L184,416" fill="none" stroke="#1A1A1A" stroke-width="0.7"/>
+  <text x="148" y="508" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">white taproot</text>
+  <text x="148" y="524" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">one core, not a row</text>
+
+  <!-- water hemlock: finger roots, one sliced lengthwise into a row of pockets -->
+  <path d="M292,348 C278,368 274,430 286,468 C296,486 308,476 306,454 C310,420 308,370 300,356 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M352,352 C366,372 372,430 360,466 C350,482 338,470 340,448 C336,410 340,372 348,358 Z" fill="#B8956A" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M308,360 C292,372 288,430 300,470 C312,492 348,492 358,468 C372,428 368,372 350,360 C336,350 320,350 308,360 Z" fill="#D8C49A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <!-- cross walls -->
+  <path d="M304,388 L354,384 M302,414 L358,410 M304,440 L356,436 M308,464 L350,460" fill="none" stroke="#8A7048" stroke-width="2"/>
+  <!-- empty pockets -->
+  <ellipse cx="328" cy="374" rx="16" ry="8" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="330" cy="400" rx="18" ry="8" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="330" cy="426" rx="18" ry="8" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="328" cy="452" rx="16" ry="8" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="0.9"/>
+  <ellipse cx="328" cy="416" rx="40" ry="78" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="292" y="316" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="236" y="548" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">pockets in a row</text>
+  <text x="236" y="564" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11">do not taste</text>
+
+  <path d="M12,592 L60,592" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M12,587 L12,597 M60,587 L60,597" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="68" y="596" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">4 cm. Roots above, same scale.</text>
+
+  <rect x="8" y="616" width="384" height="76" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <ellipse cx="40" cy="654" rx="24" ry="13" fill="none" stroke="#C62828" stroke-width="1.6"/>
+  <text x="24" y="658" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">TELL</text>
+  <text x="72" y="640" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">A row of empty pockets is water hemlock.</text>
+  <text x="72" y="658" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Do not taste a root. Smell the leaf first.</text>
+  <text x="72" y="676" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">No licorice smell means stop.</text>
+  <text x="12" y="732" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">White flowers are not fennel unless every other test passes.</text>
 </svg>

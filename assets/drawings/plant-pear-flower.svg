@@ -1,38 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="340" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Flower, fruit, and root. The root is not food.</text>
-  <rect x="12" y="30" width="180" height="18" fill="#2E6F40" stroke="none"/>
-  <text x="20" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PRICKLY PEAR</text>
-  <rect x="206" y="30" width="182" height="18" fill="#C62828" stroke="none"/>
-  <text x="214" y="43" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">EUPHORBIA</text>
-  <text x="16" y="66" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — cup on the pad rim</text>
-  <ellipse cx="78" cy="128" rx="36" ry="28" fill="#7C9A46"/>
-  <circle cx="78" cy="108" r="16" fill="#F2D15A"/>
-  <circle cx="64" cy="98" r="8" fill="#F2D15A"/>
-  <circle cx="92" cy="98" r="8" fill="#F2D15A"/>
-  <circle cx="60" cy="114" r="8" fill="#F2D15A"/>
-  <circle cx="96" cy="114" r="8" fill="#F2D15A"/>
-  <circle cx="78" cy="108" r="5" fill="#C45C26"/>
-  <text x="16" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Yellow, orange, or pink cup.</text>
-  <text x="16" y="182" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Many petals. On the pad edge.</text>
-  <text x="210" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — tiny, not a cup</text>
-  <path d="M280,100 L280,156" stroke="#3E6B32" stroke-width="10"/>
-  <path d="M280,118 L318,104" stroke="#3E6B32" stroke-width="7"/>
-  <circle cx="318" cy="104" r="5" fill="#E7D48A"/>
-  <circle cx="280" cy="100" r="4" fill="#E7D48A"/>
-  <path d="M318,110 C324,116 322,124 316,124" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.5"/>
-  <text x="210" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">No big cactus flower.</text>
-  <text x="210" y="182" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Broken stem bleeds white sap.</text>
-  <text x="16" y="206" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FRUIT on the rim</text>
-  <ellipse cx="62" cy="248" rx="30" ry="22" fill="#7C9A46"/>
-  <ellipse cx="92" cy="236" rx="12" ry="16" fill="#A33B6B"/>
-  <path d="M40,278 L70,268 M48,286 L78,274 M36,270 L58,266" stroke="#8A6A42" stroke-width="2"/>
-  <path d="M16,292 L184,292" stroke="#C4B49A" stroke-width="6"/>
-  <text x="16" y="316" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Ripe fruit is red to purple.</text>
-  <text x="16" y="330" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Shallow fibrous roots. Not food.</text>
-  <text x="210" y="206" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — sap here too</text>
-  <path d="M300,230 L300,278" stroke="#3E6B32" stroke-width="8"/>
-  <path d="M300,278 C280,292 270,310 290,318 M300,278 C320,296 336,308 322,320 M300,284 C286,300 292,316 304,312" stroke="#8A6A42" stroke-width="2.4"/>
-  <path d="M206,300 L390,300" stroke="#C4B49A" stroke-width="6"/>
-  <text x="210" y="330" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Do not eat any part. Sap burns.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" aria-hidden="true">
+  <rect width="400" height="540" fill="#F4F1EA"/>
+  <text x="12" y="18" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cup flower on the pad rim. White sap is not it.</text>
+  <rect x="8" y="26" width="186" height="20" fill="#2E6F40"/>
+  <path d="M16,36 l5,5 9,-10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="40" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">EDIBLE · PRICKLY PEAR</text>
+  <rect x="206" y="26" width="186" height="20" fill="#C62828"/>
+  <path d="M214,32 l10,10 M224,32 l-10,10" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="230" y="40" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">POISON · EUPHORBIA</text>
+
+  <text x="12" y="62" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER on the rim</text>
+  <text x="12" y="76" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">yellow, orange, or pink</text>
+  <path d="M14,178 C50,150 148,150 178,174 L178,194 C142,212 48,212 14,194 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="1.6"/>
+  <circle cx="36" cy="168" r="2.2" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="64" cy="178" r="2.2" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="128" cy="178" r="2.2" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="160" cy="166" r="2.2" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.6"/>
+
+  <ellipse cx="96" cy="156" rx="16" ry="22" fill="#4A7340" stroke="#1A1A1A" stroke-width="1.5"/>
+  <ellipse cx="88" cy="148" rx="2.1" ry="1.6" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="104" cy="152" rx="2.1" ry="1.6" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="92" cy="164" rx="2" ry="1.5" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.5"/>
+  <ellipse cx="106" cy="166" rx="2" ry="1.5" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.5"/>
+
+  <path d="M93.5,157.6 Q69.1,150.9 52.3,135.8 Q74.8,133.4 98.5,142.4 Z" fill="#C4A24A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M90.0,156.7 Q67.8,138.6 57.4,115.2 Q81.7,123.2 102.0,143.3 Z" fill="#D4AE3A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M90.0,143.3 Q110.3,123.2 134.6,115.2 Q124.2,138.6 102.0,156.7 Z" fill="#D4AE3A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M93.5,142.4 Q117.2,133.4 139.7,135.8 Q122.9,150.9 98.5,157.6 Z" fill="#C4A24A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M87.5,155.3 Q68.2,127.2 63.1,97.4 Q87.7,115.0 104.5,144.7 Z" fill="#E6B422" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M85.4,153.0 Q73.8,118.6 77.8,86.6 Q98.2,111.6 106.6,147.0 Z" fill="#F0C43A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M85.0,150.0 Q83.3,112.6 96.0,82.0 Q108.7,112.6 107.0,150.0 Z" fill="#F2C84A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M85.4,147.0 Q93.8,111.6 114.2,86.6 Q118.2,118.6 106.6,153.0 Z" fill="#F0C43A" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M87.5,144.7 Q104.3,115.0 128.9,97.4 Q123.8,127.2 104.5,155.3 Z" fill="#E6B422" stroke="#1A1A1A" stroke-width="0.9"/>
+  <circle cx="82.9" cy="121.3" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="86.0" cy="119.9" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="89.2" cy="118.8" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="92.6" cy="118.2" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="96.0" cy="118.0" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="99.4" cy="118.2" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="102.8" cy="118.8" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="106.0" cy="119.9" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <circle cx="109.1" cy="121.3" r="1.5" fill="#C45C26" stroke="#1A1A1A" stroke-width="0.4"/>
+  <path d="M96,150 L82.9,121.3 M96,150 L86.0,119.9 M96,150 L89.2,118.8 M96,150 L92.6,118.2 M96,150 L96.0,118.0 M96,150 L99.4,118.2 M96,150 L102.8,118.8 M96,150 L106.0,119.9 M96,150 L109.1,121.3" fill="none" stroke="#8A4E14" stroke-width="0.9" stroke-linecap="round"/>
+  <path d="M96,150 L96,112" fill="none" stroke="#E8D7A0" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M96,112 L88,104 M96,112 L96,100 M96,112 L104,104 M96,112 L90,108 M96,112 L102,108" fill="none" stroke="#3E6844" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="96" cy="156" rx="16" ry="22" fill="none" stroke="#1A1A1A" stroke-width="1.4"/>
+
+  <ellipse cx="96" cy="112" rx="46" ry="28" fill="none" stroke="#C62828" stroke-width="1.6"/>
+
+  <text x="12" y="222" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FRUIT on the rim</text>
+  <text x="118" y="222" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">red to purple</text>
+  <path d="M22,318 C54,292 148,292 176,316 L176,334 C142,350 52,350 22,334 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M72,252 C72,236 124,236 124,252 C128,274 126,300 114,312 C100,324 86,312 76,300 C70,274 68,252 72,252 Z" fill="#8E2458" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M82,258 C86,278 90,298 88,312" fill="none" stroke="#C45C78" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <ellipse cx="98" cy="248" rx="11" ry="4.5" fill="#5C1838" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="98" cy="249" rx="5.5" ry="2" fill="#3A1024" stroke="none"/>
+
+  <path d="M84,262 l1.4,-3.9 M84,262 l3.8,-1.8 M84,262 l3.9,1.4" fill="none" stroke="#7A4318" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="84" cy="262" r="1.8" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M112,266 l1.4,-3.9 M112,266 l3.8,-1.8 M112,266 l3.9,1.4" fill="none" stroke="#7A4318" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="112" cy="266" r="1.8" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M92,280 l1.4,-3.9 M92,280 l3.8,-1.8 M92,280 l3.9,1.4" fill="none" stroke="#7A4318" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="92" cy="280" r="1.8" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M110,286 l1.4,-3.9 M110,286 l3.8,-1.8 M110,286 l3.9,1.4" fill="none" stroke="#7A4318" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="110" cy="286" r="1.8" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M88,298 l1.4,-3.9 M88,298 l3.8,-1.8 M88,298 l3.9,1.4" fill="none" stroke="#7A4318" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="88" cy="298" r="1.8" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.55"/>
+  <path d="M108,304 l1.4,-3.9 M108,304 l3.8,-1.8 M108,304 l3.9,1.4" fill="none" stroke="#7A4318" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="108" cy="304" r="1.8" fill="#C4A05A" stroke="#1A1A1A" stroke-width="0.55"/>
+  <text x="132" y="252" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">top scar</text>
+  <path d="M130,248 L112,248" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="132" y="292" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">glochids</text>
+  <path d="M130,288 L114,286" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+
+  <text x="12" y="352" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — not food</text>
+  <path d="M16,368 L184,368" stroke="#C4B49A" stroke-width="4"/>
+  <path d="M96,360 L96,372" stroke="#3E6844" stroke-width="8" stroke-linecap="round"/>
+  <path d="M96,372 C70,390 40,396 22,392 M96,374 C60,400 36,414 24,424 M96,374 C120,392 150,396 172,390 M96,376 C130,404 156,418 170,428 M96,378 C80,408 70,422 64,436 M96,378 C112,410 118,424 114,438" fill="none" stroke="#8A6A42" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M22,392 C16,388 14,396 20,398 M172,390 C180,386 182,396 174,398" fill="none" stroke="#8A6A42" stroke-width="1.2"/>
+  <text x="12" y="456" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">Shallow and fibrous.</text>
+  <text x="12" y="472" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">No white sap. Do not dig.</text>
+
+  <text x="214" y="62" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FLOWER — tiny</text>
+  <text x="214" y="76" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">not a cactus cup</text>
+  <path d="M300,88 L300,200" stroke="#1A1A1A" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M300,88 L300,200" stroke="#245428" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M300,88 L300,200" stroke="#5A9444" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <path d="M300,118 L356,96" stroke="#1A1A1A" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M300,118 L356,96" stroke="#245428" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+  <path d="M300,118 L356,96" stroke="#5A9444" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path d="M300,150 L246,136" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M300,150 L246,136" stroke="#245428" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+  <path d="M300,150 L246,136" stroke="#5A9444" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <circle cx="300" cy="86" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="296" cy="92" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="306" cy="90" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="356" cy="94" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="350" cy="100" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="246" cy="134" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <circle cx="252" cy="140" r="2.3" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.6"/>
+  <ellipse cx="360" cy="94" rx="6" ry="5" fill="#2A5A2C" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="360" cy="94" r="2.5" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M360,99 C360,108 354,112 356,122 C358,114 362,112 360,106 C362,116 368,116 365,108 C366,102 362,99 360,99 Z" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M357,108 L362,114" stroke="#1A1A1A" stroke-width="0.6"/>
+  <text x="214" y="214" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">WHITE MILK</text>
+  <path d="M278,208 L330,208 L362,118" fill="none" stroke="#C62828" stroke-width="1"/>
+
+  <text x="214" y="242" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">ENLARGED — still tiny</text>
+  <circle cx="292" cy="300" r="46" fill="#EFEAE0" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M270,308 C270,286 314,286 314,308 C314,324 270,324 270,308 Z" fill="#3E6844" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M276,306 C278,294 306,294 308,306" fill="none" stroke="#2A4E30" stroke-width="1.2"/>
+
+  <ellipse cx="273.2" cy="294.5" rx="5" ry="3.2" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.8" transform="rotate(-70 273.2 294.5)"/>
+  <ellipse cx="280.5" cy="286.9" rx="5" ry="3.2" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.8" transform="rotate(-35 280.5 286.9)"/>
+  <ellipse cx="292.0" cy="284.0" rx="5" ry="3.2" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.8" transform="rotate(0 292.0 284.0)"/>
+  <ellipse cx="303.5" cy="286.9" rx="5" ry="3.2" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.8" transform="rotate(35 303.5 286.9)"/>
+  <ellipse cx="310.8" cy="294.5" rx="5" ry="3.2" fill="#D4C36A" stroke="#1A1A1A" stroke-width="0.8" transform="rotate(70 310.8 294.5)"/>
+  <path d="M286,308 L284,296 M292,306 L292,292 M298,308 L302,296" fill="none" stroke="#8A4E14" stroke-width="0.9"/>
+  <circle cx="284" cy="295" r="1.2" fill="#C45C26"/>
+  <circle cx="292" cy="291" r="1.2" fill="#C45C26"/>
+  <circle cx="302" cy="295" r="1.2" fill="#C45C26"/>
+  <path d="M292,312 L292,328" fill="none" stroke="#2A4E30" stroke-width="1.4"/>
+  <circle cx="292" cy="332" r="3.2" fill="#3E6844" stroke="#1A1A1A" stroke-width="0.7"/>
+  <text x="214" y="360" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">A small cup. No big petals.</text>
+
+  <text x="214" y="384" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ROOT — poison</text>
+  <path d="M214,400 L384,400" stroke="#C4B49A" stroke-width="4"/>
+  <path d="M300,392 L300,404" stroke="#245428" stroke-width="8" stroke-linecap="round"/>
+  <path d="M300,404 C270,422 246,430 230,426 M300,406 C262,432 244,448 236,460 M300,406 C334,424 358,432 372,426 M300,408 C340,436 360,452 368,464" fill="none" stroke="#6B5344" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="236" cy="460" rx="5" ry="4" fill="#6B5344" stroke="#1A1A1A" stroke-width="0.8"/>
+  <circle cx="236" cy="460" r="2" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.7"/>
+  <path d="M236,464 C236,470 232,472 234,476" fill="#F7F4EA" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="248" y="456" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">milk in the root</text>
+  <path d="M368,414 L382,428 M382,414 L368,428" stroke="#C62828" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="214" y="492" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">Do not eat any part.</text>
+
+  <rect x="8" y="504" width="384" height="28" rx="4" fill="#F4F1EA" stroke="#C62828" stroke-width="1.8"/>
+  <ellipse cx="42" cy="518" rx="26" ry="11" fill="#F4F1EA" stroke="#C62828" stroke-width="1.7"/>
+  <text x="27" y="522" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TELL</text>
+  <text x="76" y="522" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Many petals cup the rim. White milk means stop.</text>
 </svg>

@@ -1,12 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Backstrap: outside the spine. Keep the knife shallow.</text>
-  <path d="M36,160 C50,120 100,108 170,112 L300,120 C350,128 372,156 366,186 C350,214 300,224 230,220 L100,214 C50,208 36,190 36,160 Z" fill="#EED2A4"/><circle cx="48" cy="142" r="14" fill="#EED2A4"/>
-  <path d="M120,128 L300,138 L294,150 L124,142 Z" fill="#C45C4A"/>
-  <text x="150" y="146" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">backstrap — outside</text>
-  <path d="M130,162 L290,172" stroke="#1A1A1A" stroke-width="4"/>
-  <text x="150" y="198" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">spine, under the backstrap</text>
-  <path d="M170,136 L240,142" stroke="#1B6B93" stroke-width="3"/>
-  <text x="16" y="250" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">It runs from the pelvis toward the neck.</text>
-  <text x="16" y="274" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Fillet it off. Do not dive the knife deep.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="360" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Backstrap: outside the spine. Neck to the left.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">1 on the spine, pelvis to neck. 2 on the ribs. Both shallow.</text>
+
+  <!-- exposed loin, shoulder already off. Neck left, pelvis right. -->
+  <path d="M28,168 C40,92 80,70 150,66 L300,74 C350,80 378,110 372,150 L360,196 C300,214 160,210 70,188 C40,180 24,176 28,168 Z" fill="#E7B2A4" stroke="#8A4038" stroke-width="1.4"/>
+  <!-- ribs under the strap, neck end. Last rib marked. -->
+  <path d="M78,150 Q74,176 86,196" stroke="#8A8175" stroke-width="2"/>
+  <path d="M96,146 Q92,174 104,198" stroke="#8A8175" stroke-width="2"/>
+  <path d="M114,144 Q110,172 122,198" stroke="#8A8175" stroke-width="2"/>
+  <path d="M132,144 Q128,170 140,196" stroke="#8A8175" stroke-width="2"/>
+  <path d="M150,146 Q146,170 158,194" stroke="#8A8175" stroke-width="2"/>
+  <path d="M168,148 Q164,170 174,190" stroke="#8A8175" stroke-width="2"/>
+  <path d="M186,150 Q184,168 192,186" stroke="#1A1A1A" stroke-width="2.6"/>
+  <!-- bone shelf past the last rib, lumbar -->
+  <path d="M196,156 L330,168 L324,182 L192,170 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.2"/>
+  <path d="M210,162 L310,172 M220,170 L300,178" stroke="#5C564C" stroke-width="1"/>
+  <!-- pelvis block at the right end -->
+  <path d="M324,120 L368,132 L360,188 L316,172 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.3"/>
+  <path d="M336,140 L352,168" stroke="#5C564C" stroke-width="1.4"/>
+
+  <!-- vertical spine: spinous processes the first cut rides -->
+  <path d="M70,118 L76,78 L86,118 M100,114 L106,72 L116,114 M130,112 L136,70 L146,112 M160,112 L166,72 L176,112 M190,114 L196,74 L206,114 M220,116 L226,78 L236,116 M250,118 L256,80 L266,118 M280,120 L286,84 L296,120 M310,122 L316,90 L326,122" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.1"/>
+
+  <!-- backstrap, outside, pelvis to neck, lying on the ribs and the shelf -->
+  <path d="M62,108 C120,86 220,84 330,108 L322,146 C230,128 120,128 70,148 Z" fill="#B5443A" stroke="#6E241C" stroke-width="1.3"/>
+  <path d="M80,112 C150,96 250,96 310,116" stroke="#6E241C" stroke-width="1.2"/>
+  <path d="M76,124 C150,108 260,108 316,128" stroke="#6E241C" stroke-width="1.1"/>
+  <path d="M74,136 C150,120 250,122 308,140" stroke="#6E241C" stroke-width="1"/>
+  <text x="150" y="124" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">backstrap — outside</text>
+
+  <!-- cut 1: along the vertical spine, pelvis toward the neck -->
+  <path d="M64,100 C140,78 240,78 328,104" stroke="#C62828" stroke-width="2.3" stroke-dasharray="7 4"/>
+  <circle cx="48" cy="96" r="10" fill="#C62828" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="48" y="100" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+  <!-- cut 2: along the ribs / shelf, shallow -->
+  <path d="M70,150 C140,138 230,140 320,156" stroke="#C62828" stroke-width="2.3" stroke-dasharray="7 4"/>
+  <circle cx="48" cy="156" r="10" fill="#C62828" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="48" y="160" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+
+  <!-- knife in cut 2, nearly flat, tip toward the neck -->
+  <path d="M168,156 L96,146 L102,136 L174,146 Z" fill="#E4DCCE" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M174,148 L198,166 L186,176 L164,158 Z" fill="#6B4428" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M190,168 L184,178 L196,174" stroke="#3A2418" stroke-width="1.2"/>
+  <path d="M60,188 L66,196 M74,186 L80,196 M88,184 L94,194" stroke="#8A8175" stroke-width="1.3"/>
+
+  <text x="16" y="208" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">neck</text>
+  <text x="332" y="100" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pelvis</text>
+  <rect x="214" y="188" width="62" height="16" rx="2" fill="#F4F1EA" stroke="none"/>
+  <text x="218" y="200" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">last rib</text>
+  <path d="M78,128 L86,140" stroke="#6E241C" stroke-width="1"/>
+  <path d="M96,124 L104,138" stroke="#6E241C" stroke-width="1"/>
+  <path d="M114,122 L122,136" stroke="#6E241C" stroke-width="1"/>
+  <path d="M300,120 L308,134" stroke="#6E241C" stroke-width="1"/>
+
+  <!-- shallow vs stab -->
+  <rect x="12" y="230" width="184" height="118" rx="6" fill="#F7F3EA" stroke="#2E6F40" stroke-width="2"/>
+  <text x="22" y="250" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Shallow — do this</text>
+  <path d="M36,292 L150,276 L146,292 L34,306 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.2"/>
+  <path d="M40,286 L148,270 L140,258 L36,274 Z" fill="#B5443A" stroke="#6E241C" stroke-width="1"/>
+  <path d="M48,300 L120,286 L112,278 L44,292 Z" fill="#E4DCCE" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="22" y="332" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Blade flat on the bone.</text>
+
+  <rect x="206" y="230" width="182" height="118" rx="6" fill="#F7F3EA" stroke="#C62828" stroke-width="2"/>
+  <text x="216" y="250" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Not down — belly</text>
+  <path d="M230,292 L340,276 L336,292 L228,306 Z" fill="#E7E0D4" stroke="#3A342C" stroke-width="1.2"/>
+  <path d="M234,286 L338,270 L330,258 L230,274 Z" fill="#B5443A" stroke="#6E241C" stroke-width="1"/>
+  <path d="M300,250 L276,310 L290,312 L312,254 Z" fill="#E4DCCE" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M268,318 L286,300" stroke="#C62828" stroke-width="2.4"/>
+  <path d="M268,300 L286,318" stroke="#C62828" stroke-width="2.4"/>
+  <ellipse cx="250" cy="324" rx="22" ry="10" fill="#C6A44A" stroke="#C62828" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text x="216" y="340" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Tip into the gut. No.</text>
 </svg>

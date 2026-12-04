@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Press hard on the wound: rescuer kneels on the far side, arms straight, shoulders over stacked hands on a cloth on the thigh -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="500" fill="#F4F1EA" stroke="none"/>
   <ellipse cx="205" cy="260" rx="185" ry="9" fill="#D6D0C4" stroke="none"/>
 
   <!-- RESCUER (behind the patient) -->
@@ -71,4 +71,42 @@
 
   <!-- press arrows -->
   <path d="M206,132 L206,176 M198,166 L206,178 L214,166" fill="none" stroke="#1B6B93" stroke-width="4"/>
+
+  <rect x="10" y="12" width="150" height="34" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="18" y="26" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Both hands stacked</text>
+  <text x="18" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Arms locked straight</text>
+  <path d="M160,28 L236,120" fill="none" stroke="#1A1A1A" stroke-width="1.3"/>
+
+  <rect x="10" y="56" width="168" height="34" rx="3" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="18" y="70" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Shoulders over hands</text>
+  <text x="18" y="84" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Push straight down</text>
+  <path d="M150,84 L200,140" fill="none" stroke="#1B6B93" stroke-width="1.3"/>
+
+  <path d="M12,286 H388" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+
+  <!-- Do not peel the first cloth off. Add another on top. -->
+  <text x="12" y="308" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Keep the first cloth on</text>
+  <path d="M28,324 L92,324 L96,360 L24,360 Z" fill="#FFFFFF"/>
+  <path d="M40,330 L40,354 M56,328 L56,356 M72,330 L72,354" fill="none" stroke="#D6D0C4" stroke-width="2"/>
+  <path d="M36,348 L84,348 L88,372 L32,372 Z" fill="#F7F7F7" stroke="#1A1A1A" stroke-width="1.3"/>
+
+  <path d="M16,336 L16,354" fill="none" stroke="#1B6B93" stroke-width="2.4"/>
+  <path d="M10,348 L16,356 L22,348" fill="none" stroke="#1B6B93" stroke-width="2"/>
+  <text x="104" y="340" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">If it soaks through,</text>
+  <text x="104" y="356" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Do not peel it off</text>
+  <!-- X on a peeling hand -->
+
+
+  <!-- Check under clothes -->
+  <text x="230" y="308" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Check under clothes</text>
+  <path d="M236,328 L360,324 L364,392 L232,396 Z" fill="#F5D76E"/>
+  <path d="M300,324 L292,360 L360,356 L364,328 Z" fill="#EED2A4"/>
+  <circle cx="318" cy="368" r="6" fill="#C62828" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M312,368 H324 M318,362 V374" fill="none" stroke="#F4F1EA" stroke-width="1.4"/>
+  <path d="M248,348 C260,340 276,342 284,352" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+  <text x="236" y="418" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Lift the cloth. Look for</text>
+  <text x="236" y="434" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">a second wound.</text>
+  <text x="12" y="418" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Keep pressing until</text>
+  <text x="12" y="434" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">the bleeding stops.</text>
+  <text x="12" y="470" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Use your weight. Keep pressing.</text>
 </svg>

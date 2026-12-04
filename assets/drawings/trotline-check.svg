@@ -1,11 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="260" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Check often. Kill and clean what you keep.</text>
-  <path d="M40,80 L300,80" stroke="#1A1A1A" stroke-width="3"/>
-  <path d="M100,80 L100,130" stroke="#C62828" stroke-width="2"/>
-  <ellipse cx="108" cy="140" rx="28" ry="12" fill="#B7C9C4"/>
-  <text x="150" y="130" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">do not leave fish</text>
-  <text x="150" y="152" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">to die in the heat</text>
-  <text x="16" y="200" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Kill it, then clean it, the same day if you have no ice.</text>
-  <text x="16" y="228" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">A fish left on the hook in the sun is not safe meat.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 858" aria-hidden="true">
+  <rect width="400" height="858" fill="#F4F1EA"/>
+  <text x="12" y="22" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Check often. Kill it, then clean it.</text>
+  <text x="12" y="40" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Do not leave a fish to die on the hook in the heat.</text>
+
+  <text x="12" y="64" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Still on the line</text>
+  <rect x="10" y="74" width="380" height="188" rx="4" fill="#9EC4D4" stroke="#1B6B93" stroke-width="1.2"/>
+  <path d="M28,96 L80,90 M300,94 L360,88" fill="none" stroke="#1B6B93" stroke-width="1.3"/>
+
+  <path d="M28,112 L250,112" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="28" y="104" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">main line</text>
+  <path d="M210,112 L210,150" stroke="#5C3A1E" stroke-width="2.2"/>
+  <path d="M210,150 C222,150 226,160 216,164" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M216,164 L220,158" stroke="#1A1A1A" stroke-width="1.4"/>
+
+  <!-- hooked fish, head to the right -->
+  <path d="M214,160 C196,140 150,134 108,146 C72,156 48,172 42,186 L18,168 L30,188 L18,208 L44,198 C56,212 90,222 130,218 C168,214 196,198 214,184 C220,178 220,166 214,160 Z" fill="#7A9188" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M108,144 L92,124 L148,150 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M168,192 L150,212 L178,198 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M110,214 L98,230 L124,216 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M70,200 L58,218 L86,204 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M48,188 C90,192 140,184 190,172" fill="none" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="2 2"/>
+  <path d="M62,178 C70,174 76,178 M88,172 C96,168 102,172 M116,168 C124,164 130,168" fill="none" stroke="#1A1A1A" stroke-width="0.9"/>
+  <path d="M188,156 C180,164 180,176 188,184" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="196" cy="164" r="5.5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="197" cy="164" r="2.4" fill="#1A1A1A"/>
+  <path d="M208,168 C214,172 214,178 208,180" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+
+  <circle cx="330" cy="118" r="13" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M330,96 L330,104 M330,132 L330,140 M308,118 L316,118 M344,118 L352,118 M314,102 L319,107 M346,129 L341,124 M314,134 L319,129 M346,107 L341,112" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="314" y="156" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">heat</text>
+  <path d="M304,168 L318,182 M318,168 L304,182" stroke="#C62828" stroke-width="2.2"/>
+  <text x="248" y="204" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">do not leave it</text>
+  <text x="20" y="248" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Check the line often.</text>
+
+  <!-- kill -->
+  <text x="12" y="292" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Kill it. A firm blow just behind the eyes.</text>
+  <text x="12" y="310" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Head is to the right. Hit the skull, not the gill.</text>
+
+  <!-- stick comes down onto the crown, clear of the titles -->
+  <path d="M292,348 L292,452" stroke="#6E5434" stroke-width="6" stroke-linecap="round"/>
+  <path d="M292,336 C278,342 274,360 286,368 C302,376 318,364 314,348 C310,334 300,328 292,336 Z" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="328" y="356" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stick</text>
+
+  <text x="108" y="372" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">behind the eyes</text>
+  <path d="M218,366 L276,366 L276,452 L280,461" fill="none" stroke="#C62828" stroke-width="1.3"/>
+
+  <!-- fish, head right. Crown is the high point on the right. -->
+  <path d="M318,500 C296,458 236,448 176,458 C116,468 72,488 52,514 L22,488 L42,520 L22,552 L54,536 C72,562 124,578 184,570 C244,562 296,540 324,516 C334,506 332,496 318,500 Z" fill="#7A9188" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M168,456 L148,428 L214,464 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M236,528 L210,560 L254,538 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M150,564 L132,590 L172,568 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M86,544 L68,570 L106,550 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M64,516 C120,526 190,514 260,492" fill="none" stroke="#1A1A1A" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <path d="M90,500 C100,494 108,500 M128,490 C140,484 148,490 M170,484 C182,478 190,484" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- gill cover, behind the eye and below the strike -->
+  <path d="M286,486 C270,500 270,532 290,546 C302,534 304,502 294,488 Z" fill="#6A827A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="336" y="552" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gill</text>
+  <path d="M334,546 L306,528" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+  <circle cx="308" cy="504" r="9" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="310" cy="504" r="4" fill="#1A1A1A"/>
+  <path d="M322,498 C330,504 330,514 322,518" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+  <!-- strike: filled dot on the skull, above and behind the eye. Not an X. -->
+  <circle cx="286" cy="468" r="7" fill="#C62828" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <text x="12" y="612" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">The red dot is the blow. Do not hit the gill.</text>
+
+  <!-- clean -->
+  <text x="12" y="642" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Then clean it. Slit the belly from the vent to the gills.</text>
+  <text x="12" y="660" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashed line is the cut. Pull the guts off the meat.</text>
+
+  <path d="M318,740 C296,698 236,688 176,698 C116,708 72,728 52,754 L22,728 L42,760 L22,792 L54,776 C72,802 124,818 184,810 C244,802 296,780 324,756 C334,746 332,736 318,740 Z" fill="#7A9188" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M168,696 L148,668 L214,704 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M236,768 L210,800 L254,778 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M86,784 L68,810 L106,790 Z" fill="#5E756C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M286,726 C270,740 270,772 290,786 C302,774 304,742 294,728 Z" fill="#6A827A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <circle cx="308" cy="744" r="8" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.2"/>
+  <circle cx="310" cy="744" r="3.5" fill="#1A1A1A"/>
+  <path d="M64,756 C120,766 190,754 260,732" fill="none" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="3 2"/>
+
+  <!-- slit: vent (rear, low) toward the gills. Arrow on the dashed line. -->
+  <path d="M108,792 C160,818 220,808 276,768" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+  <path d="M268,762 L284,770 L270,778 Z" fill="#C62828"/>
+  <circle cx="108" cy="792" r="3.5" fill="#F4F1EA" stroke="#C62828" stroke-width="1.4"/>
+  <text x="70" y="812" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">vent</text>
+  <text x="332" y="804" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gills</text>
+  <path d="M330,798 L296,778" fill="none" stroke="#C62828" stroke-width="1.2"/>
+
+  <text x="12" y="834" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Gut it the same day if you have no ice. Heat spoils it.</text>
 </svg>

@@ -1,15 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Pieces apart, in the shade, off the ground, with air.</text>
-  <path d="M20,48 L140,28 L190,52 L30,70 Z" fill="#D6D0C4" stroke="none"/>
-  <text x="40" y="54" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">SHADE</text>
-  <rect x="40" y="160" width="320" height="16" fill="#E7C4A0" stroke="none"/>
-  <text x="48" y="154" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hot ground — meat stays off it</text>
-  <rect x="60" y="100" width="40" height="28" fill="#C45C4A" stroke="none"/>
-  <rect x="140" y="96" width="40" height="28" fill="#C45C4A" stroke="none"/>
-  <rect x="220" y="104" width="40" height="28" fill="#C45C4A" stroke="none"/>
-  <path d="M40,90 L70,110" stroke="#1B6B93" stroke-width="2"/>
-  <text x="16" y="210" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not stack warm pieces.</text>
-  <text x="16" y="234" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Do not seal them in plastic.</text>
-  <text x="16" y="258" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Air has to reach every side.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="760" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Cut small. Shade, apart, off the ground.</text>
+  <text x="12" y="40" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Air on every side. Do not stack warm meat or seal it.</text>
+
+  <!-- CUT -->
+  <rect x="10" y="50" width="380" height="168" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="22" y="70" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cut pieces the air can cool.</text>
+
+  <!-- large roast -->
+  <path d="M28,96 C24,88 48,78 90,80 C130,76 168,86 176,108 C182,132 160,156 112,160 C64,164 32,146 28,120 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.2"/>
+  <path d="M40,108 C70,96 120,98 156,114 C140,128 90,132 48,122 Z" fill="#C45C4A" stroke="none"/>
+  <path d="M48,92 C80,84 130,86 162,100 C150,94 90,90 52,98 Z" fill="#E4C98A" stroke="#8A6830" stroke-width="0.8"/>
+  <ellipse cx="46" cy="124" rx="14" ry="16" fill="#F7F3EA" stroke="#3A342C" stroke-width="1.4"/>
+  <ellipse cx="46" cy="124" rx="7" ry="8" fill="#E8D5A3" stroke="none"/>
+  <path d="M70,112 C100,106 130,112 150,122" stroke="#8A4038" stroke-width="1"/>
+  <path d="M66,124 C98,118 132,124 148,134" stroke="#8A4038" stroke-width="1"/>
+  <path d="M74,136 C104,130 128,136 144,144" stroke="#8A4038" stroke-width="1"/>
+  <text x="36" y="156" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">bone</text>
+
+  <!-- knife -->
+  <path d="M168,78 L214,108 L208,114 L162,86 Z" fill="#D5D8DC" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M168,78 L214,108" stroke="#1A1A1A" stroke-width="1.4"/>
+  <rect x="206" y="104" width="28" height="10" rx="2" fill="#6B4E32" stroke="#1A1A1A" stroke-width="1" transform="rotate(28 206 104)"/>
+  <path d="M186,118 L186,148" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M186,148 L180,142 M186,148 L192,142" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="194" y="146" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cut apart</text>
+
+  <!-- two cut pieces -->
+  <path d="M250,96 C246,86 278,80 304,88 C324,96 328,116 312,126 C290,136 252,122 250,108 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M258,100 C280,94 308,98 314,110" stroke="#E4C98A" stroke-width="3"/>
+  <path d="M264,110 C286,106 304,112 310,120" stroke="#8A4038" stroke-width="1"/>
+  <path d="M248,140 C244,132 276,126 308,134 C322,142 318,160 296,166 C268,172 250,158 248,146 Z" fill="#8C3A32" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M258,148 C284,142 306,148 312,156" stroke="#8A4038" stroke-width="1"/>
+  <path d="M270,154 C290,150 304,156 308,162" stroke="#E7B3A8" stroke-width="1"/>
+  <text x="248" y="188" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">smaller pieces</text>
+
+  <!-- SET -->
+  <text x="12" y="240" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Then set them like this.</text>
+
+  <!-- sun, outside the shade -->
+  <circle cx="362" cy="268" r="14" fill="#E6C85A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M362,248 L362,242 M362,288 L362,294 M342,268 L336,268 M382,268 L388,268 M348,254 L344,250 M376,282 L380,286 M376,254 L380,250 M348,282 L344,286" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M354,260 L370,276 M370,260 L354,276" stroke="#C62828" stroke-width="2"/>
+  <text x="328" y="304" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">not in sun</text>
+
+  <!-- shade tarp -->
+  <path d="M16,292 L250,262 L286,300 L36,328 Z" fill="#7D8A68" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M40,300 L230,276 M52,310 L246,286 M64,320 L258,296" stroke="#5C6848" stroke-width="1"/>
+  <text x="78" y="304" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">SHADE</text>
+  <!-- poles -->
+  <line x1="36" y1="328" x2="28" y2="500" stroke="#6B4E32" stroke-width="3"/>
+  <line x1="286" y1="300" x2="300" y2="500" stroke="#6B4E32" stroke-width="3"/>
+
+  <!-- loose wet cloth under the tarp edge, air through it -->
+  <path d="M150,318 C190,308 240,314 278,304 C286,330 250,348 200,352 C160,356 140,340 150,318 Z" fill="#C9D5DC" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M168,326 C200,318 236,322 262,314" stroke="#1B6B93" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <path d="M176,338 C206,332 230,336 252,328" stroke="#1B6B93" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="188" cy="332" r="2" fill="#1B6B93" stroke="none"/>
+  <circle cx="214" cy="328" r="1.8" fill="#1B6B93" stroke="none"/>
+  <circle cx="236" cy="324" r="2" fill="#1B6B93" stroke="none"/>
+  <!-- air through the cloth -->
+  <path d="M200,360 L200,384" stroke="#1B6B93" stroke-width="1.6"/>
+  <path d="M200,384 L195,376 M200,384 L205,376" stroke="#1B6B93" stroke-width="1.6"/>
+  <path d="M150,348 L150,366" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M146,354 L150,348 L154,354" stroke="#1A1A1A" stroke-width="1.1" fill="none"/>
+  <text x="40" y="380" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">wet cloth, air through</text>
+
+  <!-- rack -->
+  <line x1="48" y1="456" x2="48" y2="508" stroke="#6B4E32" stroke-width="3"/>
+  <line x1="250" y1="456" x2="250" y2="508" stroke="#6B4E32" stroke-width="3"/>
+  <path d="M40,456 L56,456 M40,450 L48,456 L56,450" stroke="#6B4E32" stroke-width="2.4" fill="none"/>
+  <path d="M242,456 L258,456 M242,450 L250,456 L258,450" stroke="#6B4E32" stroke-width="2.4" fill="none"/>
+  <line x1="36" y1="452" x2="262" y2="452" stroke="#5C4030" stroke-width="3"/>
+  <line x1="40" y1="460" x2="258" y2="460" stroke="#5C4030" stroke-width="2"/>
+
+  <!-- three pieces on the rack, with a real gap -->
+  <path d="M46,424 C42,404 62,392 86,396 C106,400 110,418 100,432 C88,446 48,444 46,428 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M54,412 C72,406 96,410 102,420" stroke="#E4C98A" stroke-width="2.6"/>
+  <path d="M58,424 C76,418 92,424 98,432" stroke="#8A4038" stroke-width="1"/>
+
+  <path d="M148,420 C144,400 166,388 190,392 C208,396 212,414 202,428 C188,442 150,440 148,426 Z" fill="#8C3A32" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M156,408 C176,402 196,408 202,418" stroke="#E4C98A" stroke-width="2.6"/>
+  <path d="M160,420 C178,414 194,420 198,428" stroke="#8A4038" stroke-width="1"/>
+  <ellipse cx="176" cy="422" rx="4.5" ry="3.5" fill="#F7F3EA" stroke="#3A342C" stroke-width="0.8"/>
+
+  <path d="M236,426 C232,406 252,394 274,398 C292,402 294,420 284,434 C270,446 238,444 236,430 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1.1"/>
+  <path d="M244,414 C262,408 280,414 284,424" stroke="#E4C98A" stroke-width="2.6"/>
+  <path d="M246,426 C264,420 278,426 282,434" stroke="#8A4038" stroke-width="1"/>
+
+  <!-- air through the gaps: one-way arrows, not an X -->
+  <path d="M116,424 L140,424" stroke="#1B6B93" stroke-width="1.6"/>
+  <path d="M134,418 L142,424 L134,430" stroke="#1B6B93" stroke-width="1.5" fill="none"/>
+  <path d="M214,426 L230,426" stroke="#1B6B93" stroke-width="1.6"/>
+  <path d="M224,420 L232,426 L224,432" stroke="#1B6B93" stroke-width="1.5" fill="none"/>
+  <text x="114" y="412" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">air</text>
+
+  <!-- off the ground -->
+  <path d="M270,470 L270,500" stroke="#2E6F40" stroke-width="1.4"/>
+  <path d="M266,474 L270,470 L274,474" stroke="#2E6F40" stroke-width="1.4" fill="none"/>
+  <path d="M266,496 L270,500 L274,496" stroke="#2E6F40" stroke-width="1.4" fill="none"/>
+  <text x="276" y="482" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">off the</text>
+  <text x="276" y="496" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">ground</text>
+
+  <!-- hot ground -->
+  <rect x="16" y="508" width="368" height="28" fill="#C4A574" stroke="#6B4E32" stroke-width="1"/>
+  <text x="28" y="526" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HOT GROUND</text>
+  <path d="M168,514 L182,526 M182,514 L168,526" stroke="#C62828" stroke-width="2"/>
+  <text x="190" y="526" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">meat stays off it</text>
+
+  <text x="16" y="556" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Loose wet cloth buys time. It is not a cold box.</text>
+
+  <!-- DONTS -->
+  <rect x="10" y="570" width="184" height="150" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M28,592 L42,606 M42,592 L28,606" stroke="#C62828" stroke-width="2.4"/>
+  <text x="50" y="604" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not stack</text>
+  <!-- stacked pieces touching -->
+  <path d="M48,624 C44,614 70,608 96,614 C110,620 108,636 90,642 C66,648 48,638 48,628 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1"/>
+  <path d="M52,646 C48,636 76,630 104,636 C118,642 114,658 96,664 C70,670 52,660 52,650 Z" fill="#8C3A32" stroke="#5C2824" stroke-width="1"/>
+  <path d="M46,668 C42,658 72,652 102,658 C118,664 114,682 94,688 C66,694 46,682 46,672 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1"/>
+  <path d="M124,628 C128,638 120,646 124,656" stroke="#C62828" stroke-width="1.3" fill="none"/>
+  <path d="M134,626 C138,636 130,646 134,658" stroke="#C62828" stroke-width="1.3" fill="none"/>
+  <text x="142" y="648" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">heat</text>
+  <text x="22" y="706" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Warm centers stay hot.</text>
+
+  <rect x="206" y="570" width="184" height="150" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.8"/>
+  <path d="M224,592 L238,606 M238,592 L224,606" stroke="#C62828" stroke-width="2.4"/>
+  <text x="246" y="604" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not seal</text>
+  <!-- plastic bag -->
+  <path d="M236,618 C236,612 360,612 360,618 L364,690 C364,698 232,698 232,690 Z" fill="#D5E3EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M236,618 L360,618" stroke="#1A1A1A" stroke-width="2.4"/>
+  <path d="M250,614 L346,614" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M268,640 C290,634 320,638 340,648 C322,660 286,664 260,654 Z" fill="#A8483C" stroke="#5C2824" stroke-width="1"/>
+  <path d="M262,662 C288,656 324,660 344,670 C326,682 284,684 258,674 Z" fill="#8C3A32" stroke="#5C2824" stroke-width="1"/>
+  <text x="248" y="636" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">plastic, shut</text>
+  <text x="218" y="706" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">No air. Heat stays in.</text>
 </svg>

@@ -1,19 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="320" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Heart and liver: smooth, wet, dark red. No spots. No bile sac.</text>
-  <path d="M40,80 C40,60 90,56 100,80 C108,100 80,118 52,110 Z" fill="#8C3A32"/>
-  <text x="36" y="140" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">LIVER</text>
-  <text x="36" y="158" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">smooth, wet, dark red</text>
-  <text x="36" y="174" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">or purple — animal's right</text>
-  <path d="M200,70 C200,54 250,50 258,74 C264,98 230,114 206,104 Z" fill="#8C3A32" stroke="#C62828" stroke-width="3"/>
-  <circle cx="220" cy="78" r="4" fill="#FFFFFF" stroke="none"/>
-  <circle cx="236" cy="88" r="4" fill="#F5D76E" stroke="none"/>
-  <circle cx="228" cy="98" r="3" fill="#FFFFFF" stroke="none"/>
-  <text x="188" y="140" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">many spots</text>
-  <text x="188" y="158" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">do not keep it</text>
-  <path d="M150,190 C150,176 190,172 198,194 C204,214 170,226 150,214 Z" fill="#B22222"/>
-  <text x="210" y="208" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HEART — same rule</text>
-  <rect x="16" y="236" width="368" height="68" rx="8" fill="#FFFFFF" stroke="#C62828" stroke-width="3"/>
-  <text x="28" y="260" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">NO BILE SAC. A deer does not have one.</text>
-  <text x="28" y="282" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Bad smell, or spots: do not keep the organ.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 530" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="530" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Heart and liver. No bile sac.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Keep them only if smooth, wet, and dark. No spots.</text>
+
+  <!-- HEART -->
+  <text x="24" y="62" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HEART</text>
+  <!-- cut vessels at the base -->
+  <path d="M78,78 L78,64 L92,64 L92,78" fill="#8C2F2F" stroke="#4A1010" stroke-width="1"/>
+  <path d="M96,80 L100,62 L114,66 L106,82" fill="#6E2424" stroke="#4A1010" stroke-width="1"/>
+  <!-- ventricles, apex down -->
+  <path d="M70,100 C48,84 40,112 46,140 C52,172 74,206 96,214 C118,206 146,172 150,138 C156,108 142,82 116,96 C100,86 84,88 70,100 Z" fill="#7A1E1E" stroke="#4A1010" stroke-width="1.4"/>
+  <!-- auricles -->
+  <path d="M58,108 C40,100 38,82 56,78 C72,76 74,96 64,110 Z" fill="#8C2F2F" stroke="#4A1010" stroke-width="1.1"/>
+  <path d="M128,104 C146,92 166,98 162,116 C158,132 140,128 128,114 Z" fill="#8C2F2F" stroke="#4A1010" stroke-width="1.1"/>
+  <!-- coronary groove and fat -->
+  <path d="M62,124 C84,136 116,134 142,118" stroke="#E6D3A1" stroke-width="4"/>
+  <path d="M62,124 C84,136 116,134 142,118" stroke="#5C1414" stroke-width="1"/>
+  <path d="M96,128 C100,160 104,186 108,206" stroke="#5C1414" stroke-width="1.3"/>
+  <!-- wet shine -->
+  <ellipse cx="78" cy="150" rx="14" ry="8" fill="#FFFFFF" opacity="0.28" stroke="none"/>
+  <path d="M70,146 Q78,140 88,148" stroke="#FFFFFF" stroke-width="1.2" opacity="0.7"/>
+  <text x="86" y="176" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">apex</text>
+  <text x="24" y="242" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">smooth, wet, dark</text>
+  <!-- check -->
+  <circle cx="168" cy="70" r="11" fill="#2E6F40" stroke-width="1"/>
+  <path d="M162,70 L166,75 L176,63" stroke="#FFFFFF" stroke-width="2.2"/>
+
+  <!-- fist scale -->
+  <path d="M24,268 C18,286 22,304 40,308 C58,312 70,296 68,278 C66,264 52,258 40,262 C32,254 26,256 24,268 Z" fill="#E0B07A" stroke-width="1.2"/>
+  <path d="M36,278 Q46,286 56,276" stroke="#C48A62" stroke-width="1"/>
+  <text x="78" y="290" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">about a fist</text>
+
+  <!-- LIVER -->
+  <text x="214" y="62" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">LIVER</text>
+  <!-- right and left lobes, caudate bump. Visceral face. -->
+  <path d="M236,96 C258,74 320,70 352,96 C372,116 374,160 352,184 C324,208 268,206 242,184 C220,164 216,128 236,96 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.4"/>
+  <path d="M300,86 C294,120 290,156 296,186" stroke="#3E1814" stroke-width="1.4"/>
+  <path d="M248,150 C236,142 230,124 240,112 C254,118 258,138 248,150 Z" fill="#5C2420" stroke="#3E1814" stroke-width="1"/>
+  <!-- wet -->
+  <ellipse cx="268" cy="130" rx="16" ry="7" fill="#FFFFFF" opacity="0.22" stroke="none"/>
+  <path d="M250,124 Q266,116 284,126" stroke="#FFFFFF" stroke-width="1.1" opacity="0.65"/>
+  <!-- where a gall bladder would sit: empty -->
+  <ellipse cx="318" cy="140" rx="16" ry="22" fill="none" stroke="#C62828" stroke-width="1.8" stroke-dasharray="4 2.5"/>
+  <path d="M308,132 L328,152 M328,132 L308,152" stroke="#C62828" stroke-width="2"/>
+  <!-- bile duct only, to a short bit of gut -->
+  <path d="M330,160 C346,176 358,176 368,168" stroke="#E0C15A" stroke-width="2.4"/>
+  <path d="M360,160 C372,156 380,166 372,176 C362,182 356,172 360,164" fill="#E09A78" stroke-width="1"/>
+  <circle cx="372" cy="78" r="11" fill="#2E6F40" stroke-width="1"/>
+  <path d="M366,78 L370,83 L380,71" stroke="#FFFFFF" stroke-width="2.2"/>
+  <text x="214" y="230" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">no bile sac</text>
+  <text x="214" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">Thin duct only. Do not dig.</text>
+
+  <!-- compare -->
+  <rect x="12" y="318" width="376" height="176" rx="8" fill="#FBF8F2" stroke-width="1.3"/>
+  <text x="24" y="340" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Same organs, two outcomes</text>
+
+  <!-- good -->
+  <path d="M40,400 C36,372 64,358 96,366 C128,356 156,378 150,410 C144,442 108,454 78,442 C52,430 42,418 40,400 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.2"/>
+  <ellipse cx="78" cy="392" rx="16" ry="6" fill="#FFFFFF" opacity="0.25" stroke="none"/>
+  <circle cx="168" cy="372" r="10" fill="#2E6F40" stroke-width="1"/>
+  <path d="M163,372 L166,376 L174,366" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="36" y="470" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">KEEP</text>
+  <text x="36" y="488" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">smooth, wet, dark red</text>
+
+  <!-- bad -->
+  <path d="M214,400 C210,372 238,358 270,366 C302,356 330,378 324,410 C318,442 282,454 252,442 C226,430 216,418 214,400 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.2"/>
+  <circle cx="248" cy="392" r="7" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="278" cy="408" r="6" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="300" cy="384" r="5" fill="#E7E0D4" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M256,424 C268,416 286,420 292,432 C280,440 262,436 256,424 Z" fill="#3E6B3A" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="236" cy="416" r="5" fill="#E6D48A" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="348" cy="372" r="10" fill="#C62828" stroke-width="1"/>
+  <path d="M343,367 L353,377 M353,367 L343,377" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="214" y="470" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">DO NOT KEEP</text>
+  <text x="214" y="488" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">spots, green, or pus</text>
+
+  <text x="24" y="516" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Bad smell too. Then do not eat the deer.</text>
 </svg>

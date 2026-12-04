@@ -1,13 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">On its back. Head slightly downhill. Hind legs spread.</text>
-  <path d="M48,150 C70,118 120,108 190,112 L300,118 C340,122 362,142 368,168 C340,186 300,178 250,174 L120,168 C80,164 52,160 48,150 Z" fill="#C4A574"/><circle cx="36" cy="138" r="16" fill="#EED2A4"/><path d="M150,112 L138,78" stroke="#C4A574" stroke-width="8"/><path d="M250,116 L268,80" stroke="#C4A574" stroke-width="8"/>
-  <path d="M36,154 L16,190" stroke="#1B6B93" stroke-width="3"/>
-  <path d="M16,190 L28,184 M16,190 L22,176" stroke="#1B6B93" stroke-width="3"/>
-  <text x="48" y="58" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">head downhill</text>
-  <path d="M300,174 L330,230" stroke="#C4A574" stroke-width="10"/>
-  <path d="M250,174 L230,230" stroke="#C4A574" stroke-width="10"/>
-  <path d="M236,210 L324,210" stroke="#8A6A42" stroke-width="6"/>
-  <text x="168" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">stick or rocks hold the hind legs open</text>
-  <text x="12" y="278" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Gloves on if you have them. No cut yet.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="460" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">On its back. Head downhill.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashed line: shallow cut, breastbone to pelvis.</text>
+
+  <!-- sloping ground, lower at the head -->
+  <path d="M16,248 L384,208 L384,228 L16,268 Z" fill="#D9C7A6" stroke="none"/>
+  <path d="M16,248 L384,208" stroke="#8A6A42" stroke-width="2"/>
+  <path d="M40,256 L56,252 M80,262 L96,258 M300,220 L316,216" stroke="#8A6A42" stroke-width="1"/>
+
+  <!-- downhill arrow -->
+  <path d="M48,78 L22,108" stroke="#1B6B93" stroke-width="2.4"/>
+  <path d="M22,108 L32,102 M22,108 L28,96" stroke="#1B6B93" stroke-width="2.4"/>
+  <text x="58" y="64" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">HEAD DOWNHILL</text>
+
+  <!-- hind legs, spread wide -->
+  <path d="M268,128 C300,96 332,70 348,62 C358,56 364,68 352,78 C328,96 296,118 276,138 Z" fill="#A67C52"/>
+  <path d="M344,58 L336,46 L344,44 L352,56 Z" fill="#2A241C"/>
+  <path d="M352,64 L362,50 L370,56 L360,70 Z" fill="#2A241C"/>
+  <path d="M268,196 C300,228 332,254 348,262 C358,268 364,256 352,246 C328,228 296,206 276,186 Z" fill="#A67C52"/>
+  <path d="M344,266 L336,278 L344,280 L352,268 Z" fill="#2A241C"/>
+  <path d="M352,260 L362,274 L370,268 L360,254 Z" fill="#2A241C"/>
+  <!-- stick between the hocks -->
+  <path d="M336,86 L344,250" stroke="#6B4A2E" stroke-width="6"/>
+  <path d="M336,86 L344,250" stroke="#3E2A1A" stroke-width="1"/>
+  <!-- rocks, the other way to brace a leg -->
+  <path d="M300,250 L318,242 L332,256 L310,266 Z" fill="#B7B1A6"/>
+  <path d="M314,258 L330,252 L338,266 L318,272 Z" fill="#9A948A"/>
+
+  <!-- front legs -->
+  <path d="M126,124 C108,102 88,86 74,80 C64,76 60,86 70,92 C86,102 108,116 124,132 Z" fill="#A67C52"/>
+  <path d="M68,76 L60,64 L68,62 L76,74 Z" fill="#2A241C"/>
+  <path d="M76,80 L84,66 L92,70 L84,84 Z" fill="#2A241C"/>
+  <path d="M126,186 C108,208 88,224 74,230 C64,234 60,224 70,218 C86,208 108,194 124,178 Z" fill="#A67C52"/>
+  <path d="M68,234 L60,246 L68,248 L76,236 Z" fill="#2A241C"/>
+  <path d="M76,230 L84,244 L92,240 L84,226 Z" fill="#2A241C"/>
+
+  <path d="M348,118 C364,104 378,114 372,130 C366,142 352,138 346,128 Z" fill="#F7F3EA"/>
+
+  <!-- body, head end a little lower than the rump -->
+  <path d="M86,158
+    C104,128 146,114 186,118
+    C236,112 292,116 332,132
+    C352,142 362,154 354,160
+    C360,170 348,182 328,188
+    C292,204 230,206 180,198
+    C136,192 104,180 86,158 Z" fill="#C4A574" stroke-width="2"/>
+  <path d="M130,156 C176,140 260,138 312,152 C262,170 176,172 130,160 Z" fill="#F7F3EA" stroke="none"/>
+  <path d="M150,124 L146,116 M196,118 L192,110 M250,118 L246,110 M300,128 L296,120" stroke="#6B4A2E" stroke-width="1.2"/>
+
+  <!-- last ribs, both sides -->
+  <path d="M168,128 C188,118 210,120 220,132" stroke="#5C564C" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <path d="M168,184 C188,194 210,192 220,180" stroke="#5C564C" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+  <!-- breastbone -->
+  <path d="M112,150 C134,144 156,146 168,156 C156,164 134,164 112,156 Z" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.1"/>
+  <path d="M120,154 L128,154 M136,154 L144,154 M152,156 L160,156" stroke="#5C564C" stroke-width="1"/>
+
+  <!-- aitch / pelvis -->
+  <path d="M308,146 C322,156 322,170 308,178" stroke="#E7E0D4" stroke-width="5"/>
+  <path d="M308,146 C322,156 322,170 308,178" stroke="#5C564C" stroke-width="1.2"/>
+
+  <!-- shallow cut preview -->
+  <path d="M168,156 C214,146 270,146 308,160" stroke="#C62828" stroke-width="2.3" stroke-dasharray="6 4"/>
+
+  <!-- head -->
+  <path d="M22,164 C16,148 30,132 52,130 C76,128 94,142 98,160 C94,178 70,190 48,184 C30,178 24,172 22,164 Z" fill="#C4A574" stroke-width="1.8"/>
+  <path d="M18,160 C14,166 16,176 28,176 C36,168 30,156 20,158 Z" fill="#1A1A1A" stroke="none"/>
+  <ellipse cx="70" cy="146" rx="4.2" ry="3.4" fill="#1A1A1A" stroke="none"/>
+  <path d="M78,128 C70,106 88,98 98,112 C90,124 84,130 78,128 Z" fill="#C4A574" stroke-width="1.4"/>
+  <path d="M82,126 C78,114 90,108 94,118 Z" fill="#E8B4A8" stroke="none"/>
+  <path d="M36,170 L54,168" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- glove: cuff, palm, three fingers, thumb -->
+  <path d="M28,312 L28,292 L40,292 L40,278 L48,278 L48,290 L56,274 L64,274 L64,292 L72,280 L80,284 L70,304 L52,316 C40,322 30,320 28,312 Z" fill="#F7F3EA" stroke="#2E6F40" stroke-width="1.8"/>
+  <path d="M28,306 L70,300" stroke="#2E6F40" stroke-width="1.2"/>
+  <path d="M44,292 L44,282 M52,290 L52,278 M62,292 L64,280" stroke="#2E6F40" stroke-width="1"/>
+
+  <text x="108" y="108" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">breastbone</text>
+  <text x="292" y="112" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">pelvis</text>
+  <text x="200" y="104" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">last rib</text>
+  <text x="188" y="176" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">shallow cut</text>
+  <text x="352" y="100" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stick</text>
+  <text x="300" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">or rocks</text>
+  <text x="86" y="318" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gloves, if you have them</text>
+  <text x="12" y="360" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Spread the hind legs so the belly stays open.</text>
+  <text x="12" y="380" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Head low: the paunch is not pressed on the cut.</text>
+  <text x="12" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Start the cut where the breastbone ends.</text>
+  <text x="12" y="430" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Same deer as the organ plate. Belly faces you.</text>
 </svg>

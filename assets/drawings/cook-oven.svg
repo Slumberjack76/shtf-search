@@ -1,14 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Oven finish: 275°F for 10 minutes. Then the bend test.</text>
-  <rect x="40" y="48" width="140" height="90" rx="6" fill="#FFFFFF" stroke="#1A1A1A"/>
-  <text x="56" y="78" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">275°F</text>
-  <text x="56" y="104" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">10 minutes</text>
-  <text x="200" y="80" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">quarter-inch strips</text>
-  <text x="200" y="102" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">after drying</text>
-  <path d="M60,170 Q120,150 180,190" stroke="#C45C4A" stroke-width="6"/>
-  <text x="200" y="180" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">cracks when bent</text>
-  <text x="200" y="200" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">does not snap in two</text>
-  <text x="16" y="236" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not make jerky from meat that gut contents soaked.</text>
-  <text x="16" y="260" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">If you are not sure it is fully dry, keep it cold.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 720" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="720" fill="#F4F1EA" stroke="none"/>
+  <text x="14" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Then 275°F for 10 minutes</text>
+  <text x="14" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">Dry first. Bend a cooled piece. It must stay one piece.</text>
+
+  <!-- oven -->
+  <rect x="16" y="60" width="200" height="230" rx="8" fill="#3A342C" stroke="#1A1A1A" stroke-width="1.6"/>
+  <rect x="30" y="76" width="172" height="150" rx="4" fill="#2A2622" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M40,84 L40,214 M192,84 L192,214" stroke="#5C564C" stroke-width="2"/>
+  <path d="M48,100 L80,100 M104,100 L128,100 M152,100 L176,100" stroke="#E7B3A8" stroke-width="0.8"/>
+  <path d="M66,148 L92,148 M118,148 L140,148 M158,148 L176,148" stroke="#E7B3A8" stroke-width="0.8"/>
+  <rect x="40" y="92" width="152" height="8" rx="1" fill="#6B4E32" stroke="none"/>
+  <rect x="40" y="140" width="152" height="8" rx="1" fill="#6B4E32" stroke="none"/>
+  <rect x="52" y="84" width="36" height="8" rx="2" fill="#8C3A32" stroke="none"/>
+  <rect x="96" y="84" width="40" height="8" rx="2" fill="#A8483C" stroke="none"/>
+  <rect x="144" y="84" width="32" height="8" rx="2" fill="#8C3A32" stroke="none"/>
+  <rect x="58" y="132" width="42" height="8" rx="2" fill="#A8483C" stroke="none"/>
+  <rect x="110" y="132" width="34" height="8" rx="2" fill="#8C3A32" stroke="none"/>
+  <rect x="152" y="132" width="28" height="8" rx="2" fill="#A8483C" stroke="none"/>
+  <rect x="30" y="240" width="172" height="36" rx="4" fill="#5C564C" stroke="#1A1A1A" stroke-width="1"/>
+  <circle cx="168" cy="258" r="8" fill="#C4B49A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="228" y="100" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">275°F</text>
+  <text x="228" y="132" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">10 minutes</text>
+  <text x="228" y="160" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">quarter-inch strips</text>
+  <text x="228" y="180" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">after they are dry</text>
+  <text x="228" y="208" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">flat on the rack</text>
+
+  <!-- bend test, the one that passes -->
+  <text x="14" y="320" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cooled piece. Bend it.</text>
+  <rect x="12" y="332" width="230" height="210" rx="8" fill="#FFFCF7" stroke="#2E6F40" stroke-width="1.6"/>
+  <path d="M36,430 C70,378 120,368 168,400 C196,418 210,450 200,478" fill="none" stroke="#5C2824" stroke-width="16" stroke-linecap="round"/>
+  <path d="M36,430 C70,378 120,368 168,400 C196,418 210,450 200,478" fill="none" stroke="#8C3A32" stroke-width="10" stroke-linecap="round"/>
+  <!-- cracks on the outside of the bend, not through -->
+  <path d="M78,392 L86,404" stroke="#3A1C18" stroke-width="1.4"/>
+  <path d="M90,384 L96,396" stroke="#3A1C18" stroke-width="1.2"/>
+  <path d="M98,378 L106,392" stroke="#3A1C18" stroke-width="1.4"/>
+  <path d="M110,374 L116,386" stroke="#3A1C18" stroke-width="1.2"/>
+  <path d="M120,372 L126,386" stroke="#3A1C18" stroke-width="1.4"/>
+  <path d="M132,374 L136,386" stroke="#3A1C18" stroke-width="1.2"/>
+  <path d="M142,378 L146,392" stroke="#3A1C18" stroke-width="1.4"/>
+  <path d="M60,418 C90,390 130,386 160,410" stroke="#5C2824" stroke-width="1"/>
+  <path d="M112,360 L124,372" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="128" y="356" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cracks</text>
+  <path d="M36,470 L52,486 L72,462" stroke="#2E6F40" stroke-width="2.6" fill="none"/>
+  <text x="24" y="508" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">stays one piece</text>
+  <text x="24" y="526" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">let it cool, then bend</text>
+
+  <!-- snapped, not this -->
+  <rect x="252" y="332" width="134" height="210" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M270,400 C290,378 318,372 336,388" fill="none" stroke="#8C3A32" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300,450 C322,468 344,456 356,436" fill="none" stroke="#8C3A32" stroke-width="10" stroke-linecap="round"/>
+  <path d="M328,404 L348,428 M348,404 L328,428" stroke="#C62828" stroke-width="2"/>
+  <text x="264" y="492" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">snapped in two</text>
+  <text x="264" y="514" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">not this</text>
+
+  <!-- do nots from the step -->
+  <rect x="12" y="560" width="376" height="70" rx="8" fill="#FFFCF7" stroke="#C62828" stroke-width="1.4"/>
+  <path d="M28,584 L44,600 M44,584 L28,600" stroke="#C62828" stroke-width="2"/>
+  <text x="54" y="592" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">No jerky if gut contents soaked the meat.</text>
+  <text x="54" y="614" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Not sure it is fully dry? Keep it cold.</text>
+  <text x="14" y="660" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Cracks when bent. Does not break in two.</text>
+  <text x="14" y="684" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">The oven step is after drying, on quarter-inch strips.</text>
 </svg>

@@ -1,35 +1,239 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="360" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Belly open. Head at the top. Red outline: do not cut.</text>
-  <path d="M78,40 C78,40 96,54 108,78 L116,250 C118,300 160,322 200,322 C240,322 284,300 286,250 L294,78 C306,54 322,40 322,40" stroke="#8A6A42" stroke-width="8" fill="#F7F3EA"/>
-  <text x="176" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">HEAD</text>
-  <ellipse cx="150" cy="86" rx="32" ry="22" fill="#F3C1C8"/>
-  <ellipse cx="248" cy="86" rx="32" ry="22" fill="#F3C1C8"/>
-  <path d="M184,78 C184,66 216,66 216,86 C216,104 184,104 184,78 Z" fill="#B22222"/>
-  <text x="132" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">lung</text>
-  <text x="188" y="90" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">heart</text>
-  <path d="M118,122 Q200,142 284,122" stroke="#5A5A5A" stroke-width="4"/>
-  <text x="158" y="118" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">diaphragm</text>
-  <path d="M122,150 C122,136 168,132 184,148 C196,166 172,190 140,188 C120,184 116,168 122,150 Z" fill="#8C3A32"/>
-  <text x="132" y="168" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">LIVER</text>
-  <rect x="8" y="148" width="108" height="52" rx="6" fill="#FFFFFF" stroke="#1A1A1A"/>
-  <text x="16" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">NO BILE SAC</text>
-  <text x="16" y="186" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Deer have none.</text>
-  <path d="M116,174 L122,160" stroke="#1A1A1A" stroke-width="1.5"/>
-  <path d="M204,148 C220,136 300,140 306,172 C312,214 286,240 232,236 C198,232 186,200 192,174 C196,158 196,150 204,148 Z" fill="#E6C98A" stroke="#C62828" stroke-width="3"/>
-  <text x="226" y="184" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">RUMEN</text>
-  <text x="214" y="202" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">stomach</text>
-  <text x="214" y="220" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">DON'T CUT</text>
-  <ellipse cx="156" cy="230" rx="36" ry="22" fill="#E7B4A8" stroke="#C62828" stroke-width="3"/>
-  <path d="M128,214 C118,228 124,248 146,244" stroke="#E7B4A8" stroke-width="8"/>
-  <text x="132" y="226" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">GUT</text>
-  <text x="124" y="244" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">DON'T CUT</text>
-  <path d="M188,248 C210,270 230,292 236,308" stroke="#E7B4A8" stroke-width="7"/>
-  <circle cx="240" cy="318" r="6" fill="none" stroke="#1B6B93" stroke-width="2"/>
-  <text x="252" y="322" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tie the anus</text>
-  <ellipse cx="150" cy="286" rx="20" ry="13" fill="#F5D76E" stroke="#C62828" stroke-width="3"/>
-  <text x="128" y="284" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">BLADDER</text>
-  <path d="M140,298 L118,318" stroke="#C62828" stroke-width="2"/>
-  <text x="16" y="336" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">bladder tube — do not cut</text>
-  <text x="12" y="354" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Kidneys sit on the spine, under these organs. Liver is on the animal's right.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 564" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="564" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="18" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Side cutaway. Head left.</text>
+  <text x="12" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Dashed red cuts are numbered. X means do not cut.</text>
+
+  <g transform="translate(0,34)">
+    <!-- far legs -->
+    <path d="M168,168 C176,198 170,230 176,262 C178,286 174,300 184,312 L164,316 L168,296 C164,274 158,252 152,230 C146,206 150,186 158,166 Z" fill="#B08968" stroke-width="1.5"/>
+    <path d="M300,150 C284,176 276,200 288,222 C296,236 292,258 290,286 L300,314 L280,316 L284,288 C280,258 272,236 264,216 C258,196 270,172 290,152 Z" fill="#B08968" stroke-width="1.5"/>
+    <!-- near legs -->
+    <path d="M142,164 C152,196 146,228 152,260 C154,284 150,302 160,314 L140,318 L144,296 C140,272 134,250 128,226 C122,202 126,180 136,162 Z" fill="#A67C52" stroke-width="1.8"/>
+    <path d="M324,146 C306,172 298,198 312,222 C322,238 316,262 314,290 L326,318 L304,320 L308,292 C304,262 296,238 286,216 C276,194 292,168 314,148 Z" fill="#A67C52" stroke-width="1.8"/>
+    <path d="M146,306 L164,310 L160,322 L142,320 Z" fill="#2A241C"/>
+    <path d="M310,310 L328,314 L322,326 L304,322 Z" fill="#2A241C"/>
+    <!-- dewclaws -->
+    <path d="M150,300 L146,292 M158,302 L164,294" stroke="#2A241C" stroke-width="1.4"/>
+    <path d="M314,304 L308,296 M324,306 L330,298" stroke="#2A241C" stroke-width="1.4"/>
+
+    <!-- tail, white underside -->
+    <path d="M352,108 C368,90 386,110 376,136 C370,152 356,148 350,130 Z" fill="#F7F3EA" stroke-width="1.6"/>
+    <path d="M358,112 C370,100 378,116 372,132" stroke="#C62828" stroke-width="1" stroke-dasharray="2 2"/>
+
+    <!-- body -->
+    <path d="M18,108 C12,98 20,86 36,82 C56,76 78,72 98,74 C112,70 122,78 126,90 C138,76 158,64 178,66 C214,60 258,66 300,64 C336,62 362,66 376,82 C388,98 386,120 376,138 C366,154 350,164 334,162 C318,176 300,170 292,158 C278,186 246,204 210,208 C176,212 152,202 140,186 C128,168 120,144 114,122 C104,130 82,136 60,128 C40,122 26,116 18,108 Z" fill="#C4A574" stroke-width="2.1"/>
+    <!-- hair ticks along the back -->
+    <path d="M160,66 L156,58 M188,64 L184,56 M330,66 L326,58 M348,74 L344,66" stroke="#6B4A2E" stroke-width="1.3"/>
+    <!-- shoulder and flank seams -->
+    <path d="M150,78 C146,110 138,146 132,172" stroke="#8A6A42" stroke-width="1.3"/>
+    <path d="M308,86 C300,118 304,146 318,162" stroke="#8A6A42" stroke-width="1.3"/>
+    <!-- white throat, kept off the mouth -->
+    <path d="M108,108 C98,118 84,120 74,112 C88,108 100,104 108,108 Z" fill="#F7F3EA" stroke="none"/>
+
+    <!-- ear -->
+    <path d="M108,68 C98,44 108,16 132,16 C152,18 152,48 134,70 C122,80 112,76 108,68 Z" fill="#C4A574" stroke-width="1.8"/>
+    <path d="M114,64 C108,46 118,30 132,30 C144,36 142,54 126,68 Z" fill="#E8B4A8" stroke="none"/>
+    <!-- nose, mouth, eye -->
+    <path d="M16,104 C12,110 14,120 26,120 C34,114 30,102 20,102 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M28,116 Q42,122 54,114" stroke="#1A1A1A" stroke-width="1.3"/>
+    <ellipse cx="84" cy="96" rx="5.2" ry="4.2" fill="#1A1A1A" stroke="none"/>
+    <circle cx="82.6" cy="95" r="1.2" fill="#F4F1EA" stroke="none"/>
+    <path d="M78,92 Q84,88 90,92" stroke="#1A1A1A" stroke-width="1.1"/>
+
+    <!-- backstrap: outside the spine, under the hide -->
+    <path d="M176,84 C214,70 270,68 328,76 L330,92 C272,84 214,86 178,98 Z" fill="#9E3A32" stroke-width="1.2"/>
+    <path d="M190,82 C230,74 280,74 320,82 M186,90 C230,82 286,82 324,90" stroke="#6E241C" stroke-width="1"/>
+
+    <!-- spinous processes, low, under the hide -->
+    <path d="M176,96 L179,82 L184,96 M192,96 L195,80 L200,96 M208,96 L211,80 L216,96 M224,96 L227,80 L232,96 M240,96 L243,82 L248,96 M256,96 L259,82 L264,96 M272,96 L275,84 L280,96 M288,96 L291,84 L296,96 M304,96 L307,86 L312,96" fill="#E7E0D4" stroke="#5C564C" stroke-width="1"/>
+
+    <!-- cavity window -->
+    <path d="M148,104 C176,90 236,88 292,94 C330,100 352,116 356,136 C360,156 346,176 312,186 C270,196 210,198 174,188 C152,178 136,156 140,132 C142,116 144,108 148,104 Z" fill="#F6EFE2" stroke="#5C4030" stroke-width="3"/>
+    <!-- wall-thickness ticks -->
+    <path d="M160,96 L154,88 M190,90 L186,80 M230,88 L230,78 M275,92 L275,82 M320,100 L324,90 M350,120 L360,114 M354,150 L366,150 M330,180 L336,190 M270,194 L270,206 M200,196 L196,208 M160,184 L150,194 M140,150 L128,150" stroke="#5C4030" stroke-width="1.2"/>
+
+    <g clip-path="url(#cav)">
+      <!-- ribs 1-13, last rib bolder -->
+      <path d="M150,102 Q144,140 156,168 M157.4,102 Q151.4,140 163.4,168 M164.8,102 Q158.8,140 170.8,168 M172.2,102 Q166.2,140 178.2,168 M179.6,102 Q173.6,140 185.6,168 M187,102 Q181,140 193,168 M194.4,102 Q188.4,140 200.4,168 M201.8,102 Q195.8,140 207.8,168 M209.2,102 Q203.2,136 215.2,162 M216.6,102 Q210.6,132 222.6,156 M224,102 Q218,128 230,150 M231.4,102 Q225.4,124 237.4,144" stroke="#8A8175" stroke-width="1.5"/>
+      <path d="M238.8,102 Q232,124 246,140" stroke="#1A1A1A" stroke-width="2.4"/>
+      <!-- sternum / breastbone -->
+      <path d="M150,166 C168,174 190,176 208,170 L206,160 C188,166 166,164 150,156 Z" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.2"/>
+      <path d="M158,164 L164,164 M170,166 L176,166 M182,168 L188,168 M194,168 L200,168" stroke="#5C564C" stroke-width="1"/>
+
+      <!-- lungs: left lung, cranial and caudal lobes -->
+      <path d="M152,114 C164,106 186,108 190,122 C192,134 174,140 158,132 C148,126 146,118 152,114 Z" fill="#F0C2BC" stroke="#A86862" stroke-width="1.2"/>
+      <path d="M160,126 C180,116 214,118 220,138 C224,156 198,166 174,158 C156,150 148,136 160,126 Z" fill="#E7B3AC" stroke="#A86862" stroke-width="1.2"/>
+      <path d="M168,124 C176,132 186,130 190,122" stroke="#C48A86" stroke-width="1"/>
+      <path d="M176,132 C188,140 200,138 208,128" stroke="#C48A86" stroke-width="1"/>
+
+      <!-- heart, apex down toward the breastbone -->
+      <path d="M170,146 C158,136 156,120 170,114 C180,110 194,114 198,128 C204,146 192,164 178,170 C166,172 160,160 170,146 Z" fill="#7A1E1E" stroke="#4A1010" stroke-width="1.3"/>
+      <path d="M166,128 C176,136 190,134 198,124" stroke="#5C1414" stroke-width="1.4"/>
+      <path d="M184,112 L188,104 L196,110" fill="#8C2F2F" stroke="#4A1010" stroke-width="1"/>
+      <ellipse cx="176" cy="132" rx="8" ry="4" fill="#FFFFFF" opacity="0.28" stroke="none"/>
+
+      <!-- diaphragm, dome toward the head -->
+      <path d="M176,172 C158,150 156,124 176,112 C196,102 226,104 240,116 C226,118 204,120 190,132 C176,146 172,160 184,172 Z" fill="#C47A6A" stroke="#7A4038" stroke-width="1.2"/>
+      <path d="M168,156 C184,140 206,132 230,124" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3.5"/>
+
+      <!-- liver, animal's right, just behind the diaphragm. No gall bladder. -->
+      <path d="M186,116 C208,106 250,110 258,132 C264,152 244,168 214,166 C192,164 174,148 178,130 C180,120 182,116 186,116 Z" fill="#6E2E28" stroke="#3E1814" stroke-width="1.2"/>
+      <path d="M210,128 C224,122 240,128 242,142" stroke="#5A241E" stroke-width="1"/>
+      <ellipse cx="214" cy="132" rx="10" ry="5" fill="#FFFFFF" opacity="0.22" stroke="none"/>
+      <!-- empty gall-bladder spot -->
+
+
+      <!-- kidneys in fat, right one more forward -->
+      <ellipse cx="236" cy="112" rx="18" ry="12" fill="#E6D3A1" stroke="#C4B078" stroke-width="1"/>
+      <path d="M228,108 C224,104 236,102 244,108 C250,116 244,124 234,124 C228,122 226,116 230,114 C234,118 238,116 236,110 C232,106 228,108 228,108 Z" fill="#8E3030" stroke="#4A1414" stroke-width="1"/>
+      <ellipse cx="300" cy="118" rx="18" ry="12" fill="#E6D3A1" stroke="#C4B078" stroke-width="1"/>
+      <path d="M292,114 C288,110 300,108 308,114 C314,122 308,130 298,130 C292,128 290,122 294,120 C298,124 302,122 300,116 C296,112 292,114 292,114 Z" fill="#8E3030" stroke="#4A1414" stroke-width="1"/>
+
+      <!-- tenderloin inside, under the lumbar spine -->
+      <path d="M248,108 C280,102 320,104 338,112 L336,122 C312,114 276,112 250,118 Z" fill="#B0453A" stroke="#6E241C" stroke-width="1"/>
+      <path d="M256,112 C290,108 322,110 334,116" stroke="#6E241C" stroke-width="0.8"/>
+
+      <!-- rumen / paunch, left abdomen, do not cut -->
+      <path d="M214,140 C234,124 278,126 294,148 C306,168 298,188 270,194 C240,200 216,184 210,166 C204,150 204,146 214,140 Z" fill="#C6A44A" stroke="#1A1A1A" stroke-width="1.4"/>
+      <path d="M214,140 C234,124 278,126 294,148 C306,168 298,188 270,194 C240,200 216,184 210,166 C204,150 204,146 214,140 Z" fill="none" stroke="#C62828" stroke-width="2.2" stroke-dasharray="5 3"/>
+      <g fill="#8C7330" stroke="none">
+        <circle cx="236" cy="150" r="1.3"/><circle cx="250" cy="144" r="1.3"/><circle cx="264" cy="152" r="1.3"/>
+        <circle cx="278" cy="146" r="1.3"/><circle cx="242" cy="164" r="1.3"/><circle cx="258" cy="170" r="1.3"/>
+        <circle cx="274" cy="176" r="1.3"/><circle cx="248" cy="156" r="1.3"/><circle cx="286" cy="162" r="1.3"/>
+      </g>
+
+      <!-- spleen on the left, flat on the paunch — not the liver -->
+      <path d="M226,126 C242,118 270,120 274,132 C262,140 236,138 224,130 Z" fill="#5C1C22" stroke="#3A1014" stroke-width="1"/>
+
+      <!-- reticulum against the diaphragm, honeycomb -->
+      <path d="M204,156 C214,146 234,148 238,162 C242,176 224,184 210,176 C198,168 196,162 204,156 Z" fill="#B08948" stroke="#1A1A1A" stroke-width="1.1"/>
+      <g fill="none" stroke="#6B4E24" stroke-width="0.8">
+        <path d="M209.6,160 L206,162.2 L202.4,160 L202.4,155.8 L206,153.6 L209.6,155.8 Z"/>
+        <path d="M217.6,156 L214,158.2 L210.4,156 L210.4,151.8 L214,149.6 L217.6,151.8 Z"/>
+        <path d="M217.6,166 L214,168.2 L210.4,166 L210.4,161.8 L214,159.6 L217.6,161.8 Z"/>
+        <path d="M225.6,160 L222,162.2 L218.4,160 L218.4,155.8 L222,153.6 L225.6,155.8 Z"/>
+      </g>
+
+      <!-- omasum, book pages -->
+      <ellipse cx="236" cy="158" rx="12" ry="10" fill="#A67C45" stroke="#1A1A1A" stroke-width="1"/>
+      <path d="M228,152 L228,166 M232,150 L232,166 M236,150 L236,168 M240,150 L240,166 M244,152 L244,164" stroke="#6B4E24" stroke-width="0.8"/>
+
+      <!-- abomasum along the floor -->
+      <path d="M214,174 C230,166 268,168 276,180 C280,190 260,196 232,192 C214,188 204,182 214,174 Z" fill="#D2B16A" stroke="#1A1A1A" stroke-width="1"/>
+
+      <!-- intestines, coiled low and rear, separate from the paunch -->
+      <g fill="#E09A78" stroke="#8A4E38" stroke-width="1">
+        <ellipse cx="318" cy="132" rx="11" ry="7"/>
+        <ellipse cx="334" cy="126" rx="9" ry="6"/>
+        <ellipse cx="340" cy="142" rx="12" ry="8"/>
+        <ellipse cx="322" cy="148" rx="11" ry="7"/>
+        <ellipse cx="348" cy="132" rx="8" ry="6"/>
+        <ellipse cx="330" cy="158" rx="10" ry="6"/>
+      </g>
+      <path d="M328,140 C334,132 344,134 346,144 C348,154 338,158 328,154 C318,150 320,140 328,138" fill="none" stroke="#A85A40" stroke-width="2"/>
+      <path d="M314,130 C332,122 356,128 358,146 C360,162 340,170 322,162 C308,154 306,138 314,130 Z" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="5 3"/>
+
+      <!-- rectum above the bladder, to the anus -->
+      <path d="M346,132 C356,128 364,132 368,144" fill="none" stroke="#C4896A" stroke-width="5"/>
+      <path d="M346,132 C356,128 364,132 368,144" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+
+      <!-- bladder in the pelvis, below the rectum -->
+      <ellipse cx="338" cy="176" rx="15" ry="10" fill="#E0C15A" stroke="#1A1A1A" stroke-width="1.3"/>
+      <ellipse cx="338" cy="176" rx="15" ry="10" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="4 2.5"/>
+      <ellipse cx="332" cy="173" rx="4" ry="2" fill="#FFFFFF" opacity="0.35" stroke="none"/>
+      <!-- urethra leaves the bladder ventrally. It is not the rectum. -->
+      <path d="M330,184 C324,194 318,200 310,202" fill="none" stroke="#C62828" stroke-width="3" stroke-dasharray="4 2.5"/>
+      <path d="M330,184 C324,194 318,200 310,202" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+
+      <!-- pelvis / aitch bone -->
+      <path d="M318,186 C332,198 352,196 360,182" fill="none" stroke="#E7E0D4" stroke-width="5"/>
+      <path d="M318,186 C332,198 352,196 360,182" fill="none" stroke="#5C564C" stroke-width="1.3"/>
+    </g>
+    <clipPath id="cav">
+      <path d="M148,104 C176,90 236,88 292,94 C330,100 352,116 356,136 C360,156 346,176 312,186 C270,196 210,198 174,188 C152,178 136,156 140,132 C142,116 144,108 148,104 Z"/>
+    </clipPath>
+
+    <!-- windpipe rings and food tube in the neck, outside the window -->
+    <path d="M96,118 C112,124 128,132 146,140" stroke="#E8E0D4" stroke-width="7"/>
+    <path d="M96,118 C112,124 128,132 146,140" stroke="#1A1A1A" stroke-width="1.1"/>
+    <path d="M100,116 L104,122 M108,118 L112,124 M116,120 L120,126 M124,122 L128,128 M132,124 L136,130 M140,126 L144,132" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M102,110 C120,114 136,120 154,128" stroke="#C4896A" stroke-width="4"/>
+    <path d="M102,110 C120,114 136,120 154,128" stroke="#1A1A1A" stroke-width="1"/>
+
+    <!-- cut 1: hide and belly wall, breastbone to pelvis -->
+    <path d="M176,198 C214,214 262,210 314,184" stroke="#C62828" stroke-width="2.3" stroke-dasharray="6 4"/>
+    <!-- cut 2: circle the anus -->
+    <circle cx="362" cy="148" r="9" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="3.5 2.5"/>
+    <!-- cord tie -->
+    <path d="M354,146 C348,140 348,154 356,150 C362,142 370,142 366,150 C372,156 362,158 358,152" fill="none" stroke="#5C4030" stroke-width="1.8"/>
+
+    <!-- pull-in arrow -->
+    <path d="M348,156 L328,164" stroke="#2E6F40" stroke-width="1.8"/>
+    <path d="M328,164 L336,160 M328,164 L334,170" stroke="#2E6F40" stroke-width="1.8"/>
+
+    <!-- number badges -->
+    <circle cx="164" cy="192" r="8" fill="#C62828" stroke="#1A1A1A" stroke-width="1"/>
+    <circle cx="376" cy="132" r="8" fill="#C62828" stroke="#1A1A1A" stroke-width="1"/>
+    <circle cx="156" cy="128" r="8" fill="#C62828" stroke="#1A1A1A" stroke-width="1"/>
+    <text x="164" y="196" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+    <text x="376" y="136" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+    <text x="156" y="132" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
+
+    <!-- X marks: paunch, gut, bladder. Shape plus the legend, not color alone. -->
+    <path d="M262,150 L272,160 M272,150 L262,160" stroke="#C62828" stroke-width="2"/>
+    <path d="M336,136 L346,146 M346,136 L336,146" stroke="#C62828" stroke-width="2"/>
+    <path d="M332,172 L342,182 M342,172 L332,182" stroke="#C62828" stroke-width="2"/>
+
+    <!-- hand for scale, between the legs, below the cut line -->
+    <path d="M196,254 C194,242 204,234 214,236 L218,220 C219,214 226,214 226,222 L224,238 L234,216 C236,210 244,210 242,218 L234,240 L246,222 C248,216 256,218 252,226 L240,244 L250,236 C256,234 260,240 254,246 L228,264 C214,272 200,266 196,254 Z" fill="#E0B07A" stroke="#1A1A1A" stroke-width="1.4"/>
+    <path d="M214,262 L240,196" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M240,196 L234,200 M240,196 L238,204" stroke="#1A1A1A" stroke-width="1"/>
+
+    <!-- labels on the drawing. Short, and off of one another. -->
+    <text x="186" y="52" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">BACKSTRAP</text>
+    <text x="262" y="116" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">tenderloin</text>
+    <text x="214" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">LAST RIB</text>
+    <text x="152" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">13 ribs</text>
+    <text x="156" y="78" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">lung</text>
+    <text x="168" y="154" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">HEART</text>
+    <text x="198" y="132" fill="#FFFFFF" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">LIVER</text>
+    <text x="236" y="136" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">spleen</text>
+    <text x="226" y="178" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">PAUNCH</text>
+    <text x="214" y="118" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">kidney</text>
+    <text x="318" y="140" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">GUT</text>
+    <text x="8" y="206" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">breastbone</text>
+    <path d="M78,202 L148,172" stroke="#1A1A1A" stroke-width="1"/>
+    <text x="168" y="214" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">start cut</text>
+    <text x="318" y="108" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">tie anus</text>
+    <text x="200" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hand</text>
+    <text x="186" y="300" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11">for scale</text>
+    <text x="118" y="104" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">diaphragm</text>
+
+    <!-- open paper left of the chest -->
+    <text x="8" y="158" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">food tube</text>
+    <text x="8" y="174" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">windpipe</text>
+    <text x="8" y="190" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">no bile sac</text>
+    <path d="M66,154 L66,142 L104,118" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M68,170 L68,156 L112,132" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M78,186 L130,170 L176,150 L204,138" stroke="#1A1A1A" stroke-width="1"/>
+    <ellipse cx="206" cy="136" rx="7" ry="5" fill="#F4F1EA" stroke="#C62828" stroke-width="1.5" stroke-dasharray="2.5 2"/>
+    <path d="M201,132 L211,140 M211,132 L201,140" stroke="#C62828" stroke-width="1.6"/>
+
+    <!-- open paper under the pelvis, right of the hand -->
+    <text x="248" y="236" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">bladder</text>
+    <text x="248" y="250" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">tube: do not cut</text>
+    <path d="M270,230 L332,184" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M292,246 L316,202" stroke="#C62828" stroke-width="1"/>
+  </g>
+
+  <text x="12" y="386" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">1  Hide and belly wall only, breastbone to pelvis.</text>
+  <text x="12" y="404" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">2  Circle the anus, tie it, pull it into the belly.</text>
+  <text x="12" y="422" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">3  Free the diaphragm, then windpipe and food tube.</text>
+  <text x="12" y="440" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">X  Do not cut paunch, gut, bladder, or the tube.</text>
+  <text x="12" y="458" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">No gall bladder. Deer do not have a bile sac.</text>
+  <text x="12" y="476" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Left side. Liver and forward kidney: animal's right.</text>
+  <text x="12" y="494" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Buck or doe: bladder tube is not the rectum.</text>
+  <text x="12" y="512" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Honeycomb = reticulum. Striped round = omasum.</text>
+  <text x="12" y="530" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Pale floor sac = abomasum, the true stomach.</text>
+  <text x="12" y="548" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Forward kidney, by the liver, is the right one.</text>
 </svg>

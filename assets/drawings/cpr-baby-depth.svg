@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 444" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Infant CPR, side view: baby on a firm table, heel of one hand presses the center of the chest about one third of its depth, then lets it come back up -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="444" fill="#F4F1EA" stroke="none"/>
   <ellipse cx="210" cy="262" rx="160" ry="8" fill="#D6D0C4" stroke="none"/>
 
   <!-- RESCUER standing behind the table, leaning in -->
@@ -57,4 +57,24 @@
 
   <!-- push down, let it come back up, over the chest -->
   <path d="M168,108 L168,146 M161,118 L168,106 L175,118 M161,136 L168,148 L175,136" fill="none" stroke="#1B6B93" stroke-width="4"/>
+
+  <rect x="8" y="10" width="150" height="34" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="16" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Firm surface</text>
+  <text x="16" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Baby on the back</text>
+  <path d="M40,44 L58,204" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <rect x="8" y="52" width="158" height="48" rx="3" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="16" y="70" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">About 1/3 of the chest</text>
+  <text x="16" y="90" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">About 1½ in (4 cm)</text>
+  <path d="M150,76 L164,120" fill="none" stroke="#1B6B93" stroke-width="1.3"/>
+
+  <!-- depth bracket beside the chest: full AP diameter and the 1/3 push -->
+  <path d="M12,292 H388" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="12" y="314" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Push, then let the chest rise</text>
+  <path d="M36,336 L36,400" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M28,336 H44 M28,400 H44" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M36,336 L36,358" fill="none" stroke="#C62828" stroke-width="5"/>
+  <text x="52" y="352" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1/3 · about 1½ in</text>
+  <text x="52" y="392" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">whole chest, front to back</text>
+  <text x="12" y="424" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Do not lean on the chest between pushes.</text>
 </svg>

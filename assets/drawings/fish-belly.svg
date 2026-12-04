@@ -1,12 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Belly from the vent to the gills. Scrape the blood line.</text>
-  <path d="M40,140 C80,90 190,86 280,116 C310,128 330,140 348,140 C330,152 310,164 280,176 C190,206 80,196 40,156 C28,148 28,148 40,140 Z" fill="#B7C9C4"/><path d="M40,140 L16,122 L22,148 L16,170 L40,156" fill="#8FB0B0"/><circle cx="310" cy="132" r="5" fill="#1A1A1A" stroke="none"/>
-  <path d="M90,168 L270,150" stroke="#1B6B93" stroke-width="3" stroke-dasharray="6 4"/>
-  <text x="90" y="196" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">slit from the vent up to the gills</text>
-  <rect x="16" y="214" width="368" height="70" rx="8" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="2"/>
-  <path d="M36,248 L180,248" stroke="#D6D0C4" stroke-width="8"/>
-  <path d="M36,248 L180,248" stroke="#8C3A32" stroke-width="3"/>
-  <text x="190" y="246" fill="#8C3A32" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">dark blood line under the spine</text>
-  <text x="190" y="266" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">scrape it out</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 828" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="828" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Slit from the vent up to the gills.</text>
+  <text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Head is left. Dashed red is a cut. X means do not cut.</text>
+  <defs>
+    <clipPath id="belly-body">
+      <path d="M78,214 C68,186 86,148 124,128 C168,106 226,100 282,110 C328,120 358,146 372,178 C380,198 374,222 356,236 C324,258 274,272 220,274 C158,276 108,262 90,240 C78,226 76,220 78,214 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- tail -->
+  <path d="M352,186 L394,128 L366,198 L394,268 L352,214 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M366,198 L394,128 M366,198 L394,268 M354,184 L378,156 M354,216 L378,238" stroke="#243628" stroke-width="1" fill="none"/>
+
+  <!-- body -->
+  <path d="M78,214 C68,186 86,148 124,128 C168,106 226,100 282,110 C328,120 358,146 372,178 C380,198 374,222 356,236 C324,258 274,272 220,274 C158,276 108,262 90,240 C78,226 76,220 78,214 Z" fill="#6E8B5E" stroke="none"/>
+  <g clip-path="url(#belly-body)">
+    <path d="M78,206 C70,178 90,140 128,122 C172,100 230,96 286,108 C332,118 362,146 374,176 L374,214 L78,214 Z" fill="#3E5344" stroke="none"/>
+    <path d="M108,236 C150,258 230,272 340,236 C290,262 190,270 130,252 C114,246 108,240 108,236 Z" fill="#D7C4A2" stroke="none"/>
+    <path d="M120,156 q9,5 0,11 M140,146 q9,5 0,11 M160,140 q9,5 0,11 M180,136 q9,5 0,11 M200,136 q9,5 0,11 M220,138 q9,5 0,11 M240,142 q9,5 0,11 M260,148 q9,5 0,11 M280,154 q9,5 0,11 M300,160 q9,5 0,11 M320,166 q9,5 0,11 M340,172 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+    <path d="M130,176 q9,5 0,11 M150,168 q9,5 0,11 M170,164 q9,5 0,11 M190,162 q9,5 0,11 M210,164 q9,5 0,11 M230,168 q9,5 0,11 M250,174 q9,5 0,11 M270,180 q9,5 0,11 M290,186 q9,5 0,11 M310,190 q9,5 0,11 M330,194 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+    <path d="M140,198 q9,5 0,11 M160,192 q9,5 0,11 M180,190 q9,5 0,11 M200,190 q9,5 0,11 M220,194 q9,5 0,11 M240,200 q9,5 0,11 M260,206 q9,5 0,11 M280,210 q9,5 0,11 M300,214 q9,5 0,11 M320,216 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+    <path d="M156,220 q9,5 0,11 M176,216 q9,5 0,11 M196,216 q9,5 0,11 M216,220 q9,5 0,11 M236,226 q9,5 0,11 M256,230 q9,5 0,11 M276,232 q9,5 0,11 M296,232 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+  </g>
+  <path d="M78,214 C68,186 86,148 124,128 C168,106 226,100 282,110 C328,120 358,146 372,178 C380,198 374,222 356,236 C324,258 274,272 220,274 C158,276 108,262 90,240 C78,226 76,220 78,214 Z" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+
+  <!-- mouth -->
+  <path d="M80,210 C104,218 126,214 140,204" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M82,218 C108,230 130,224 142,210" fill="#3A2A24" stroke="#1A1A1A" stroke-width="1.1"/>
+  <circle cx="98" cy="196" r="1.7" fill="#1A1A1A" stroke="none"/>
+
+  <!-- eye -->
+  <circle cx="124" cy="168" r="15" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1.6"/>
+  <circle cx="128" cy="168" r="7" fill="#1A1A1A" stroke="none"/>
+  <circle cx="125" cy="165" r="2.3" fill="#F7F4EE" stroke="none"/>
+
+  <!-- operculum, held open so the gills show -->
+  <path d="M146,152 C176,140 206,160 198,198 C192,226 164,224 150,198 C140,178 138,160 146,152 Z" fill="#7E9A66" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M168,164 C178,156 188,166 182,178" fill="none" stroke="#3E5344" stroke-width="1"/>
+  <!-- gill arches -->
+  <path d="M186,158 C200,172 200,198 186,216" stroke="#8E1C1C" stroke-width="2.4" fill="none"/>
+  <path d="M194,154 C210,170 210,202 194,222" stroke="#C62828" stroke-width="2.6" fill="none"/>
+  <path d="M202,160 C216,174 214,200 202,216" stroke="#A32020" stroke-width="2.2" fill="none"/>
+  <path d="M208,166 C220,178 218,198 208,210" stroke="#E07A6A" stroke-width="1.8" fill="none"/>
+
+  <!-- dorsal: gap at the nape so the skull stays bare -->
+  <path d="M196,116 L204,86 L214,114 L226,82 L236,112 L248,84 L260,116 L272,90 L284,120 L196,116 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M280,118 C308,78 348,92 362,136 C346,128 316,120 292,118 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M300,116 L306,92 M314,118 L318,96 M328,122 L330,104 M340,126 L342,112" stroke="#243628" stroke-width="1" fill="none"/>
+
+  <!-- pectoral, pelvic, anal -->
+  <path d="M198,200 C230,188 258,210 244,238 C220,224 204,216 198,204 Z" fill="#8AAA78" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M206,206 L236,200 M204,214 L230,214 M206,222 L224,226" stroke="#243628" stroke-width="0.8" fill="none"/>
+  <path d="M196,250 C210,278 238,274 228,246 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M248,262 C274,300 332,288 338,250 C310,260 274,266 254,260 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M270,274 L278,292 M286,270 L292,288 M302,264 L306,280" stroke="#243628" stroke-width="0.8" fill="none"/>
+
+  <!-- lateral line -->
+  <path d="M198,196 C240,204 300,198 356,184" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-dasharray="1.6 3.2"/>
+
+  <!-- vent, just in front of the anal fin -->
+  <ellipse cx="236" cy="268" rx="5" ry="3.4" fill="#1A1A1A" stroke="none"/>
+  <circle cx="236" cy="286" r="8" fill="#C62828" stroke="none"/>
+  <text x="236" y="290" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+  <text x="250" y="308" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">vent — start</text>
+
+  <!-- shallow belly slit, vent forward to the gills -->
+  <path d="M232,266 C196,276 160,270 132,246" fill="none" stroke="#C62828" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <path d="M132,246 L146,238 M132,246 L144,256" fill="none" stroke="#C62828" stroke-width="2"/>
+  <text x="12" y="70" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">2 cut toward the head</text>
+
+  <!-- knife: tip in the vent, handle below, edge kept shallow -->
+  <path d="M228,272 L150,348 L162,356 L240,280 Z" fill="#E6E6E6" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M232,274 L156,346" stroke="#F7F7F7" stroke-width="1.2" fill="none"/>
+  <path d="M148,344 L118,368 L132,380 L164,354 Z" fill="#8A5A32" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M124,366 L138,376" stroke="#5C3A20" stroke-width="1" fill="none"/>
+  <text x="168" y="348" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Tip only. Do not stab the gut.</text>
+
+  <text x="12" y="392" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Pull the guts. Scrape the blood line.</text>
+  <text x="12" y="412" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Opened cavity, head left. X means do not cut that part.</text>
+
+  <!-- cavity -->
+  <path d="M24,440 H376 V560 C376,600 320,620 300,668 H210 C190,616 80,596 24,560 Z" fill="#EFE6D4" stroke="#1A1A1A" stroke-width="1.6"/>
+  <text x="32" y="458" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gills</text>
+  <text x="332" y="458" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tail</text>
+
+  <!-- spine -->
+  <path d="M40,478 H340" stroke="#C8B496" stroke-width="8" fill="none"/>
+  <path d="M52,470 h10 v16 h-10 Z M78,470 h10 v16 h-10 Z M104,470 h10 v16 h-10 Z M130,470 h10 v16 h-10 Z M156,470 h10 v16 h-10 Z M182,470 h10 v16 h-10 Z M208,470 h10 v16 h-10 Z M234,470 h10 v16 h-10 Z M260,470 h10 v16 h-10 Z M286,470 h10 v16 h-10 Z M312,470 h10 v16 h-10 Z" fill="#E6D3B4" stroke="#8A8175" stroke-width="0.7"/>
+  <text x="300" y="498" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">spine</text>
+
+  <!-- kidney: scraped toward the gills, dark strip still under the tail half -->
+  <path d="M48,508 H188 V524 H48 Z" fill="#E7D3B0" stroke="#8A8175" stroke-width="0.8"/>
+  <path d="M188,508 H332 V524 H188 Z" fill="#5C1212" stroke="#3E1010" stroke-width="0.8"/>
+  <path d="M200,510 v12 M214,508 v16 M228,510 v12 M242,508 v16 M256,510 v12 M270,508 v16 M284,510 v12 M298,508 v14 M312,510 v12" stroke="#3E1010" stroke-width="0.9" fill="none"/>
+  <ellipse cx="176" cy="516" rx="18" ry="8" fill="#D8D8D8" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M192,516 H250" stroke="#8A8A8A" stroke-width="3.5" fill="none"/>
+  <circle cx="168" cy="516" r="8" fill="#C62828" stroke="none"/>
+  <text x="168" y="520" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
+  <text x="48" y="546" fill="#6B1E1E" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">blood line — scrape the dark strip</text>
+
+  <!-- swim bladder -->
+  <path d="M56,568 C120,548 250,548 330,568 C250,590 120,590 56,568 Z" fill="#F3E6C4" stroke="#8A8175" stroke-width="1.2"/>
+  <path d="M90,568 C150,560 240,560 310,570" stroke="#E4D4B0" stroke-width="2" fill="none"/>
+  <text x="150" y="572" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">swim bladder</text>
+
+  <!-- heart, liver, bile -->
+  <path d="M44,610 C40,600 46,590 56,592 C62,586 70,592 68,602 C72,592 82,594 78,606 C76,616 58,618 50,610 Z" fill="#7A1E1E" stroke="#3E1010" stroke-width="1"/>
+  <text x="40" y="636" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">heart</text>
+  <path d="M86,600 C78,620 86,668 140,674 C190,678 206,646 198,618 C190,594 150,586 118,594 C100,598 90,598 86,600 Z" fill="#A15A3A" stroke="#5C2E1C" stroke-width="1.1"/>
+  <path d="M110,620 C124,644 120,664 136,670" stroke="#7A3E28" stroke-width="1" fill="none"/>
+  <path d="M156,630 C150,644 156,662 172,660 C188,656 190,640 182,628 C176,618 160,618 156,630 Z" fill="#6B8F22" stroke="#1A1A1A" stroke-width="1.1"/>
+  <ellipse cx="170" cy="644" rx="4" ry="8" fill="#9BB84A" stroke="none"/>
+  <circle cx="170" cy="644" r="16" fill="none" stroke="#C62828" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M162,636 L178,652 M178,636 L162,652" stroke="#C62828" stroke-width="1.6" fill="none"/>
+  <circle cx="196" cy="630" r="8" fill="#C62828" stroke="none"/>
+  <text x="196" y="634" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">4</text>
+
+  <!-- stomach and intestine -->
+  <path d="M204,612 C226,596 262,606 256,634 C250,656 220,658 208,638 C200,622 196,618 204,612 Z" fill="#E7B89A" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M236,620 C242,608 252,606 254,616 M228,614 C232,602 242,600 244,610" stroke="#C48A6A" stroke-width="2.2" fill="none"/>
+  <path d="M248,650 C280,636 300,658 286,678 C270,696 236,682 242,666 C246,656 242,654 248,650 Z" fill="none" stroke="#C47A6A" stroke-width="7"/>
+  <path d="M248,650 C280,636 300,658 286,678 C270,696 236,682 242,666 C246,656 242,654 248,650 Z" fill="none" stroke="#C62828" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M258,658 L278,678 M278,658 L258,678" stroke="#C62828" stroke-width="1.6" fill="none"/>
+  <circle cx="300" cy="652" r="8" fill="#C62828" stroke="none"/>
+  <text x="300" y="656" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">5</text>
+
+  <!-- urinary bladder near the vent -->
+  <path d="M312,636 C304,652 312,670 330,668 C348,664 350,646 340,634 C332,624 316,624 312,636 Z" fill="#E7D7A8" stroke="#1A1A1A" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <path d="M320,644 L338,662 M338,644 L320,662" stroke="#C62828" stroke-width="1.6" fill="none"/>
+  <circle cx="354" cy="640" r="8" fill="#C62828" stroke="none"/>
+  <text x="354" y="644" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">6</text>
+  <text x="300" y="700" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">vent</text>
+  <path d="M318,692 L300,674" stroke="#1A1A1A" stroke-width="1.1" fill="none"/>
+
+  <!-- pull arrow leaves the open belly -->
+  <path d="M230,690 L230,728" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M230,728 L218,716 M230,728 L242,716" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <text x="44" y="734" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull the guts out</text>
+
+  <text x="12" y="764" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1 Vent. 2 Shallow slit to the gills.</text>
+  <text x="12" y="786" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">3 Blood line under the spine. Scrape it.</text>
+  <text x="12" y="808" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">4 bile, 5 gut, 6 bladder. Do not cut.</text>
+
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 575" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Pack the wound: close-up of the upper thigh near the hip, pants cut open; rescuer fingers push gauze into a small slit wound while the other hand feeds the roll -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="575" fill="#F4F1EA" stroke="none"/>
   <ellipse cx="210" cy="262" rx="200" ry="8" fill="#D6D0C4" stroke="none"/>
 
   <!-- PATIENT: hip and upper thigh lying flat, hip to the left -->
@@ -61,4 +61,66 @@
 
   <!-- push arrow -->
   <path d="M232,64 L248,116 M236,108 L249,118 L256,104" fill="none" stroke="#1B6B93" stroke-width="4"/>
+
+  <!-- On-figure callouts in the open paper above the hands -->
+  <rect x="146" y="8" width="118" height="36" rx="3" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="154" y="23" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Pack to the</text>
+  <text x="154" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bleeding spot</text>
+  <path d="M200,44 L192,128" fill="none" stroke="#1B6B93" stroke-width="1.4"/>
+
+  <rect x="272" y="8" width="118" height="36" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="280" y="23" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Gauze or</text>
+  <text x="280" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">clean cloth</text>
+  <path d="M330,44 L312,92" fill="none" stroke="#1A1A1A" stroke-width="1.3"/>
+
+  <path d="M12,292 H388" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="12" y="312" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cutaway: fill the hole, then press</text>
+
+  <!-- skin block -->
+  <path d="M16,336 L78,336 C86,336 90,346 96,358 L124,358 C130,346 134,336 142,336 L196,336 L196,470 L16,470 Z" fill="#EED2A4"/>
+  <path d="M16,352 L78,352 C84,352 88,358 92,366" fill="none" stroke="#E2BB82" stroke-width="3"/>
+  <!-- cavity -->
+  <path d="M96,358 C90,390 84,424 92,456 L128,456 C136,424 130,390 124,358 Z" fill="#5A3A32"/>
+  <!-- gauze folds packed to the bottom -->
+  <path d="M100,372 C108,366 118,366 122,374 C114,378 106,378 100,372 Z" fill="#FFFFFF"/>
+  <path d="M98,390 C108,382 122,384 126,394 C116,400 104,398 98,390 Z" fill="#FFFFFF"/>
+  <path d="M96,410 C108,402 124,404 128,416 C116,422 102,420 96,410 Z" fill="#FFFFFF"/>
+  <path d="M98,432 C110,424 124,428 126,440 C114,446 102,444 98,432 Z" fill="#FFFFFF"/>
+  <!-- bleeding spot at the base, touched by the last gauze -->
+  <circle cx="112" cy="452" r="5" fill="#C62828" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M108,452 L116,452 M112,448 L112,456" fill="none" stroke="#F4F1EA" stroke-width="1.2"/>
+  <rect x="136" y="440" width="52" height="18" rx="2" fill="#F4F1EA" stroke="#C62828" stroke-width="1.2"/>
+  <text x="144" y="453" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bleed</text>
+  <path d="M136,449 L118,452" fill="none" stroke="#C62828" stroke-width="1.2"/>
+  <text x="136" y="400" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gauze</text>
+  <path d="M136,392 L126,400" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- then press, small -->
+  <path d="M16,530 L70,522 L110,522 L120,534 L110,550 L24,550 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M36,520 C48,510 78,508 92,518 C80,522 52,524 36,520 Z" fill="#EED2A4"/>
+  <path d="M44,508 C56,498 80,496 90,506 C76,510 54,512 44,508 Z" fill="#E2BB82"/>
+  <path d="M78,492 L78,508" fill="none" stroke="#1B6B93" stroke-width="3"/>
+  <path d="M72,502 L78,510 L84,502" fill="none" stroke="#1B6B93" stroke-width="2.2"/>
+  <text x="128" y="536" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Then press.</text>
+  <text x="128" y="552" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Leave it in.</text>
+
+  <!-- body map: neck, armpit, groin -->
+  <ellipse cx="318" cy="348" rx="18" ry="20" fill="#EED2A4"/>
+  <path d="M308,366 L328,366 L330,388 L306,388 Z" fill="#EED2A4"/>
+  <path d="M286,392 C300,378 336,378 350,392 L358,468 C340,478 296,478 278,468 Z" fill="#F5D76E"/>
+  <path d="M286,400 L248,418 L254,432 L292,416 Z" fill="#EED2A4"/>
+  <path d="M350,400 L388,418 L382,432 L344,416 Z" fill="#EED2A4"/>
+  <path d="M300,468 L308,492 L328,492 L336,468" fill="#A8C2CC"/>
+  <!-- 1 neck, on the side, not a band -->
+  <circle cx="326" cy="376" r="8" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="322" y="380" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1</text>
+  <!-- 2 armpit, in the hollow under the arm -->
+  <circle cx="286" cy="412" r="8" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="282" y="416" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">2</text>
+  <!-- 3 groin crease -->
+  <circle cx="318" cy="470" r="8" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <text x="314" y="474" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">3</text>
+
+  <text x="248" y="516" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1 neck  2 armpit  3 groin</text>
+  <text x="248" y="534" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">No band on the neck.</text>
 </svg>

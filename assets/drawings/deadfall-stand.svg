@@ -1,11 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Upright on the ground. Release hooked. Log's low end down.</text>
-  <path d="M16,230 L380,230" stroke="#8A6A42" stroke-width="3"/>
-  <path d="M150,70 L190,58 L330,210 L300,230 L168,100 Z" fill="#8A6A42"/>
-  <path d="M96,230 L96,150 L118,132 L118,176 L104,176 L104,196 L118,196 L118,230 Z" fill="#E7D3A8"/>
-  <path d="M40,188 L112,140" stroke="#C4A574" stroke-width="8"/>
-  <text x="20" y="128" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">release notch on the bevel</text>
-  <text x="16" y="260" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">The upright only touches the ground and the other sticks.</text>
-  <text x="16" y="282" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Do not stake it. The low end of the log is on the ground.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 740" aria-hidden="true">
+<rect width="400" height="740" fill="#F4F1EA" stroke="none"/>
+<text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Stand it so the sticks make a 4.</text>
+<text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Upright on the ground, just outside the fall.</text>
+<line x1="16" y1="470" x2="384" y2="470" stroke="#5C4030" stroke-width="2.5"/>
+<path d="M24,470 l-3,10 M30,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M46,470 l-3,10 M52,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M68,470 l-3,10 M74,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M90,470 l-3,10 M96,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M112,470 l-3,10 M118,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M134,470 l-3,10 M140,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M156,470 l-3,10 M162,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M178,470 l-3,10 M184,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M200,470 l-3,10 M206,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M222,470 l-3,10 M228,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M244,470 l-3,10 M250,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M266,470 l-3,10 M272,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M288,470 l-3,10 M294,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M310,470 l-3,10 M316,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M332,470 l-3,10 M338,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M354,470 l-3,10 M360,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M376,470 l-3,10 M382,470 l2,8" fill="none" stroke="#6B7A45" stroke-width="1.1"/>
+<path d="M262,136 L312,110 L368,440 L392,470 L338,470 L286,188 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="2"/>
+<ellipse cx="278" cy="148" rx="22" ry="16" fill="#A67C4E" stroke="#1A1A1A" stroke-width="1.4"/>
+<ellipse cx="278" cy="148" rx="12" ry="8" fill="none" stroke="#5C3A1E" stroke-width="1"/>
+<ellipse cx="278" cy="148" rx="5" ry="3" fill="none" stroke="#5C3A1E" stroke-width="0.8"/>
+<path d="M300,128 Q340,240 360,430" fill="none" stroke="#5C3A1E" stroke-width="1.2"/>
+<path d="M338,470 L368,440 L392,470 Z" fill="#6B4423" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M22,375 L280,375 L316,386 L280,397 L22,397 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.8"/>
+<path d="M40,375 L40,391 L72,375 Z" fill="#F4F1EA" stroke="#C62828" stroke-width="1.5" stroke-dasharray="4 2"/>
+<path d="M22,375 L40,375 L40,381 L22,381 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M72,375 L280,375 L276,381 L76,381 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M223.0,231.0 L255.0,257.0 L255.0,372 L235.0,372 L235.0,400 L255.0,400 L255.0,470 L223.0,470 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="2"/>
+<path d="M223.0,231.0 L223.0,470 L233.0,470 L233.0,239.0 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M223.0,231.0 L255.0,257.0 L255.0,372 L235.0,372 L235.0,400 L255.0,400 L255.0,470 L223.0,470 Z" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="223" y1="470" x2="255" y2="470" stroke="#2E6F40" stroke-width="3"/>
+<path d="M223.0,231.0 L255.0,257.0" fill="none" stroke="#C62828" stroke-width="1.7" stroke-dasharray="4 2"/>
+<path d="M45.8,379.4 L65.3,361.1 L84.8,342.8 L104.3,324.4 L123.8,306.1 L143.3,287.8 L162.8,269.4 L182.3,251.1 L201.8,232.8 L221.3,214.4 L240.8,196.1 L260.3,177.8 L279.8,159.4 L292.2,172.6 L273.4,190.2 L254.7,207.8 L221.9,224.4 L207.9,251.8 L163.5,293.6 L109.6,344.2 L62.8,388.2 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.8"/>
+<path d="M207.9,251.8 L221.9,224.4 L254.7,207.8" fill="none" stroke="#C62828" stroke-width="1.6" stroke-dasharray="4 2"/>
+<path d="M80,360 L164,280" fill="none" stroke="#6B4423" stroke-width="1"/>
+<path d="M91,343 L148,291" fill="none" stroke="#6B4423" stroke-width="0.9"/>
+<path d="M229,271 L229,364" fill="none" stroke="#6B4423" stroke-width="1"/>
+<path d="M237,293 L237,366" fill="none" stroke="#6B4423" stroke-width="0.9"/>
+<path d="M263.9847851214982,241.95708962922993 L277.9847851214982,255.95708962922993 M277.9847851214982,241.95708962922993 L263.9847851214982,255.95708962922993" fill="none" stroke="#C62828" stroke-width="2.2"/>
+<line x1="286.0" y1="166.0" x2="78.0" y2="112.0" stroke="#1A1A1A" stroke-width="1.2"/>
+<circle cx="286.0" cy="166.0" r="2.4" fill="#1A1A1A" stroke="none"/>
+<text x="12" y="108" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">short tip</text>
+<text x="12" y="126" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">props the log</text>
+<line x1="221.9" y1="224.4" x2="158.0" y2="204.0" stroke="#1A1A1A" stroke-width="1.2"/>
+<circle cx="221.9" cy="224.4" r="2.4" fill="#1A1A1A" stroke="none"/>
+<text x="12" y="214" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">notch on the bevel</text>
+<line x1="42.0" y1="381.0" x2="72.0" y2="416.0" stroke="#1A1A1A" stroke-width="1.2"/>
+<circle cx="42.0" cy="381.0" r="2.4" fill="#1A1A1A" stroke="none"/>
+<text x="12" y="432" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">long end</text>
+<text x="12" y="450" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">in the hook</text>
+<line x1="231.0" y1="470.0" x2="36.0" y2="508.0" stroke="#1A1A1A" stroke-width="1.2"/>
+<circle cx="231.0" cy="470.0" r="2.4" fill="#1A1A1A" stroke="none"/>
+<text x="12" y="506" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">flat foot</text>
+<text x="12" y="524" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">on the ground</text>
+<line x1="360.0" y1="468.0" x2="330.0" y2="500.0" stroke="#1A1A1A" stroke-width="1.2"/>
+<circle cx="360.0" cy="468.0" r="2.4" fill="#1A1A1A" stroke="none"/>
+<text x="248" y="498" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">low end</text>
+<text x="248" y="516" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">on the ground</text>
+<text x="12" y="558" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">The upright touches only three things:</text>
+<text x="12" y="580" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">the ground, the release, and the bait.</text>
+<text x="12" y="604" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Not the log. A stake here would hold the log up.</text>
+<text x="12" y="640" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1 ground</text>
+<text x="118" y="640" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2 release</text>
+<text x="250" y="640" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">3 bait</text>
+<path d="M12,658 L78,658" stroke="#2E6F40" stroke-width="3"/>
+<path d="M118,656 L172,674" stroke="#1A1A1A" stroke-width="2.2"/>
+<path d="M250,658 L320,658" stroke="#C9956A" stroke-width="6"/>
+<path d="M250,658 L320,658" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="690" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Those three sticks are the 4.</text>
+<text x="12" y="712" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Hook the release before you add the weight.</text>
 </svg>

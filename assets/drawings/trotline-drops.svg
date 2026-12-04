@@ -1,15 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Short droppers, fixed so they cannot slide or wrap.</text>
-  <rect x="16" y="48" width="368" height="150" fill="#D7E6EE" stroke="#1B6B93"/>
-  <path d="M40,80 L360,80" stroke="#1A1A1A" stroke-width="3"/>
-  <path d="M90,80 L90,140" stroke="#C62828" stroke-width="2"/>
-  <path d="M180,80 L180,145" stroke="#C62828" stroke-width="2"/>
-  <path d="M270,80 L270,136" stroke="#C62828" stroke-width="2"/>
-  <path d="M90,146 L104,136" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M180,151 L194,141" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M270,142 L284,132" stroke="#1A1A1A" stroke-width="2"/>
-  <text x="16" y="224" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Each dropper is shorter than half the gap to the next.</text>
-  <text x="16" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Tie them so they cannot slide on the main line.</text>
-  <text x="16" y="270" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">A stone can hold the line down. Bait each hook.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" aria-hidden="true">
+  <rect width="400" height="620" fill="#F4F1EA"/>
+  <text x="12" y="22" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Short droppers. Fixed so they cannot slide.</text>
+  <text x="12" y="40" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Each dropper is shorter than half the gap to the next.</text>
+
+  <!-- water field -->
+  <rect x="10" y="70" width="380" height="250" rx="4" fill="#9EC4D4" stroke="#1B6B93" stroke-width="1.2"/>
+  <path d="M30,92 L78,86 M248,96 L330,90" fill="none" stroke="#1B6B93" stroke-width="1.2"/>
+
+  <!-- main line -->
+  <path d="M36,120 L364,120" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+  <text x="318" y="108" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">main line</text>
+
+  <!-- gap bracket -->
+  <path d="M100,84 L200,84" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M100,78 L100,90 M200,78 L200,90" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="138" y="108" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">gap</text>
+
+  <!-- stopper bumps and hitches at three stations -->
+  <ellipse cx="92" cy="120" rx="5" ry="7" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="108" cy="120" rx="5" ry="7" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="192" cy="120" rx="5" ry="7" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="208" cy="120" rx="5" ry="7" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="292" cy="120" rx="5" ry="7" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="308" cy="120" rx="5" ry="7" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+
+  <!-- droppers, length 46, gap is 100, half is 50, so 46 is under half -->
+  <path d="M100,120 L100,166" stroke="#5C3A1E" stroke-width="2.4"/>
+  <path d="M200,120 L200,166" stroke="#5C3A1E" stroke-width="2.4"/>
+  <path d="M300,120 L300,166" stroke="#5C3A1E" stroke-width="2.4"/>
+  <!-- hooks: bend, point, barb -->
+  <path d="M100,166 C112,166 116,176 106,180" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M106,180 L110,174" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M200,166 C212,166 216,176 206,180" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M206,180 L210,174" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M300,166 C312,166 316,176 306,180" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M306,180 L310,174" stroke="#1A1A1A" stroke-width="1.4"/>
+  <!-- bait: short worm on each hook -->
+  <path d="M104,174 C110,168 116,180 112,184" fill="none" stroke="#6E5434" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M204,174 C210,168 216,180 212,184" fill="none" stroke="#6E5434" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M304,174 C310,168 316,180 312,184" fill="none" stroke="#6E5434" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="322" y="188" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">bait</text>
+
+  <!-- dropper length bracket -->
+  <path d="M78,120 L78,166" stroke="#2E6F40" stroke-width="1.4"/>
+  <path d="M72,120 L84,120 M72,166 L84,166" stroke="#2E6F40" stroke-width="1.4"/>
+  <text x="28" y="148" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">&lt; 1/2</text>
+
+  <!-- reach arcs: radius about the dropper, they do not meet -->
+  <path d="M100,166 A46,46 0 0 1 146,166" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <path d="M200,166 A46,46 0 0 0 154,166" fill="none" stroke="#1A1A1A" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="118" y="214" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">cannot touch</text>
+
+  <!-- stone -->
+  <path d="M250,120 L250,150" stroke="#1A1A1A" stroke-width="2"/>
+  <path d="M238,150 L262,146 L266,168 L234,172 Z" fill="#6A6A6A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="218" y="190" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">stone</text>
+
+  <!-- too long: two droppers each longer than half the gap, arcs cross -->
+  <rect x="22" y="224" width="356" height="86" rx="3" fill="#F4F1EA" stroke="#C62828" stroke-width="1.3"/>
+  <text x="30" y="242" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TOO LONG</text>
+  <path d="M36,256 L106,256" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M36,250 L36,262 M106,250 L106,262" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="112" y="260" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">gap</text>
+  <path d="M36,264 L36,304" stroke="#C62828" stroke-width="2" stroke-dasharray="4 2"/>
+  <path d="M106,264 L106,304" stroke="#C62828" stroke-width="2" stroke-dasharray="4 2"/>
+  <path d="M36,304 Q56,276 76,300" fill="none" stroke="#C62828" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <path d="M106,304 Q86,276 66,300" fill="none" stroke="#C62828" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <path d="M66,286 L78,298 M78,286 L66,298" stroke="#C62828" stroke-width="2"/>
+  <text x="172" y="272" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Longer than half the gap.</text>
+  <text x="172" y="292" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">The hooks can meet.</text>
+
+  <!-- knot close-up -->
+  <text x="12" y="344" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Tie it so the dropper cannot slide.</text>
+
+  <rect x="10" y="354" width="184" height="150" rx="4" fill="#E6E0D4" stroke="#2E6F40" stroke-width="1.6"/>
+  <text x="18" y="374" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FIXED</text>
+  <path d="M28,420 L170,420" stroke="#1A1A1A" stroke-width="5"/>
+  <!-- two stoppers -->
+  <ellipse cx="60" cy="420" rx="7" ry="10" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="110" cy="420" rx="7" ry="10" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <!-- hitch: two turns on the line, trapped between the stoppers -->
+  <path d="M72,420 C72,402 98,402 98,420 C98,438 72,438 72,420" fill="none" stroke="#C45C26" stroke-width="2.6"/>
+  <path d="M80,420 C80,410 94,410 94,420 C94,430 80,430 80,420" fill="none" stroke="#C45C26" stroke-width="2.2"/>
+  <path d="M87,432 L87,468" stroke="#C45C26" stroke-width="2.6"/>
+  <path d="M60,404 L60,394 L110,394 L110,404" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="62" y="388" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">stoppers</text>
+  <text x="108" y="456" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hitch</text>
+  <text x="18" y="490" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cannot slide</text>
+
+  <rect x="206" y="354" width="184" height="150" rx="4" fill="#E6E0D4" stroke="#C62828" stroke-width="1.6"/>
+  <text x="214" y="374" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">NOT THIS</text>
+  <path d="M224,420 L370,420" stroke="#1A1A1A" stroke-width="5"/>
+  <ellipse cx="290" cy="420" rx="16" ry="18" fill="none" stroke="#C62828" stroke-width="2.4"/>
+  <path d="M290,438 L290,468" stroke="#C62828" stroke-width="2.4"/>
+  <path d="M250,408 L330,408" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M250,408 L258,402 L258,414 Z" fill="#C62828"/>
+  <path d="M330,408 L322,402 L322,414 Z" fill="#C62828"/>
+  <path d="M336,396 L350,410 M350,396 L336,410" stroke="#C62828" stroke-width="2.2"/>
+  <text x="214" y="490" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">a loop can slide</text>
+
+  <text x="12" y="530" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Two knots on the main line trap the dropper hitch.</text>
+  <text x="12" y="550" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Half of the gap, twice, would let hooks meet.</text>
+  <text x="12" y="570" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Shorter than half: they cannot wrap each other.</text>
+  <text x="12" y="596" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Bait each hook. A stone can hold the line down.</text>
 </svg>

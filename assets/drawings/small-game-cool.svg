@@ -1,13 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="260" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cool it at once. Cook rabbit or squirrel to 165°F.</text>
-  <ellipse cx="100" cy="110" rx="60" ry="28" fill="#EED2A4"/>
-  <path d="M40,70 L40,40 L160,40 L160,70" stroke="#D6D0C4" stroke-width="4"/>
-  <text x="48" y="36" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">shade, air</text>
-  <path d="M230,40 L250,100" stroke="#1B6B93" stroke-width="3"/>
-  <circle cx="230" cy="36" r="10" fill="#FFFFFF" stroke="#1B6B93"/>
-  <ellipse cx="270" cy="120" rx="50" ry="28" fill="#C45C4A"/>
-  <text x="230" y="168" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">165°F in the center</text>
-  <text x="16" y="214" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cool the carcass first. Then cook it through.</text>
-  <text x="16" y="240" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Color is not the test. The center has to reach 165°F.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="560" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Cool it at once. Then cook to 165°F.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Thickest meat. Not on bone. Color is not the test.</text>
+
+  <!-- shade canopy -->
+  <path d="M20,86 L150,70 L168,150 L28,160 Z" fill="#D9D0C0" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="48" y="118" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">shade</text>
+  <!-- sun, not used -->
+  <circle cx="188" cy="78" r="12" fill="#F4F1EA" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M188,60 L188,54 M188,102 L188,96 M170,78 L164,78 M212,78 L206,78 M176,66 L172,62 M204,94 L208,98 M176,90 L172,94 M204,62 L208,58" stroke="#C62828" stroke-width="1.3"/>
+  <path d="M178,68 L198,88 M198,68 L178,88" stroke="#C62828" stroke-width="1.8"/>
+  <text x="206" y="82" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">not the sun</text>
+
+  <!-- hanging stick. Hind legs hooked over it. Head and feet already off. -->
+  <path d="M28,148 L168,148" stroke="#6B4E32" stroke-width="5"/>
+  <path d="M48,140 C42,148 46,162 58,164 L74,160 C80,152 76,140 64,138 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.2"/>
+  <path d="M112,140 C106,148 110,162 122,164 L138,160 C144,152 140,140 128,138 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.2"/>
+  <path d="M54,162 C46,184 44,206 56,220 L76,214 C80,192 76,172 72,162 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.3"/>
+  <path d="M126,162 C136,184 140,206 128,222 L106,214 C102,192 106,172 110,162 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.3"/>
+  <path d="M60,180 C68,196 66,210 58,216" stroke="#C98B80" stroke-width="1.2"/>
+  <path d="M122,180 C116,198 118,212 126,218" stroke="#B86A62" stroke-width="1.2"/>
+  <path d="M50,214 C44,230 48,248 66,254 L118,254 C136,248 140,230 132,214 L108,208 L74,208 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.3"/>
+  <path d="M58,250 C50,276 48,314 62,342 L80,354 L108,354 L124,342 C140,314 138,274 126,250 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.3"/>
+  <path d="M72,262 L114,262 L108,332 L78,332 Z" fill="#5C302C" stroke="#3A1E1C" stroke-width="1.1"/>
+  <path d="M90,268 L92,326" stroke="#E7E0D4" stroke-width="2.6"/>
+  <path d="M88,278 L88,286 M88,296 L88,304 M88,314 L88,322" stroke="#5C564C" stroke-width="1.3"/>
+  <path d="M88,282 L74,290 M88,298 L74,306 M88,314 L76,320" stroke="#C98B80" stroke-width="1.15"/>
+  <path d="M94,282 L110,290 M94,298 L110,306 M94,314 L108,320" stroke="#C98B80" stroke-width="1.15"/>
+  <path d="M68,258 L60,292 L74,328" fill="#F3D2C8" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M118,258 L128,292 L112,328" fill="#F3D2C8" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M58,304 L128,316" stroke="#6B4E32" stroke-width="2.6"/>
+  <path d="M60,322 C46,336 42,354 52,362 L68,354 C66,342 70,330 74,322 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M122,322 C136,336 140,354 130,362 L114,354 C116,342 112,330 108,322 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M82,348 L78,368 L110,368 L106,348 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.2"/>
+  <path d="M16,384 L184,384" stroke="#C4B49A" stroke-width="1.5"/>
+  <path d="M36,248 L58,262" stroke="#1B6B93" stroke-width="1.8"/>
+  <path d="M58,262 L50,256 M58,262 L50,268" stroke="#1B6B93" stroke-width="1.4"/>
+  <path d="M32,286 L60,298" stroke="#1B6B93" stroke-width="1.8"/>
+  <path d="M60,298 L52,292 M60,298 L52,304" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="16" y="236" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">air</text>
+  <text x="16" y="404" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">off the ground</text>
+  <text x="16" y="422" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">cavity open. head already off</text>
+
+  <!-- thigh cross section -->
+  <rect x="200" y="100" width="184" height="250" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="212" y="122" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Hindquarter</text>
+  <ellipse cx="292" cy="210" rx="62" ry="48" fill="#D4897C" stroke="#8A4038" stroke-width="1.4"/>
+  <ellipse cx="292" cy="210" rx="46" ry="34" fill="#E7B3A8" stroke="none"/>
+  <!-- bone -->
+  <ellipse cx="292" cy="210" rx="12" ry="10" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.3"/>
+  <ellipse cx="292" cy="210" rx="5" ry="4" fill="#C4B49A" stroke="none"/>
+  <text x="248" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bone</text>
+  <!-- probe in the meat, clear of the bone -->
+  <path d="M368,176 L332,188" stroke="#C8C2B4" stroke-width="3.2"/>
+  <path d="M368,176 L332,188" stroke="#1B6B93" stroke-width="1.2"/>
+  <circle cx="328" cy="190" r="4.5" fill="none" stroke="#C62828" stroke-width="1.7"/>
+  <path d="M318,188 L306,204" stroke="#C62828" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <path d="M356,164 L376,164 L376,184 L356,184 Z" fill="#1A1A1A" stroke="none"/>
+  <text x="214" y="164" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">165°F</text>
+  <text x="214" y="278" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tip in the meat</text>
+  <text x="214" y="296" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">not on the bone</text>
+  <text x="214" y="324" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">thickest part</text>
+
+  <text x="12" y="460" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Shade and air. Off the ground. Not in a closed bag.</text>
+  <text x="12" y="484" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Cook rabbit or squirrel until the center is 165°F.</text>
+  <text x="12" y="514" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Browned meat can still be under 165°F inside.</text>
 </svg>

@@ -1,10 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Upright: sloped top, square notch, flat bottom. Do not stake.</text>
-  <path d="M150,40 L190,60 L190,150 L168,150 L168,176 L190,176 L190,240 L150,240 Z" fill="#E7D3A8"/>
-  <text x="210" y="56" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">top slopes down</text>
-  <text x="210" y="80" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">to one side</text>
-  <text x="210" y="168" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">square notch, low,</text>
-  <text x="210" y="188" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">on that same side</text>
-  <text x="16" y="270" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Bottom stays flat. Do not pound this stick into the ground.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 980" aria-hidden="true">
+<rect width="400" height="980" fill="#F4F1EA" stroke="none"/>
+<text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Upright. Slope, notch, flat foot.</text>
+<text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Do not pound this stick into the ground.</text>
+<path d="M36,100 L112,146 L112,268 L74,268 L74,312 L112,312 L112,400 L36,400 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="2.2"/>
+<path d="M36,100 L36,400 L52,400 L52,116 Z" fill="#7A4E2D" stroke="none"/>
+<path d="M36,100 L112,146 L112,268 L74,268 L74,312 L112,312 L112,400 L36,400 Z" fill="none" stroke="#1A1A1A" stroke-width="2.2"/>
+<path d="M36,100 L112,146 L112,162 L48,118 Z" fill="#E7C99A" stroke="#1A1A1A" stroke-width="1.2"/>
+<path d="M50,112 L100,152 M60,116 L106,156 M70,122 L112,160" fill="none" stroke="#8A5A32" stroke-width="1"/>
+<path d="M36,100 L112,146" fill="none" stroke="#C62828" stroke-width="2.2" stroke-dasharray="6 3.5"/>
+<path d="M112,268 L74,268 L74,312 L112,312" fill="none" stroke="#C62828" stroke-width="2.2" stroke-dasharray="6 3.5"/>
+<path d="M56,180 Q80,175 104,183" fill="none" stroke="#6B4423" stroke-width="1.1"/>
+<path d="M56,215 Q80,210 104,218" fill="none" stroke="#6B4423" stroke-width="1.1"/>
+<path d="M56,250 Q80,245 104,253" fill="none" stroke="#6B4423" stroke-width="1.1"/>
+<path d="M56,345 Q80,340 104,348" fill="none" stroke="#6B4423" stroke-width="1.1"/>
+<path d="M56,375 Q80,370 104,378" fill="none" stroke="#6B4423" stroke-width="1.1"/>
+<line x1="36" y1="400" x2="112" y2="400" stroke="#2E6F40" stroke-width="3.5"/>
+<line x1="20" y1="418" x2="140" y2="418" stroke="#5C4030" stroke-width="2"/>
+<path d="M28,418 l-2,8" fill="none" stroke="#6B7A45" stroke-width="1.2"/>
+<path d="M52,418 l-2,8" fill="none" stroke="#6B7A45" stroke-width="1.2"/>
+<path d="M78,418 l-2,8" fill="none" stroke="#6B7A45" stroke-width="1.2"/>
+<path d="M104,418 l-2,8" fill="none" stroke="#6B7A45" stroke-width="1.2"/>
+<path d="M128,418 l-2,8" fill="none" stroke="#6B7A45" stroke-width="1.2"/>
+<path d="M122,146 L136,146 L136,312 L122,312" fill="none" stroke="#1A1A1A" stroke-width="1.4"/>
+<line x1="112" y1="122" x2="168" y2="100" stroke="#1A1A1A" stroke-width="1.25"/>
+<circle cx="112" cy="122" r="2.6" fill="#1A1A1A" stroke="none"/>
+<text x="172" y="96" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">BEVEL</text>
+<text x="172" y="114" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">slopes to the notch side</text>
+<line x1="112" y1="290" x2="168" y2="180" stroke="#1A1A1A" stroke-width="1.25"/>
+<circle cx="112" cy="290" r="2.6" fill="#1A1A1A" stroke="none"/>
+<text x="172" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">SQUARE NOTCH</text>
+<text x="172" y="194" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">low, on that same side</text>
+<text x="172" y="212" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">bait stick locks here</text>
+<line x1="112" y1="400" x2="168" y2="400" stroke="#1A1A1A" stroke-width="1.25"/>
+<circle cx="112" cy="400" r="2.6" fill="#1A1A1A" stroke="none"/>
+<text x="172" y="396" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">FLAT BOTTOM</text>
+<text x="172" y="414" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">sits on the ground</text>
+<line x1="12" y1="440" x2="388" y2="440" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="464" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">A stake under the log holds it up after the trip.</text>
+<rect x="12" y="478" width="184" height="250" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M28,500 L44,516 M44,500 L28,516" fill="none" stroke="#C62828" stroke-width="3"/>
+<text x="52" y="514" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">STAKED</text>
+<line x1="24" y1="640" x2="180" y2="640" stroke="#5C4030" stroke-width="2"/>
+<path d="M70,560 L86,548 L90,640 L78,668 L66,640 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M66,640 L90,640" fill="none" stroke="#5C4030" stroke-width="2"/>
+<path d="M36,560 L160,600 L168,628 L48,590 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="28" y="688" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Log hangs on the stake.</text>
+<text x="28" y="706" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">The animal is gone.</text>
+<rect x="206" y="478" width="182" height="250" rx="6" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.5"/>
+<path d="M222,508 L234,518 L254,494" fill="none" stroke="#2E6F40" stroke-width="3"/>
+<text x="260" y="514" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">FLAT</text>
+<line x1="218" y1="660" x2="374" y2="660" stroke="#5C4030" stroke-width="2"/>
+<path d="M228,660 L228,590 L242,578 L248,594 L248,660 Z" fill="#C9956A" stroke="#1A1A1A" stroke-width="1.4"/>
+<line x1="228" y1="660" x2="248" y2="660" stroke="#2E6F40" stroke-width="2.2"/>
+<path d="M270,628 L360,616 L370,660 L262,660 Z" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="1.4"/>
+<ellipse cx="286" cy="644" rx="12" ry="9" fill="#A67C4E" stroke="#1A1A1A" stroke-width="1"/>
+<text x="218" y="688" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Log reaches the ground.</text>
+<text x="218" y="706" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500">Upright is outside it.</text>
+<text x="12" y="760" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Cut the foot square. Leave it on top of the ground.</text>
+<text x="12" y="782" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Just outside where the log will fall.</text>
+<line x1="12" y1="804" x2="388" y2="804" stroke="#1A1A1A" stroke-width="1"/>
+<text x="12" y="828" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Knife or hatchet. Dead, dry wood only.</text>
+<path d="M20,860 L120,848 L126,858 L20,872 Z" fill="#C0C4C8" stroke="#1A1A1A" stroke-width="1.4"/>
+<path d="M120,848 L168,844 L170,858 L126,858 Z" fill="#8A5A32" stroke="#1A1A1A" stroke-width="1.3"/>
+<path d="M24,862 L110,854" fill="none" stroke="#F4F1EA" stroke-width="1.2"/>
+<text x="184" y="866" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Green sap can glue</text>
+<text x="184" y="884" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">the notch shut.</text>
+<path d="M20,910 L90,910 L90,928 L20,928 Z" fill="#7C8A45" stroke="#1A1A1A" stroke-width="1.3"/>
+<path d="M36,900 L48,912 M48,900 L36,912" fill="none" stroke="#C62828" stroke-width="2"/>
+<text x="56" y="906" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">GREEN</text>
+<circle cx="40" cy="928" r="3.5" fill="#E0B15A" stroke="#1A1A1A" stroke-width="0.8"/>
 </svg>

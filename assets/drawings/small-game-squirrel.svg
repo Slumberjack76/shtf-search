@@ -1,14 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Squirrel: foot on the tail skin. Pull the hind legs up.</text>
-  <path d="M80,200 L180,140" stroke="#8A6A42" stroke-width="8"/>
-  <path d="M180,140 L250,90" stroke="#5A5A5A" stroke-width="6"/>
-  <path d="M160,160 L90,210" stroke="#C4A574" stroke-width="12"/>
-  <path d="M180,140 L150,210" stroke="#1A1A1A" stroke-width="6"/>
-  <rect x="128" y="206" width="44" height="16" rx="3" fill="#5A5A5A" stroke="none"/>
-  <text x="120" y="246" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">foot on the tail skin</text>
-  <path d="M120,170 L120,110" stroke="#1B6B93" stroke-width="3"/>
-  <path d="M120,110 L112,122 M120,110 L128,122" stroke="#1B6B93" stroke-width="3"/>
-  <text x="140" y="120" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">pull the hind legs up</text>
-  <text x="16" y="278" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Cut the tail bone from underneath. Leave the tail skin on.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="620" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="20" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Foot on the tail skin. Pull the hind legs up.</text>
+  <text x="12" y="38" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Cut the tail bone from underneath. Leave the top skin on.</text>
+
+  <g transform="translate(0,48)">
+    <path d="M16,318 L292,318" stroke="#C4B49A" stroke-width="2"/>
+    <path d="M24,324 L40,318 M56,326 L70,318 M92,324 L106,318 M128,326 L142,318 M170,324 L184,318 M214,326 L228,318 M256,324 L270,318" stroke="#C4B49A" stroke-width="1.2"/>
+
+    <!-- bushy tail, tip left, base under the boot -->
+    <path d="M8,292 C18,258 28,246 46,256 C40,236 58,226 72,244 C70,222 90,216 104,238 C108,214 132,218 136,244 C150,228 168,246 156,274 C150,300 120,316 78,312 C40,308 16,304 8,292 Z" fill="#8A8680" stroke-width="1.5"/>
+    <path d="M24,286 C36,264 58,258 74,270 C70,256 88,250 98,266 C100,252 118,254 120,272 C108,292 70,300 36,292 C28,288 24,286 24,286 Z" fill="#B7B2A8" stroke="none"/>
+    <g fill="none" stroke="#2C2C2C" stroke-width="1.15">
+      <path d="M22,278 L10,262 M34,266 L24,248 M48,258 L42,240 M64,254 L60,236 M80,252 L78,234 M98,256 L102,238 M118,264 L128,248"/>
+      <path d="M30,296 L18,310 M52,300 L46,316 M78,304 L74,318 M108,298 L116,314"/>
+    </g>
+    <g fill="none" stroke="#F4F1EA" stroke-width="1.2">
+      <path d="M28,272 L16,260 M46,260 L40,246 M70,254 L68,240 M96,260 L104,246"/>
+    </g>
+
+    <!-- boot, side view, sole pinning the tail skin. No logo. -->
+    <path d="M112,318 L196,318 L196,304 L116,304 Z" fill="#1A1A1A"/>
+    <path d="M124,304 L124,248 C124,226 142,212 164,212 L176,212 C190,212 198,226 196,246 L194,304 Z" fill="#3A342C" stroke-width="1.5"/>
+    <path d="M136,230 L138,292" stroke="#5C5148" stroke-width="1.5"/>
+    <path d="M130,242 L156,248 M128,258 L158,264 M128,274 L158,280" stroke="#C4B49A" stroke-width="1.4"/>
+    <path d="M148,304 C160,296 184,296 194,304" fill="#6B4E32" stroke="none"/>
+    <!-- tail fur trapped under the sole -->
+    <path d="M150,304 L162,294 L184,298 L190,304 Z" fill="#8A8680" stroke="#1A1A1A" stroke-width="1"/>
+    <!-- tail bone already severed; top skin continues -->
+    <path d="M132,292 L148,304" stroke="#C62828" stroke-width="2.2" stroke-dasharray="4 3"/>
+
+    <!-- back skin, still attached, runs from the boot up to the peel -->
+    <path d="M186,300 C210,286 214,250 206,214" fill="none" stroke="#F0E2CC" stroke-width="10"/>
+    <path d="M186,300 C210,286 214,250 206,214" fill="none" stroke="#8A8680" stroke-width="4"/>
+
+    <!-- furred head and shoulders, still in the hide -->
+    <path d="M188,168 C176,186 178,214 198,230 C214,244 246,246 262,228 C276,210 274,180 254,164 C232,150 202,152 188,168 Z" fill="#8E8A82" stroke-width="1.6"/>
+    <path d="M210,214 C226,226 250,222 258,206 C246,216 222,216 212,204 Z" fill="#E4D3BC" stroke="none"/>
+    <path d="M236,158 C232,140 248,128 260,136 C268,144 262,164 248,166 Z" fill="#8E8A82" stroke-width="1.4"/>
+    <path d="M242,154 C240,144 250,138 256,146 C258,154 250,162 244,158 Z" fill="#E7B3A8" stroke="none"/>
+    <path d="M214,168 C210,156 222,148 232,154 C228,162 218,168 214,168 Z" fill="#7A766E" stroke-width="1.1"/>
+    <ellipse cx="228" cy="196" rx="4.4" ry="3.8" fill="#1A1A1A" stroke="none"/>
+    <circle cx="226.8" cy="195" r="1.15" fill="#F4F1EA" stroke="none"/>
+    <path d="M196,214 C188,218 186,228 196,230 C204,228 204,220 198,216 Z" fill="#1A1A1A" stroke="none"/>
+    <path d="M198,218 L176,212 M200,224 L178,228 M198,230 L180,238" stroke="#1A1A1A" stroke-width="1"/>
+    <path d="M248,176 L244,168 M258,186 L266,178 M250,210 L258,218" stroke="#2C2C2C" stroke-width="1.1"/>
+    <!-- front paw -->
+    <path d="M258,224 C272,234 276,250 264,254 C252,256 248,240 254,230 Z" fill="#6E6A64" stroke-width="1.2"/>
+    <path d="M262,248 L268,260 M266,246 L276,254 M258,252 L256,262" stroke="#1A1A1A" stroke-width="1.2"/>
+
+    <!-- peel cuff where the hide rolls off toward the head -->
+    <path d="M192,132 C184,148 190,168 214,174 C242,180 270,168 276,150 C280,136 268,120 246,118 C220,116 200,118 192,132 Z" fill="#F0E2CC" stroke="#5C4030" stroke-width="1.4"/>
+    <path d="M204,140 C200,154 214,166 232,164 C214,160 204,148 210,136 Z" fill="#8E8A82" stroke="none"/>
+    <path d="M248,126 C264,132 272,146 264,158 C272,144 260,128 246,124 Z" fill="#8E8A82" stroke="none"/>
+
+    <!-- naked hindquarters, one piece with the legs -->
+    <path d="M206,52 C198,70 196,98 204,122 C214,140 248,142 262,124 C274,106 274,74 262,54 C248,40 220,38 206,52 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.5"/>
+    <path d="M220,62 C236,56 252,66 254,82 C246,70 230,66 220,74 Z" fill="#F3D2C8" stroke="none"/>
+    <path d="M224,70 L238,118" stroke="#E7E0D4" stroke-width="2.2"/>
+    <path d="M220,82 L230,80 M224,94 L236,90 M228,106 L240,100" stroke="#5C564C" stroke-width="1.15"/>
+    <path d="M214,96 C204,108 206,124 222,124 C230,116 228,102 218,96 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.1"/>
+    <path d="M250,98 C262,110 260,126 244,124 C238,114 240,102 248,96 Z" fill="#D4897C" stroke="#8A4038" stroke-width="1.1"/>
+    <!-- ribs -->
+    <path d="M216,78 C228,84 242,84 254,76 M218,90 C230,96 244,94 256,86" stroke="#C98B80" stroke-width="1.1"/>
+
+    <!-- hind legs continuing up into the hand -->
+    <path d="M214,58 C204,40 190,28 176,22" stroke="#E7B3A8" stroke-width="10"/>
+    <path d="M252,56 C262,38 276,26 290,20" stroke="#E7B3A8" stroke-width="10"/>
+    <path d="M164,16 L196,12 L198,24 L166,28 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.2"/>
+    <path d="M168,12 L164,4 M178,10 L176,2 M188,12 L192,4" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M274,14 L306,10 L308,22 L276,26 Z" fill="#E7B3A8" stroke="#8A4038" stroke-width="1.2"/>
+    <path d="M280,10 L278,2 M290,8 L292,0 M300,10 L306,3" stroke="#1A1A1A" stroke-width="1.3"/>
+
+    <!-- hand over both ankles -->
+    <path d="M150,8 C148,0 166,-6 186,0 L230,4 L268,0 C286,-2 294,8 286,16 L274,26 L176,30 C160,28 150,18 150,8 Z" fill="#E8C4A8" stroke-width="1.5"/>
+    <path d="M142,10 C130,6 128,18 138,24 C148,22 150,14 142,10 Z" fill="#E8C4A8" stroke-width="1.3"/>
+    <path d="M172,6 L174,18 M196,8 L198,20 M220,8 L218,20 M244,6 L240,18" stroke="#C49A80" stroke-width="1.2"/>
+
+    <!-- arrows and labels -->
+    <path d="M324,16 L324,64" stroke="#1B6B93" stroke-width="2.4"/>
+    <path d="M324,16 L316,30 M324,16 L332,30" stroke="#1B6B93" stroke-width="2.4"/>
+    <text x="334" y="36" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull up</text>
+
+    <path d="M300,150 L300,196" stroke="#1B6B93" stroke-width="2.2"/>
+    <path d="M300,196 L292,182 M300,196 L308,182" stroke="#1B6B93" stroke-width="2.2"/>
+    <text x="308" y="214" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">to the head</text>
+
+    <text x="308" y="100" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">hide off</text>
+    <path d="M304,96 L276,80" stroke="#1A1A1A" stroke-width="1.1"/>
+
+    <text x="16" y="168" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">foot on the</text>
+    <text x="16" y="184" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">tail skin</text>
+    <path d="M78,176 L124,240" stroke="#1A1A1A" stroke-width="1.1"/>
+
+    <text x="200" y="312" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bone cut</text>
+    <path d="M198,306 L156,300" stroke="#C62828" stroke-width="1.1"/>
+  </g>
+
+  <rect x="16" y="428" width="368" height="176" rx="8" fill="#FFFCF7" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="28" y="450" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Under the tail. Cut the bone only.</text>
+  <path d="M40,482 C80,466 140,464 190,480" stroke="#5C4030" stroke-width="8" stroke-linecap="round"/>
+  <path d="M40,482 C80,466 140,464 190,480" stroke="#C4A574" stroke-width="4" stroke-linecap="round"/>
+  <text x="200" y="476" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">top skin stays</text>
+  <path d="M186,482 L198,470" stroke="#2E6F40" stroke-width="1.2"/>
+  <path d="M300,464 L308,474 L324,452" fill="none" stroke="#2E6F40" stroke-width="2.2"/>
+  <rect x="48" y="496" width="22" height="14" rx="3" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.2"/>
+  <rect x="76" y="496" width="22" height="14" rx="3" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.2"/>
+  <rect x="104" y="496" width="22" height="14" rx="3" fill="#E7E0D4" stroke="#C62828" stroke-width="1.6"/>
+  <rect x="132" y="496" width="22" height="14" rx="3" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.2"/>
+  <rect x="160" y="496" width="22" height="14" rx="3" fill="#E7E0D4" stroke="#5C564C" stroke-width="1.2"/>
+  <path d="M70,503 L76,503 M98,503 L104,503 M126,503 L132,503 M154,503 L160,503" stroke="#5C564C" stroke-width="1.4"/>
+  <path d="M104,490 L126,518" stroke="#C62828" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <text x="40" y="530" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">dashed cut through the tail bone</text>
+  <path d="M114,572 L114,510" stroke="#C8C2B4" stroke-width="3.5"/>
+  <path d="M114,572 L114,510" stroke="#C62828" stroke-width="1.3"/>
+  <path d="M104,572 L124,572 L122,584 L106,584 Z" fill="#3A342C" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="136" y="560" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Knife comes from underneath.</text>
+  <text x="136" y="578" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">It does not cut the top skin.</text>
 </svg>

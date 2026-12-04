@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Snakebite care: lower leg resting flat, clean cloth laid loosely over two small puncture dots, helper marks the edge of the swelling with a pen; soap and water nearby -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="460" fill="#F4F1EA" stroke="none"/>
   <ellipse cx="200" cy="216" rx="190" ry="12" fill="#D6D0C4" stroke="none"/>
 
   <!-- lower leg lying flat, knee at left, foot at right -->
@@ -19,8 +19,9 @@
 
   <!-- faint dashed ring drawn on the skin around the swelling -->
   <ellipse cx="188" cy="168" rx="62" ry="30" fill="none" stroke="#5A5A5A" stroke-width="2.5" stroke-dasharray="7 6"/>
-  <!-- time written beside the ring (abstract squiggle) -->
-  <path d="M106,196 C110,190 112,200 116,194 C120,188 122,200 126,194" fill="none" stroke="#5A5A5A" stroke-width="2"/>
+  <!-- time written beside the ring -->
+  <rect x="72" y="184" width="58" height="20" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="80" y="199" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">10:15</text>
 
   <!-- two tiny puncture dots, peeking out where the cloth edge is turned back -->
   <circle cx="156" cy="170" r="2.6" fill="#1A1A1A" stroke="none"/>
@@ -54,4 +55,33 @@
   <path d="M200,240 L282,240 C290,240 296,246 296,254 C296,262 290,268 282,268 L200,268 C194,268 190,262 190,254 C190,246 194,240 200,240 Z" fill="none"/>
   <path d="M296,246 L310,248 L310,260 L296,262 Z" fill="#1B6B93"/>
   <path d="M220,240 L220,268 M262,240 L262,268" fill="none" stroke="#B3C9D0" stroke-width="2"/>
+
+  <rect x="8" y="8" width="214" height="44" rx="3" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="16" y="26" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Mark the swelling edge</text>
+  <text x="16" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Write the time beside it</text>
+  <path d="M120,52 L168,136" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <text x="108" y="158" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bite</text>
+  <text x="156" y="128" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">edge</text>
+  <text x="198" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cloth</text>
+  <text x="104" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">soap</text>
+  <text x="220" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">water</text>
+
+  <path d="M12,308 H388" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="12" y="330" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Bite, edge, and time</text>
+
+  <ellipse cx="78" cy="390" rx="54" ry="36" fill="#EED2A4" stroke="#1A1A1A" stroke-width="2"/>
+  <ellipse cx="78" cy="390" rx="36" ry="22" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="70" cy="392" r="3.4" fill="#1A1A1A" stroke="none"/>
+  <circle cx="86" cy="394" r="3.4" fill="#1A1A1A" stroke="none"/>
+  <text x="50" y="346" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bite</text>
+  <text x="104" y="346" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">edge</text>
+  <rect x="46" y="432" width="58" height="20" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="54" y="447" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">10:15</text>
+
+  <text x="160" y="360" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Wash, then cover</text>
+  <text x="160" y="384" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Soap and water on the bite.</text>
+  <text x="160" y="406" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Clean cloth over it.</text>
+  <text x="160" y="430" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Dashed ring = swelling edge.</text>
+  <text x="160" y="452" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Write the time next to that ring.</text>
 </svg>

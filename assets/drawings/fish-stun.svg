@@ -1,10 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="280" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Blow just behind the eyes. Cut the gills and bleed it.</text>
-  <path d="M40,140 C80,90 190,86 280,116 C310,128 330,140 348,140 C330,152 310,164 280,176 C190,206 80,196 40,156 C28,148 28,148 40,140 Z" fill="#B7C9C4"/><path d="M40,140 L16,122 L22,148 L16,170 L40,156" fill="#8FB0B0"/><circle cx="310" cy="132" r="5" fill="#1A1A1A" stroke="none"/>
-  <path d="M280,90 L300,118" stroke="#C62828" stroke-width="3"/>
-  <text x="160" y="78" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">blow behind the eyes</text>
-  <path d="M286,124 C294,138 294,156 278,168" stroke="#C62828" stroke-width="3"/>
-  <text x="16" y="220" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Cut the gills or the throat. Let the blood drain.</text>
-  <text x="16" y="248" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Head is to the right. Tail is to the left.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 620" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="620" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="24" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Blow behind the eyes. Then bleed it.</text>
+  <text x="12" y="44" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Head is left. Dashed red is a cut. The blow is on the skull.</text>
+
+  <defs>
+    <clipPath id="stun-body">
+      <path d="M78,214 C68,186 86,148 124,128 C168,106 226,100 282,110 C328,120 358,146 372,178 C380,198 374,222 356,236 C324,258 274,272 220,274 C158,276 108,262 90,240 C78,226 76,220 78,214 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- club stays below the subtitle and stops on the skull -->
+  <path d="M118,78 C136,68 154,80 150,96 L142,114 C140,122 128,122 126,114 L112,96 C106,84 106,78 118,78 Z" fill="#8A5A32" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M128,90 L134,112" stroke="#5C3A20" stroke-width="1.2" fill="none"/>
+  <path d="M96,86 L110,78 M90,98 L106,92 M102,72 L116,68" stroke="#1A1A1A" stroke-width="1.4" fill="none"/>
+
+  <!-- tail -->
+  <path d="M352,186 L394,128 L366,198 L394,268 L352,214 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M366,198 L394,128 M366,198 L394,268 M354,184 L378,156 M354,216 L378,238" stroke="#243628" stroke-width="1" fill="none"/>
+
+  <!-- body -->
+  <path d="M78,214 C68,186 86,148 124,128 C168,106 226,100 282,110 C328,120 358,146 372,178 C380,198 374,222 356,236 C324,258 274,272 220,274 C158,276 108,262 90,240 C78,226 76,220 78,214 Z" fill="#6E8B5E" stroke="none"/>
+  <g clip-path="url(#stun-body)">
+    <path d="M78,206 C70,178 90,140 128,122 C172,100 230,96 286,108 C332,118 362,146 374,176 L374,214 L78,214 Z" fill="#3E5344" stroke="none"/>
+    <path d="M108,236 C150,258 230,272 340,236 C290,262 190,270 130,252 C114,246 108,240 108,236 Z" fill="#D7C4A2" stroke="none"/>
+    <path d="M120,156 q9,5 0,11 M140,146 q9,5 0,11 M160,140 q9,5 0,11 M180,136 q9,5 0,11 M200,136 q9,5 0,11 M220,138 q9,5 0,11 M240,142 q9,5 0,11 M260,148 q9,5 0,11 M280,154 q9,5 0,11 M300,160 q9,5 0,11 M320,166 q9,5 0,11 M340,172 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+    <path d="M130,176 q9,5 0,11 M150,168 q9,5 0,11 M170,164 q9,5 0,11 M190,162 q9,5 0,11 M210,164 q9,5 0,11 M230,168 q9,5 0,11 M250,174 q9,5 0,11 M270,180 q9,5 0,11 M290,186 q9,5 0,11 M310,190 q9,5 0,11 M330,194 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+    <path d="M140,198 q9,5 0,11 M160,192 q9,5 0,11 M180,190 q9,5 0,11 M200,190 q9,5 0,11 M220,194 q9,5 0,11 M240,200 q9,5 0,11 M260,206 q9,5 0,11 M280,210 q9,5 0,11 M300,214 q9,5 0,11 M320,216 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+    <path d="M156,220 q9,5 0,11 M176,216 q9,5 0,11 M196,216 q9,5 0,11 M216,220 q9,5 0,11 M236,226 q9,5 0,11 M256,230 q9,5 0,11 M276,232 q9,5 0,11 M296,232 q9,5 0,11" stroke="#243628" stroke-width="0.8" fill="none"/>
+  </g>
+  <path d="M78,214 C68,186 86,148 124,128 C168,106 226,100 282,110 C328,120 358,146 372,178 C380,198 374,222 356,236 C324,258 274,272 220,274 C158,276 108,262 90,240 C78,226 76,220 78,214 Z" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+
+  <!-- mouth -->
+  <path d="M80,210 C104,218 126,214 140,204" fill="none" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M82,218 C108,230 130,224 142,210" fill="#3A2A24" stroke="#1A1A1A" stroke-width="1.1"/>
+  <circle cx="98" cy="196" r="1.7" fill="#1A1A1A" stroke="none"/>
+
+  <!-- eye -->
+  <circle cx="124" cy="168" r="15" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1.6"/>
+  <circle cx="128" cy="168" r="7" fill="#1A1A1A" stroke="none"/>
+  <circle cx="125" cy="165" r="2.3" fill="#F7F4EE" stroke="none"/>
+
+  <!-- operculum, held open so the gills show -->
+  <path d="M146,152 C176,140 206,160 198,198 C192,226 164,224 150,198 C140,178 138,160 146,152 Z" fill="#7E9A66" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M168,164 C178,156 188,166 182,178" fill="none" stroke="#3E5344" stroke-width="1"/>
+  <!-- gill arches -->
+  <path d="M186,158 C200,172 200,198 186,216" stroke="#8E1C1C" stroke-width="2.4" fill="none"/>
+  <path d="M194,154 C210,170 210,202 194,222" stroke="#C62828" stroke-width="2.6" fill="none"/>
+  <path d="M202,160 C216,174 214,200 202,216" stroke="#A32020" stroke-width="2.2" fill="none"/>
+  <path d="M208,166 C220,178 218,198 208,210" stroke="#E07A6A" stroke-width="1.8" fill="none"/>
+
+  <!-- dorsal: gap at the nape so the skull stays bare -->
+  <path d="M196,116 L204,86 L214,114 L226,82 L236,112 L248,84 L260,116 L272,90 L284,120 L196,116 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M280,118 C308,78 348,92 362,136 C346,128 316,120 292,118 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.3"/>
+  <path d="M300,116 L306,92 M314,118 L318,96 M328,122 L330,104 M340,126 L342,112" stroke="#243628" stroke-width="1" fill="none"/>
+
+  <!-- pectoral, pelvic, anal -->
+  <path d="M198,200 C230,188 258,210 244,238 C220,224 204,216 198,204 Z" fill="#8AAA78" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M206,206 L236,200 M204,214 L230,214 M206,222 L224,226" stroke="#243628" stroke-width="0.8" fill="none"/>
+  <path d="M196,250 C210,278 238,274 228,246 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M248,262 C274,300 332,288 338,250 C310,260 274,266 254,260 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M270,274 L278,292 M286,270 L292,288 M302,264 L306,280" stroke="#243628" stroke-width="0.8" fill="none"/>
+
+  <!-- lateral line -->
+  <path d="M198,196 C240,204 300,198 356,184" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-dasharray="1.6 3.2"/>
+
+  <!-- 1 blow target on the skull roof, caudal to the eye -->
+  <circle cx="156" cy="124" r="9" fill="none" stroke="#C62828" stroke-width="2.2"/>
+  <path d="M156,112 V104 M166,124 H176 M148,116 L140,108" fill="none" stroke="#C62828" stroke-width="1.4"/>
+  <circle cx="156" cy="124" r="8" fill="#C62828" stroke="none"/>
+  <text x="156" y="128" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+
+  <!-- 2 gill cut, dashed, across the arches -->
+  <path d="M188,166 C202,182 200,206 186,218" fill="none" stroke="#C62828" stroke-width="2.3" stroke-dasharray="5 3.5"/>
+  <circle cx="214" cy="168" r="8" fill="#C62828" stroke="none"/>
+  <text x="214" y="172" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+
+  <!-- 2 throat / isthmus cut -->
+  <path d="M96,228 C118,242 146,240 162,226" fill="none" stroke="#C62828" stroke-width="2.3" stroke-dasharray="5 3.5"/>
+  <circle cx="108" cy="252" r="8" fill="#C62828" stroke="none"/>
+  <text x="108" y="256" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+
+  <!-- blood -->
+  <path d="M118,258 C118,258 112,272 118,278 C124,272 118,258 118,258 Z" fill="#C62828" stroke="none"/>
+  <path d="M136,262 C136,262 131,274 136,278 C141,274 136,262 136,262 Z" fill="#A61E1E" stroke="none"/>
+  <path d="M176,232 C176,232 170,246 176,252 C182,246 176,232 176,232 Z" fill="#C62828" stroke="none"/>
+  <path d="M192,236 C192,236 187,248 192,252 C197,248 192,236 192,236 Z" fill="#A61E1E" stroke="none"/>
+
+  <text x="168" y="66" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1 blow on the skull</text>
+  <path d="M176,72 L160,112" stroke="#C62828" stroke-width="1.2" fill="none"/>
+  <text x="228" y="164" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gills</text>
+  <text x="12" y="268" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">throat</text>
+  <path d="M58,262 L90,240" stroke="#C62828" stroke-width="1.2" fill="none"/>
+  <text x="300" y="292" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">let it drain</text>
+
+  <!-- top view -->
+  <rect x="14" y="318" width="372" height="186" rx="8" fill="#EFEAE0" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="26" y="340" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">From above. Snout is left.</text>
+  <text x="26" y="358" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Hit the midline, just behind the eyes.</text>
+
+  <path d="M36,430 C70,384 150,378 196,404 C228,422 214,474 168,486 C108,500 52,478 36,430 Z" fill="#6E8B5E" stroke="#1A1A1A" stroke-width="1.5"/>
+  <path d="M48,424 C90,396 150,396 190,418 L168,430 C130,414 80,414 48,436 Z" fill="#3E5344" stroke="none"/>
+  <path d="M40,430 H188" fill="none" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="2 3"/>
+  <ellipse cx="78" cy="408" rx="18" ry="12" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1.4"/>
+  <ellipse cx="78" cy="452" rx="18" ry="12" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1.4"/>
+  <ellipse cx="82" cy="408" rx="7" ry="6" fill="#1A1A1A" stroke="none"/>
+  <ellipse cx="82" cy="452" rx="7" ry="6" fill="#1A1A1A" stroke="none"/>
+  <circle cx="128" cy="430" r="12" fill="none" stroke="#C62828" stroke-width="2.3"/>
+  <circle cx="128" cy="430" r="8" fill="#C62828" stroke="none"/>
+  <text x="128" y="434" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+  <path d="M146,430 H236" stroke="#C62828" stroke-width="1.2" fill="none"/>
+  <text x="242" y="424" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">blow here</text>
+  <text x="242" y="442" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">not the gill cover</text>
+  <text x="36" y="492" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">eyes</text>
+
+  <text x="12" y="536" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1 Firm blow. Top of the skull, just behind the eyes.</text>
+  <text x="12" y="560" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2 Cut the gills or the throat. Let the blood drain.</text>
+  <text x="12" y="588" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Either cut is enough. Hold it until the blood runs out.</text>
 </svg>

@@ -1,26 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <!-- fish -->
-  <path d="M40,150 C80,90 200,86 300,120 C330,132 350,150 368,150 C350,168 330,186 300,198 C200,230 80,220 40,170 C28,162 28,158 40,150 Z" fill="#B7C9C4"/>
-  <path d="M40,150 L16,130 L20,160 L16,186 L40,168" fill="#8FB0B0"/>
-  <circle cx="320" cy="142" r="5" fill="#1A1A1A" stroke="none"/>
-  <!-- blow -->
-  <path d="M300,100 L312,118" stroke="#C62828" stroke-width="3"/>
-  <text x="188" y="78" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">blow behind the eyes</text>
-  <!-- gill bleed -->
-  <path d="M286,128 C292,140 292,162 284,174" stroke="#C62828" stroke-width="3"/>
-  <text x="200" y="196" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cut gills to bleed</text>
-  <!-- belly cut -->
-  <path d="M90,186 L270,160" stroke="#1B6B93" stroke-width="3" stroke-dasharray="6 4"/>
-  <text x="90" y="210" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">cut belly from the vent to the gills</text>
-  <!-- scale arrow: tail is left, head is right -->
-  <path d="M120,112 L210,104" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M210,104 L198,98 M210,104 L198,112" stroke-width="2"/>
-  <text x="118" y="98" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">scale tail toward head</text>
-  <!-- bloodline inset -->
-  <rect x="16" y="224" width="368" height="66" rx="8" fill="#FFFFFF" stroke="#D6D0C4"/>
-  <path d="M36,256 L200,256" stroke="#D6D0C4" stroke-width="8"/>
-  <path d="M36,256 L200,256" stroke="#8C3A32" stroke-width="3"/>
-  <text x="210" y="252" fill="#8C3A32" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">blood line under the spine</text>
-  <text x="210" y="270" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">scrape it out with a thumb</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 704" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="400" height="704" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Clean a fish in this order</text>
+  <text x="12" y="42" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Head is left. Dashed red = a cut. X = do not cut.</text>
+  <text x="12" y="62" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1  Blow on the skull, just behind the eyes.</text>
+
+  <defs>
+    <clipPath id="fc-body">
+      <path d="M64,156 C58,148 66,136 84,128 C104,118 124,112 150,108 C190,102 230,104 268,114 C300,124 322,138 332,152 C326,164 308,174 286,182 C250,194 210,202 170,200 C130,198 100,188 82,174 C70,164 66,160 64,156 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- club stops just above the badge so the spot stays visible -->
+  <path d="M124,78 C138,70 152,78 150,92 L146,150 C144,156 132,156 130,148 L120,96 C116,82 116,78 124,78 Z" fill="#8A5A32" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M130,94 L138,142" stroke="#5C3A20" stroke-width="1.2" fill="none"/>
+  <path d="M96,84 L110,76 M88,96 L104,90 M102,70 L114,66" stroke="#1A1A1A" stroke-width="1.3" fill="none"/>
+
+  <g transform="translate(0,50)">
+    <path d="M316,148 L386,108 L354,154 L386,198 L316,164 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.7"/>
+    <path d="M354,154 L386,108 M354,154 L386,198 M344,144 L372,124 M344,166 L372,182" stroke="#243628" stroke-width="1.1" fill="none"/>
+
+    <path d="M64,156 C58,148 66,136 84,128 C104,118 124,112 150,108 C190,102 230,104 268,114 C300,124 322,138 332,152 C326,164 308,174 286,182 C250,194 210,202 170,200 C130,198 100,188 82,174 C70,164 66,160 64,156 Z" fill="#6E8B5E" stroke="none"/>
+    <g clip-path="url(#fc-body)">
+      <path d="M64,150 C58,142 66,130 84,122 C104,112 124,106 150,102 C190,96 230,98 268,108 C300,118 322,132 332,146 L332,156 L64,156 Z" fill="#3E5344" stroke="none"/>
+      <path d="M96,172 C130,188 200,202 286,184 C250,198 180,206 120,190 C104,184 96,178 96,172 Z" fill="#D7C4A2" stroke="none"/>
+      <path d="M108,132 q8,5 0,10 M124,128 q8,5 0,10 M140,124 q8,5 0,10 M156,122 q8,5 0,10 M172,122 q8,5 0,10 M188,124 q8,5 0,10 M204,126 q8,5 0,10 M220,128 q8,5 0,10 M236,132 q8,5 0,10 M252,136 q8,5 0,10 M268,140 q8,5 0,10 M284,144 q8,5 0,10 M300,148 q8,5 0,10" stroke="#243628" stroke-width="0.75" fill="none"/>
+      <path d="M116,144 q8,5 0,10 M132,140 q8,5 0,10 M148,136 q8,5 0,10 M164,134 q8,5 0,10 M180,134 q8,5 0,10 M196,136 q8,5 0,10 M212,138 q8,5 0,10 M228,142 q8,5 0,10 M244,146 q8,5 0,10 M260,150 q8,5 0,10 M276,154 q8,5 0,10 M292,156 q8,5 0,10" stroke="#243628" stroke-width="0.75" fill="none"/>
+      <path d="M124,156 q8,5 0,10 M140,152 q8,5 0,10 M156,150 q8,5 0,10 M172,150 q8,5 0,10 M188,152 q8,5 0,10 M204,154 q8,5 0,10 M220,156 q8,5 0,10 M236,160 q8,5 0,10 M252,164 q8,5 0,10 M268,166 q8,5 0,10 M284,168 q8,5 0,10" stroke="#243628" stroke-width="0.75" fill="none"/>
+      <path d="M132,168 q8,5 0,10 M148,166 q8,5 0,10 M164,166 q8,5 0,10 M180,168 q8,5 0,10 M196,170 q8,5 0,10 M212,172 q8,5 0,10 M228,174 q8,5 0,10 M244,176 q8,5 0,10 M260,176 q8,5 0,10" stroke="#243628" stroke-width="0.75" fill="none"/>
+      <path d="M150,180 q8,5 0,10 M166,180 q8,5 0,10 M182,182 q8,5 0,10 M198,184 q8,5 0,10 M214,184 q8,5 0,10 M230,184 q8,5 0,10" stroke="#243628" stroke-width="0.75" fill="none"/>
+    </g>
+    <path d="M64,156 C58,148 66,136 84,128 C104,118 124,112 150,108 C190,102 230,104 268,114 C300,124 322,138 332,152 C326,164 308,174 286,182 C250,194 210,202 170,200 C130,198 100,188 82,174 C70,164 66,160 64,156 Z" fill="none" stroke="#1A1A1A" stroke-width="1.8"/>
+
+    <path d="M66,158 C78,164 96,166 112,158 L100,152 C88,150 74,150 66,158 Z" fill="#3A2A24" stroke="#1A1A1A" stroke-width="1.2"/>
+    <path d="M64,154 C82,148 100,150 112,156" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+
+    <path d="M162,138 C174,150 174,168 160,184" stroke="#8E1C1C" stroke-width="2.3" fill="none"/>
+    <path d="M170,136 C182,150 182,170 168,186" stroke="#C62828" stroke-width="2.5" fill="none"/>
+    <path d="M178,140 C188,152 188,168 176,182" stroke="#A32020" stroke-width="2.1" fill="none"/>
+    <path d="M126,124 C148,116 166,128 170,150 C172,170 158,186 138,182 C122,176 116,158 120,140 C122,128 124,126 126,124 Z" fill="#7E9A66" stroke="#1A1A1A" stroke-width="1.5"/>
+    <path d="M148,148 C156,140 164,148 158,158" fill="none" stroke="#3E5344" stroke-width="1"/>
+    <path d="M168,144 C178,156 178,172 166,184" stroke="#C62828" stroke-width="2.5" fill="none"/>
+    <path d="M176,150 C184,160 182,172 174,182" stroke="#8E1C1C" stroke-width="2.1" fill="none"/>
+
+    <circle cx="110" cy="140" r="12" fill="#F7F4EE" stroke="#1A1A1A" stroke-width="1.6"/>
+    <circle cx="113" cy="140" r="6.2" fill="#1A1A1A" stroke="none"/>
+    <circle cx="111" cy="138" r="2.1" fill="#F7F4EE" stroke="none"/>
+    <circle cx="86" cy="134" r="1.6" fill="#1A1A1A" stroke="none"/>
+
+    <path d="M158,110 L166,74 L174,108 L184,68 L194,108 L204,72 L214,110 L226,84 L236,114 L158,110 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.4"/>
+    <path d="M234,114 C256,80 296,88 318,128 C304,124 286,112 262,112 C246,112 236,114 234,114 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.4"/>
+    <path d="M248,112 L256,90 M262,112 L268,88 M276,114 L280,94 M290,118 L294,100 M304,122 L306,108" stroke="#243628" stroke-width="1" fill="none"/>
+
+    <path d="M168,162 C198,152 216,168 206,190 C190,180 176,176 168,168 Z" fill="#8AAA78" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M174,166 L202,162 M172,172 L198,174 M174,178 L194,184" stroke="#243628" stroke-width="0.8" fill="none"/>
+
+    <path d="M172,194 C182,216 206,214 200,192 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M180,198 L188,212 M188,196 L196,210" stroke="#243628" stroke-width="0.8" fill="none"/>
+
+    <path d="M228,188 C246,220 304,214 312,180 C296,188 258,198 236,190 C228,186 226,186 228,188 Z" fill="#5C7A50" stroke="#1A1A1A" stroke-width="1.3"/>
+    <path d="M250,200 L258,216 M266,198 L272,212 M282,192 L286,206" stroke="#243628" stroke-width="0.8" fill="none"/>
+
+    <path d="M172,158 C216,166 266,162 318,150" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-dasharray="1.5 3"/>
+
+    <ellipse cx="224" cy="200" rx="4.2" ry="3" fill="#1A1A1A" stroke="none"/>
+
+    <!-- shallow belly slit: vent forward to the gills -->
+    <path d="M220,198 C186,208 160,196 148,178" fill="none" stroke="#C62828" stroke-width="2.4" stroke-dasharray="6 4"/>
+    <!-- gill cut -->
+    <path d="M164,142 C174,156 172,172 160,184" fill="none" stroke="#C62828" stroke-width="2.2" stroke-dasharray="4 3"/>
+    <!-- throat cut -->
+    <path d="M78,166 C98,176 120,176 136,166" fill="none" stroke="#C62828" stroke-width="2.2" stroke-dasharray="4 3"/>
+
+    <path d="M96,176 C96,176 90,190 96,196 C102,190 96,176 96,176 Z" fill="#C62828" stroke="none"/>
+    <path d="M108,180 C108,180 103,192 108,196 C113,192 108,180 108,180 Z" fill="#A61E1E" stroke="none"/>
+    <path d="M178,186 C178,186 173,196 178,200 C183,196 178,186 178,186 Z" fill="#C62828" stroke="none"/>
+
+    <!-- scale arrow points toward the head -->
+    <path d="M306,148 L220,138" fill="none" stroke="#1A1A1A" stroke-width="2.2"/>
+    <path d="M220,138 L234,130 M220,138 L232,148" fill="none" stroke="#1A1A1A" stroke-width="2.2"/>
+    <path d="M248,124 q10,4 2,12 q-8,-2 -2,-12 Z" fill="#E7D3B0" stroke="#1A1A1A" stroke-width="0.8"/>
+    <path d="M266,118 q10,4 2,12 q-8,-2 -2,-12 Z" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="0.8"/>
+
+    <circle cx="138" cy="112" r="7" fill="none" stroke="#C62828" stroke-width="2"/>
+    <path d="M138,102 V94 M148,112 H158 M128,104 L120,96" fill="none" stroke="#C62828" stroke-width="1.5"/>
+
+    <circle cx="262" cy="132" r="8" fill="#1A1A1A" stroke="none"/>
+    <text x="262" y="136" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
+    <circle cx="176" cy="150" r="8" fill="#C62828" stroke="none"/>
+    <text x="176" y="154" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+    <circle cx="104" cy="178" r="8" fill="#C62828" stroke="none"/>
+    <text x="104" y="182" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+    <circle cx="224" cy="214" r="8" fill="#C62828" stroke="none"/>
+    <text x="224" y="218" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">4</text>
+
+    <text x="6" y="168" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">throat</text>
+    <path d="M46,164 L74,168" stroke="#C62828" stroke-width="1.2" fill="none"/>
+    <text x="8" y="208" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">HEAD</text>
+    <text x="346" y="102" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">TAIL</text>
+  </g>
+
+  <circle cx="138" cy="162" r="9" fill="#C62828" stroke="none"/>
+  <text x="138" y="166" fill="#F4F1EA" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+
+  <text x="168" y="286" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">vent — start here</text>
+  <path d="M224,262 L200,278" stroke="#C62828" stroke-width="1.2" fill="none"/>
+
+  <rect x="70" y="300" width="280" height="12" rx="2" fill="#C4A574" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M80,304 H340" stroke="#8A6A42" stroke-width="1" fill="none"/>
+
+  <text x="12" y="334" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2  Cut the gills or the throat. Let it bleed.</text>
+  <text x="12" y="354" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">3  Scrape scales from the tail toward the head.</text>
+  <text x="12" y="374" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">4  Shallow slit from the vent up to the gills.</text>
+
+  <text x="12" y="404" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Pull the guts. Scrape the blood line.</text>
+  <text x="12" y="424" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Opened cavity, head still on the left.</text>
+
+  <!-- organs stay left of x=214. Labels start at x=228 on open paper. -->
+  <path d="M24,448 H200" stroke="#C8B496" stroke-width="7" fill="none"/>
+  <path d="M32,440 h8 v16 h-8 Z M52,440 h8 v16 h-8 Z M72,440 h8 v16 h-8 Z M92,440 h8 v16 h-8 Z M112,440 h8 v16 h-8 Z M132,440 h8 v16 h-8 Z M152,440 h8 v16 h-8 Z M172,440 h8 v16 h-8 Z" fill="#E6D3B4" stroke="#8A8175" stroke-width="0.7"/>
+  <path d="M28,456 L228,456" stroke="#1A1A1A" stroke-width="1" fill="none"/>
+  <text x="232" y="460" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">spine</text>
+
+  <path d="M28,478 C70,486 110,480 150,486 L150,496 C110,490 70,496 28,488 Z" fill="#EFE6D6" stroke="#8A8175" stroke-width="0.9"/>
+  <path d="M150,480 C176,472 196,478 210,476 L210,492 C196,494 176,488 150,496 Z" fill="#5C1212" stroke="#3E1010" stroke-width="0.8"/>
+  <path d="M158,478 v12 M166,476 v14 M174,478 v12 M182,476 v14 M190,478 v12 M198,476 v12" stroke="#3E1010" stroke-width="0.8" fill="none"/>
+  <path d="M102,456 C114,446 140,454 138,468 C136,478 122,480 116,472 L110,494 C106,500 96,496 98,488 L102,470 C90,466 92,458 102,456 Z" fill="#E0B48A" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M126,452 C136,450 142,460 136,466 C128,462 122,458 126,452 Z" fill="#F6E0D2" stroke="#C49A78" stroke-width="0.7"/>
+  <path d="M36,492 L228,492" stroke="#1A1A1A" stroke-width="1" fill="none"/>
+  <text x="232" y="496" fill="#6B1E1E" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">5 kidney. Scrape it.</text>
+
+  <path d="M32,524 C80,510 150,510 206,524 C150,540 80,540 32,524 Z" fill="#F3E6C4" stroke="#8A8175" stroke-width="1.2"/>
+  <path d="M60,524 C110,518 160,518 196,526" stroke="#E4D4B0" stroke-width="2" fill="none"/>
+  <path d="M32,524 L228,524" stroke="#1A1A1A" stroke-width="1" fill="none"/>
+  <text x="232" y="528" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">swim bladder</text>
+
+  <path d="M28,560 C22,552 26,542 36,542 C42,536 50,542 48,552 C52,542 62,544 60,556 C58,566 42,568 34,560 Z" fill="#7A1E1E" stroke="#3E1010" stroke-width="1"/>
+  <path d="M70,552 C62,568 68,608 104,614 C140,618 154,590 148,566 C142,546 112,540 90,546 C78,548 72,550 70,552 Z" fill="#A15A3A" stroke="#5C2E1C" stroke-width="1.1"/>
+  <path d="M88,564 C100,584 96,604 108,610" stroke="#7A3E28" stroke-width="1" fill="none"/>
+  <path d="M118,568 C114,578 118,592 130,594 C142,592 144,578 138,568 C134,560 122,560 118,568 Z" fill="#6B8F22" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="130" cy="580" rx="4" ry="7" fill="#9BB84A" stroke="none"/>
+  <circle cx="130" cy="580" r="16" fill="none" stroke="#C62828" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <path d="M122,572 L138,588 M138,572 L122,588" stroke="#C62828" stroke-width="1.7" fill="none"/>
+  <path d="M36,576 L228,576" stroke="#C62828" stroke-width="1" fill="none"/>
+  <text x="232" y="580" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bile. Do not break.</text>
+  <text x="232" y="560" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">liver and heart</text>
+
+  <path d="M156,560 C176,548 200,556 196,576 C192,592 170,594 160,580 C154,568 150,564 156,560 Z" fill="#E7B89A" stroke="#8A4038" stroke-width="1.1"/>
+  <path d="M184,572 C188,562 196,560 198,568 M178,566 C180,556 188,554 190,562" stroke="#C48A6A" stroke-width="2.2" fill="none"/>
+  <path d="M190,590 C208,578 214,596 202,608 C190,618 172,608 176,596 C178,588 184,586 190,590 Z" fill="none" stroke="#C47A6A" stroke-width="6"/>
+  <path d="M190,590 C208,578 214,596 202,608 C190,618 172,608 176,596 C178,588 184,586 190,590 Z" fill="none" stroke="#C62828" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M186,596 L200,610 M200,596 L186,610" stroke="#C62828" stroke-width="1.6" fill="none"/>
+  <path d="M160,604 L228,604" stroke="#C62828" stroke-width="1" fill="none"/>
+  <text x="232" y="608" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">gut. Do not pierce.</text>
+
+  <path d="M168,628 C162,640 168,654 182,654 C196,652 198,638 190,628 C184,620 172,620 168,628 Z" fill="#E7D7A8" stroke="#1A1A1A" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <path d="M174,634 L190,650 M190,634 L174,650" stroke="#C62828" stroke-width="1.6" fill="none"/>
+  <path d="M198,640 L228,640" stroke="#C62828" stroke-width="1" fill="none"/>
+  <text x="232" y="644" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">bladder. Do not cut.</text>
+
+  <path d="M156,598 C132,628 100,652 72,670" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <path d="M72,670 L70,658 M72,670 L84,664" stroke="#1A1A1A" stroke-width="1.8" fill="none"/>
+  <text x="90" y="686" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">pull the guts out</text>
 </svg>

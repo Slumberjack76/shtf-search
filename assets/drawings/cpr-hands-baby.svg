@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" aria-hidden="true" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
   <!-- Infant hand placement, close-up from above: heel of one hand on the midline, just below the nipple line. AHA 2025: two fingers are no longer used. -->
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
+  <rect width="400" height="500" fill="#F4F1EA" stroke="none"/>
   <!-- firm flat table top -->
   <path d="M-4,18 L404,18 L404,268 L-4,268 Z" fill="#D6D0C4"/>
   <path d="M-4,268 L404,268 L404,282 L-4,282 Z" fill="#5A5A5A"/>
@@ -50,4 +50,44 @@
   <path d="M234,126 C226,108 238,92 250,98 C258,102 252,118 242,124 Z" fill="#EED2A4"/>
   <path d="M248,128 C246,110 260,96 270,104 C276,110 268,126 256,130 Z" fill="#EED2A4"/>
   <path d="M224,112 C228,108 232,110 232,114 M242,106 C246,102 250,104 250,108 M262,112 C266,108 268,112 266,116" fill="none" stroke="#E2BB82" stroke-width="2"/>
+
+  <rect x="8" y="28" width="118" height="34" rx="3" fill="#F4F1EA" stroke="#1B6B93" stroke-width="1.4"/>
+  <text x="16" y="42" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Nipple line</text>
+  <text x="16" y="56" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Heel just below it</text>
+  <path d="M126,44 L186,110" fill="none" stroke="#1B6B93" stroke-width="1.3"/>
+
+  <rect x="268" y="28" width="124" height="34" rx="3" fill="#F4F1EA" stroke="#C62828" stroke-width="1.4"/>
+  <text x="276" y="42" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">NOT two fingers</text>
+  <text x="276" y="56" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">Heel of one hand</text>
+  <path d="M268,50 L250,120" fill="none" stroke="#1A1A1A" stroke-width="1.3"/>
+
+  <!-- paper below the table -->
+  <rect x="0" y="282" width="400" height="218" fill="#F4F1EA" stroke="none"/>
+  <text x="12" y="306" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Or two thumbs, if your hands fit</text>
+
+  <!-- encircling thumbs, top view, head left -->
+  <path d="M24,340 C40,324 90,320 130,328 C160,336 170,360 160,384 C150,408 110,416 70,410 C36,404 16,376 24,340 Z" fill="#F5D76E"/>
+  <path d="M78,330 L78,400" fill="none" stroke="#1B6B93" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="20" y="408" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">head</text>
+  <text x="44" y="322" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">nipple line</text>
+  <!-- thumbs just to the foot side of the line -->
+  <ellipse cx="98" cy="358" rx="10" ry="16" fill="#EED2A4"/>
+  <ellipse cx="116" cy="360" rx="10" ry="16" fill="#E2BB82"/>
+  <!-- fingers around the far side -->
+  <path d="M130,336 C150,330 168,348 160,370" fill="none" stroke="#EED2A4" stroke-width="8"/>
+  <path d="M130,336 C150,330 168,348 160,370" fill="none" stroke="#1A1A1A" stroke-width="1.4"/>
+  <path d="M36,348 C16,356 18,384 40,390" fill="none" stroke="#EED2A4" stroke-width="8"/>
+  <path d="M36,348 C16,356 18,384 40,390" fill="none" stroke="#1A1A1A" stroke-width="1.4"/>
+  <text x="176" y="356" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Thumbs on the</text>
+  <text x="176" y="372" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">center, just below</text>
+  <text x="176" y="388" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">the nipple line.</text>
+
+  <!-- crossed-out two fingers -->
+  <path d="M40,430 L52,468" fill="none" stroke="#1A1A1A" stroke-width="8"/>
+  <path d="M40,430 L52,468" fill="none" stroke="#EED2A4" stroke-width="5"/>
+  <path d="M58,430 L48,468" fill="none" stroke="#1A1A1A" stroke-width="8"/>
+  <path d="M58,430 L48,468" fill="none" stroke="#EED2A4" stroke-width="5"/>
+  <path d="M30,436 L70,466 M70,436 L30,466" fill="none" stroke="#C62828" stroke-width="3"/>
+  <text x="84" y="450" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Do not use two fingers.</text>
+  <text x="84" y="470" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">AHA 2025 took that method out.</text>
 </svg>

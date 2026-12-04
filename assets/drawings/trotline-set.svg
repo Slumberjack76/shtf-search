@@ -1,31 +1,165 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" aria-hidden="true" fill="none" stroke="#1A1A1A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
-  <rect width="400" height="300" fill="#F4F1EA" stroke="none"/>
-  <text x="12" y="22" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Trotline. Short droppers that cannot tangle.</text>
-  <!-- water -->
-  <rect x="16" y="70" width="368" height="160" fill="#D7E6EE" stroke="#1B6B93"/>
-  <path d="M200,90 L250,90" stroke="#1B6B93" stroke-width="2"/>
-  <path d="M250,90 L240,84 M250,90 L240,96" stroke="#1B6B93" stroke-width="2"/>
-  <text x="200" y="84" fill="#1B6B93" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">fast current — stay out of it</text>
-  <!-- stakes -->
-  <path d="M50,50 L50,240" stroke="#8A6A42" stroke-width="6"/>
-  <path d="M340,50 L340,240" stroke="#8A6A42" stroke-width="6"/>
-  <!-- main line -->
-  <path d="M50,120 L340,120" stroke="#1A1A1A" stroke-width="3"/>
-  <text x="140" y="112" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">main line</text>
-  <!-- droppers -->
-  <path d="M110,120 L110,170" stroke="#C62828" stroke-width="2"/>
-  <path d="M180,120 L180,175" stroke="#C62828" stroke-width="2"/>
-  <path d="M250,120 L250,168" stroke="#C62828" stroke-width="2"/>
-  <path d="M110,176 L122,168" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M180,181 L192,173" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M250,174 L262,166" stroke="#1A1A1A" stroke-width="2"/>
-  <text x="60" y="210" fill="#C62828" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">dropper shorter than half the gap</text>
-  <!-- weight -->
-  <circle cx="300" cy="150" r="10" fill="#5A5A5A" stroke="none"/>
-  <path d="M300,120 L300,140" stroke="#1A1A1A" stroke-width="2"/>
-  <text x="280" y="176" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="12">weight</text>
-  <!-- bank cover -->
-  <path d="M16,230 L120,230 L110,250 L20,250 Z" fill="#2E6F40"/>
-  <text x="130" y="256" fill="#2E6F40" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">set along the edge, near cover</text>
-  <text x="12" y="286" fill="#1A1A1A" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="13">Tie droppers so they cannot slide. Check the line often.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 820" aria-hidden="true">
+  <defs>
+    <pattern id="mud" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0,7 L7,0" stroke="#8A6A42" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="820" fill="#F4F1EA"/>
+  <text x="12" y="22" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Whole set. Side view and top view.</text>
+  <text x="12" y="40" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Stake tops under the surface. Droppers shorter than half the gap.</text>
+
+  <text x="12" y="62" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">SIDE</text>
+  <text x="82" y="110" fill="#1B6B93" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">surface</text>
+
+  <!-- bank -->
+  <path d="M12,128 L76,116 L76,300 L12,300 Z" fill="#C4A574" stroke="#6E5434" stroke-width="1.2"/>
+  <path d="M24,128 L24,100" stroke="#2E6F40" stroke-width="3"/>
+  <circle cx="24" cy="94" r="8" fill="#2E6F40" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M42,128 L46,104" stroke="#246036" stroke-width="3"/>
+  <circle cx="48" cy="98" r="7" fill="#3E8A50" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M58,128 L54,110" stroke="#2E6F40" stroke-width="2.5"/>
+  <circle cx="54" cy="104" r="6" fill="#2E6F40" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="18" y="148" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">6 cover</text>
+
+  <!-- water and bottom -->
+  <path d="M76,116 L388,116 L388,248 L76,248 Z" fill="#9EC4D4" stroke="#1B6B93" stroke-width="1.1"/>
+  <path d="M96,132 L140,126 M200,134 L250,128" fill="none" stroke="#1B6B93" stroke-width="1.2"/>
+  <path d="M76,248 L388,248 L388,300 L76,300 Z" fill="#C4A574"/>
+  <path d="M76,248 L388,248 L388,300 L76,300 Z" fill="url(#mud)"/>
+  <path d="M76,248 L388,248" stroke="#6E5434" stroke-width="1.4"/>
+
+  <!-- stakes: tops below the surface, points buried -->
+  <path d="M118,136 L118,278" stroke="#6E5434" stroke-width="7" stroke-linecap="square"/>
+  <path d="M118,270 L112,288 L124,288 Z" fill="#4A3420"/>
+  <path d="M318,136 L318,278" stroke="#6E5434" stroke-width="7" stroke-linecap="square"/>
+  <path d="M318,270 L312,288 L324,288 Z" fill="#4A3420"/>
+  <path d="M106,136 L130,136" stroke="#C62828" stroke-width="1.6"/>
+  <path d="M306,136 L330,136" stroke="#C62828" stroke-width="1.6"/>
+  <text x="168" y="108" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1 tops under</text>
+  <path d="M262,112 L262,128 L318,136" fill="none" stroke="#C62828" stroke-width="1.1"/>
+
+  <!-- main line just under the surface -->
+  <path d="M118,168 L318,168" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="118" cy="168" r="3.5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <circle cx="318" cy="168" r="3.5" fill="#F4F1EA" stroke="#1A1A1A" stroke-width="1.3"/>
+  <text x="252" y="186" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">2 line</text>
+
+  <!-- stoppers and droppers -->
+  <ellipse cx="170" cy="168" rx="4" ry="6" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="182" cy="168" rx="4" ry="6" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="234" cy="168" rx="4" ry="6" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="246" cy="168" rx="4" ry="6" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="298" cy="168" rx="4" ry="6" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="0.8"/>
+  <ellipse cx="310" cy="168" rx="4" ry="6" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="0.8"/>
+  <path d="M176,168 L176,194" stroke="#5C3A1E" stroke-width="2.2"/>
+  <path d="M240,168 L240,194" stroke="#5C3A1E" stroke-width="2.2"/>
+  <path d="M304,168 L304,194" stroke="#5C3A1E" stroke-width="2.2"/>
+  <path d="M176,194 C186,194 190,202 182,206" fill="none" stroke="#1A1A1A" stroke-width="1.7"/>
+  <path d="M182,206 L186,200" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M240,194 C250,194 254,202 246,206" fill="none" stroke="#1A1A1A" stroke-width="1.7"/>
+  <path d="M246,206 L250,200" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M304,194 C314,194 318,202 310,206" fill="none" stroke="#1A1A1A" stroke-width="1.7"/>
+  <path d="M310,206 L314,200" stroke="#1A1A1A" stroke-width="1.2"/>
+  <path d="M180,202 C186,196 192,206 188,210" fill="none" stroke="#6E5434" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M244,202 C250,196 256,206 252,210" fill="none" stroke="#6E5434" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M308,202 C314,196 320,206 316,210" fill="none" stroke="#6E5434" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- length vs half the gap -->
+  <path d="M160,168 L160,194" stroke="#2E6F40" stroke-width="1.3"/>
+  <path d="M154,168 L166,168 M154,194 L166,194" stroke="#2E6F40" stroke-width="1.3"/>
+  <text x="124" y="214" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">&lt; 1/2</text>
+  <text x="128" y="236" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">4 bait</text>
+
+  <!-- stone between the first two hooks -->
+  <path d="M208,168 L208,198" stroke="#1A1A1A" stroke-width="1.6"/>
+  <path d="M196,198 L220,194 L224,216 L192,220 Z" fill="#6A6A6A" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="198" y="234" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">5 stone</text>
+
+  <text x="86" y="242" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">edge</text>
+
+  <!-- fast water, far from the bank, marked with an X and words -->
+  <path d="M348,186 L380,186" stroke="#1B6B93" stroke-width="2.2"/>
+  <path d="M380,186 L372,181 L372,191 Z" fill="#1B6B93"/>
+  <path d="M348,202 L380,202" stroke="#1B6B93" stroke-width="2.2"/>
+  <path d="M380,202 L372,197 L372,207 Z" fill="#1B6B93"/>
+  <path d="M356,174 L368,186 M368,174 L356,186" stroke="#C62828" stroke-width="2"/>
+  <text x="340" y="222" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">fast</text>
+  <text x="346" y="236" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">out</text>
+
+  <!-- parts, so the numbers are not color-only -->
+  <text x="12" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">1 stake</text>
+  <text x="78" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">top under the surface</text>
+  <text x="12" y="344" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">2 line</text>
+  <text x="78" y="344" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">just under the surface</text>
+  <text x="12" y="364" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">3 drop</text>
+  <text x="78" y="364" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">shorter than half the gap</text>
+  <text x="230" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">4 bait</text>
+  <text x="286" y="324" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">on the hook</text>
+  <text x="230" y="344" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">5 stone</text>
+  <text x="286" y="344" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">holds line down</text>
+  <text x="230" y="364" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">6 cover</text>
+  <text x="286" y="364" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">on the edge</text>
+
+  <!-- TOP -->
+  <text x="12" y="392" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">TOP — same set, looking down</text>
+  <rect x="12" y="402" width="70" height="118" fill="#C4A574" stroke="#6E5434" stroke-width="1"/>
+  <circle cx="32" cy="424" r="7" fill="#2E6F40" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="52" cy="446" r="6" fill="#3E8A50" stroke="#1A1A1A" stroke-width="0.7"/>
+  <circle cx="36" cy="472" r="7" fill="#2E6F40" stroke="#1A1A1A" stroke-width="0.7"/>
+  <text x="22" y="506" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">cover</text>
+  <rect x="82" y="402" width="306" height="118" fill="#9EC4D4" stroke="#1B6B93" stroke-width="1"/>
+  <path d="M110,428 L340,428" stroke="#1A1A1A" stroke-width="3"/>
+  <rect x="104" y="420" width="10" height="16" fill="#6E5434" stroke="#1A1A1A" stroke-width="0.8"/>
+  <rect x="334" y="420" width="10" height="16" fill="#6E5434" stroke="#1A1A1A" stroke-width="0.8"/>
+  <text x="118" y="418" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">main line on the edge</text>
+
+  <!-- droppers hang toward the channel. Length 16, gap 56, half is 28. -->
+  <path d="M160,428 L160,444" stroke="#5C3A1E" stroke-width="2"/>
+  <path d="M216,428 L216,444" stroke="#5C3A1E" stroke-width="2"/>
+  <path d="M272,428 L272,444" stroke="#5C3A1E" stroke-width="2"/>
+  <circle cx="160" cy="448" r="2.4" fill="#1A1A1A"/>
+  <circle cx="216" cy="448" r="2.4" fill="#1A1A1A"/>
+  <circle cx="272" cy="448" r="2.4" fill="#1A1A1A"/>
+  <path d="M160,466 L216,466" stroke="#1A1A1A" stroke-width="1.1"/>
+  <path d="M160,462 L160,470 M216,462 L216,470" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="222" y="470" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">gap</text>
+  <text x="286" y="446" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">&lt; 1/2</text>
+
+  <path d="M140,488 L210,488" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M210,488 L202,483 L202,493 Z" fill="#1B6B93"/>
+  <path d="M230,488 L300,488" stroke="#1B6B93" stroke-width="2"/>
+  <path d="M300,488 L292,483 L292,493 Z" fill="#1B6B93"/>
+  <path d="M314,478 L326,490 M326,478 L314,490" stroke="#C62828" stroke-width="2"/>
+  <text x="140" y="508" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">fast current — stay out</text>
+
+  <!-- hitch, the joint that keeps a dropper from sliding -->
+  <text x="12" y="546" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Fix the dropper so it cannot slide.</text>
+
+  <rect x="12" y="556" width="182" height="168" rx="4" fill="#E6E0D4" stroke="#2E6F40" stroke-width="1.6"/>
+  <text x="22" y="576" fill="#2E6F40" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">FIXED</text>
+  <path d="M30,630 L176,630" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="62" cy="630" rx="7" ry="10" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <ellipse cx="118" cy="630" rx="7" ry="10" fill="#5C3A1E" stroke="#1A1A1A" stroke-width="1"/>
+  <path d="M74,630 C74,612 106,612 106,630 C106,648 74,648 74,630" fill="none" stroke="#C45C26" stroke-width="2.4"/>
+  <path d="M82,630 C82,620 98,620 98,630 C98,640 82,640 82,630" fill="none" stroke="#C45C26" stroke-width="2"/>
+  <path d="M90,642 L90,678" stroke="#C45C26" stroke-width="2.4"/>
+  <path d="M62,614 L62,604 L118,604 L118,614" fill="none" stroke="#1A1A1A" stroke-width="1.1"/>
+  <text x="66" y="598" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11">stoppers</text>
+  <text x="108" y="668" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">hitch</text>
+  <text x="22" y="706" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">cannot slide</text>
+
+  <rect x="206" y="556" width="182" height="168" rx="4" fill="#E6E0D4" stroke="#C62828" stroke-width="1.6"/>
+  <text x="216" y="576" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">NOT THIS</text>
+  <path d="M224,630 L370,630" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="292" cy="630" rx="16" ry="18" fill="none" stroke="#C62828" stroke-width="2.3"/>
+  <path d="M292,648 L292,678" stroke="#C62828" stroke-width="2.3"/>
+  <path d="M250,612 L334,612" stroke="#C62828" stroke-width="1.5"/>
+  <path d="M250,612 L258,606 L258,618 Z" fill="#C62828"/>
+  <path d="M334,612 L326,606 L326,618 Z" fill="#C62828"/>
+  <path d="M338,596 L352,610 M352,596 L338,610" stroke="#C62828" stroke-width="2"/>
+  <text x="216" y="706" fill="#C62828" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">a loop can slide</text>
+
+  <text x="12" y="752" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Two knots trap the hitch. A plain loop creeps along the line.</text>
+  <text x="12" y="774" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12">Or tie the ends to a root and a rock on the bank.</text>
+  <text x="12" y="796" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">That line stays out of the fast water too.</text>
 </svg>
